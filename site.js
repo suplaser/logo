@@ -19,7 +19,7 @@ const icons = {
 };
 const icon=(id,size=18)=>'<svg aria-hidden="true" width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">'+icons[id]+'</svg>';
 document.querySelectorAll('[data-i]').forEach(el=>el.insertAdjacentHTML('afterbegin',icon(el.dataset.i)));
-const pages={logos:'品牌标志',icons:'头像与图标',fonts:'网页字体',skill:'Skill 用法'};
+const pages={logos:'品牌标志',icons:'头像与图标',fonts:'网页字体',drawing:'LOGO 绘制方法',skill:'Skill 用法'};
 const types=[
  ['标准横版','logo','适用于网站页眉、产品手册和演示文稿。'],
  ['上下组合','stack','适用于居中排版的封面、展板和方形包装。'],
@@ -271,9 +271,12 @@ function render(focus){
  document.title=pages[page]+' · 超强伟业品牌资源库';
  document.querySelector('.version').textContent=page==='skill'?'suplaser-logo':page==='fonts'?'CQWY Brand':'V3';
  document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+page)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
- const guide=page==='skill';
- document.querySelector('.workspace').hidden=below.hidden=guide;
+ const guide=page==='skill', drawing=page==='drawing';
+ document.querySelector('.workspace').hidden=below.hidden=guide||drawing;
+ $('drawing-panel').hidden=$('parameter-download').hidden=!drawing;
+ $('help').hidden=drawing;
  $('skill').hidden=!guide;
+ if(drawing){showDrawing();return}
  if(guide){showSkill();return}
  lastPage=page;
  cfg.classList.toggle('font-config',page==='fonts');

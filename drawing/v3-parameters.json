@@ -1,0 +1,1036 @@
+{
+  "version": "V3",
+  "units": "SVG user units",
+  "coordinates": "左上角为原点，X 向右，Y 向下。角度从 X 轴正向顺时针计算。",
+  "reference": "标准横版 · 标准蓝橙",
+  "standard": {
+    "source": "assets/01-标准横版/SVG/超强伟业-标准横版-标准蓝橙.svg",
+    "canvas": [
+      1920,
+      544
+    ],
+    "center": [
+      256.0,
+      256.0
+    ],
+    "outerRadius": 256.0,
+    "innerRadius": 128.0,
+    "rayRadius": 288.0,
+    "chinese": {
+      "x": 608.0,
+      "y": 83.0,
+      "width": 1312.0,
+      "height": 237.5
+    },
+    "pinyin": {
+      "x": 608.0,
+      "y": 372.0,
+      "width": 1312.0,
+      "height": 95.41
+    },
+    "symbolWidth": 512.0,
+    "symbolToTextGap": 96.0,
+    "lineGap": 51.5,
+    "ring": {
+      "thickness": 128.0,
+      "gapStartDeg": 30,
+      "gapEndDeg": 90,
+      "retainedDeg": 300,
+      "path": "M256 512A256 256 0 1 1 477.70248 384L366.85128 320A128 128 0 1 0 256 384Z"
+    },
+    "rays": {
+      "count": 6,
+      "sectorWidthDeg": 5,
+      "stepDeg": 10,
+      "edgeClearanceDeg": 2.5,
+      "items": [
+        {
+          "id": "ray-35",
+          "axisDeg": 35,
+          "startDeg": 32.5,
+          "endDeg": 37.5,
+          "arcStart": [
+            498.89672,
+            410.74232
+          ],
+          "arcEnd": [
+            484.48576,
+            431.32328
+          ],
+          "path": "M256 256L498.89672 410.74232A288 288 0 0 1 484.48576 431.32328Z"
+        },
+        {
+          "id": "ray-45",
+          "axisDeg": 45,
+          "startDeg": 42.5,
+          "endDeg": 47.5,
+          "arcStart": [
+            468.33584,
+            450.57
+          ],
+          "arcEnd": [
+            450.57,
+            468.33584
+          ],
+          "path": "M256 256L468.33584 450.57A288 288 0 0 1 450.57 468.33584Z"
+        },
+        {
+          "id": "ray-55",
+          "axisDeg": 55,
+          "startDeg": 52.5,
+          "endDeg": 57.5,
+          "arcStart": [
+            431.32328,
+            484.48576
+          ],
+          "arcEnd": [
+            410.74232,
+            498.89672
+          ],
+          "path": "M256 256L431.32328 484.48576A288 288 0 0 1 410.74232 498.89672Z"
+        },
+        {
+          "id": "ray-65",
+          "axisDeg": 65,
+          "startDeg": 62.5,
+          "endDeg": 67.5,
+          "arcStart": [
+            388.9836,
+            511.45912
+          ],
+          "arcEnd": [
+            366.2128,
+            522.07728
+          ],
+          "path": "M256 256L388.9836 511.45912A288 288 0 0 1 366.2128 522.07728Z"
+        },
+        {
+          "id": "ray-75",
+          "axisDeg": 75,
+          "startDeg": 72.5,
+          "endDeg": 77.5,
+          "arcStart": [
+            342.60328,
+            530.67048
+          ],
+          "arcEnd": [
+            318.33464,
+            537.17328
+          ],
+          "path": "M256 256L342.60328 530.67048A288 288 0 0 1 318.33464 537.17328Z"
+        },
+        {
+          "id": "ray-85",
+          "axisDeg": 85,
+          "startDeg": 82.5,
+          "endDeg": 87.5,
+          "arcStart": [
+            293.59152,
+            541.53616
+          ],
+          "arcEnd": [
+            268.5624,
+            543.72592
+          ],
+          "path": "M256 256L293.59152 541.53616A288 288 0 0 1 268.5624 543.72592Z"
+        }
+      ]
+    },
+    "characters": [
+      {
+        "text": "超",
+        "id": "glyph-01-chao",
+        "x": 608.0,
+        "y": 83.0,
+        "width": 295.0,
+        "height": 237.5,
+        "gapAfter": 50.0
+      },
+      {
+        "text": "强",
+        "id": "glyph-02-qiang",
+        "x": 953.0,
+        "y": 84.5,
+        "width": 291.5,
+        "height": 236.0,
+        "gapAfter": 44.0
+      },
+      {
+        "text": "伟",
+        "id": "glyph-03-wei",
+        "x": 1288.5,
+        "y": 83.0,
+        "width": 292.5,
+        "height": 237.5,
+        "gapAfter": 36.5
+      },
+      {
+        "text": "业",
+        "id": "glyph-04-ye",
+        "x": 1617.5,
+        "y": 84.5,
+        "width": 302.5,
+        "height": 236.0
+      }
+    ],
+    "words": [
+      {
+        "text": "CHAO",
+        "id": "word-CHAO",
+        "x": 608.0,
+        "y": 372.0,
+        "width": 345.80301,
+        "height": 83.19,
+        "gapAfter": 69.2111
+      },
+      {
+        "text": "QIANG",
+        "id": "word-QIANG",
+        "x": 1023.01411,
+        "y": 372.0,
+        "width": 406.82068,
+        "height": 95.41,
+        "gapAfter": 69.2111
+      },
+      {
+        "text": "WEI",
+        "id": "word-WEI",
+        "x": 1499.04589,
+        "y": 374.35,
+        "width": 216.83534,
+        "height": 79.43,
+        "gapAfter": 69.2111
+      },
+      {
+        "text": "YE",
+        "id": "word-YE",
+        "x": 1785.09233,
+        "y": 374.35,
+        "width": 134.90767,
+        "height": 79.43
+      }
+    ],
+    "letters": [
+      {
+        "text": "C",
+        "id": "glyph-05-C",
+        "x": 608.0,
+        "y": 372.0,
+        "width": 62.98,
+        "height": 83.19,
+        "gapAfter": 27.16767
+      },
+      {
+        "text": "H",
+        "id": "glyph-06-H",
+        "x": 698.14767,
+        "y": 374.35,
+        "width": 62.51,
+        "height": 79.43,
+        "gapAfter": 23.16767
+      },
+      {
+        "text": "A",
+        "id": "glyph-07-A",
+        "x": 783.82534,
+        "y": 374.35,
+        "width": 71.91,
+        "height": 79.43,
+        "gapAfter": 18.16767
+      },
+      {
+        "text": "O",
+        "id": "glyph-08-O",
+        "x": 873.90301,
+        "y": 372.0,
+        "width": 79.9,
+        "height": 83.19,
+        "gapAfter": 69.2111
+      },
+      {
+        "text": "Q",
+        "id": "glyph-09-Q",
+        "x": 1023.01411,
+        "y": 372.0,
+        "width": 80.84,
+        "height": 95.41,
+        "gapAfter": 28.16767
+      },
+      {
+        "text": "I",
+        "id": "glyph-10-I",
+        "x": 1132.02178,
+        "y": 374.35,
+        "width": 15.04,
+        "height": 79.43,
+        "gapAfter": 24.16767
+      },
+      {
+        "text": "A",
+        "id": "glyph-11-A",
+        "x": 1171.22945,
+        "y": 374.35,
+        "width": 71.91,
+        "height": 79.43,
+        "gapAfter": 24.16767
+      },
+      {
+        "text": "N",
+        "id": "glyph-12-N",
+        "x": 1267.30712,
+        "y": 374.35,
+        "width": 66.74,
+        "height": 79.43,
+        "gapAfter": 27.16767
+      },
+      {
+        "text": "G",
+        "id": "glyph-13-G",
+        "x": 1361.21479,
+        "y": 372.0,
+        "width": 68.62,
+        "height": 83.19,
+        "gapAfter": 69.2111
+      },
+      {
+        "text": "W",
+        "id": "glyph-14-W",
+        "x": 1499.04589,
+        "y": 374.35,
+        "width": 102.46,
+        "height": 79.43,
+        "gapAfter": 24.16767
+      },
+      {
+        "text": "E",
+        "id": "glyph-15-E",
+        "x": 1625.67356,
+        "y": 374.35,
+        "width": 47.0,
+        "height": 79.43,
+        "gapAfter": 28.16767
+      },
+      {
+        "text": "I",
+        "id": "glyph-16-I",
+        "x": 1700.84123,
+        "y": 374.35,
+        "width": 15.04,
+        "height": 79.43,
+        "gapAfter": 69.2111
+      },
+      {
+        "text": "Y",
+        "id": "glyph-17-Y",
+        "x": 1785.09233,
+        "y": 374.35,
+        "width": 66.74,
+        "height": 79.43,
+        "gapAfter": 21.16767
+      },
+      {
+        "text": "E",
+        "id": "glyph-18-E",
+        "x": 1873.0,
+        "y": 374.35,
+        "width": 47.0,
+        "height": 79.43
+      }
+    ]
+  },
+  "layouts": [
+    {
+      "name": "标准横版",
+      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-标准蓝橙.svg",
+      "canvas": [
+        1920,
+        544
+      ],
+      "center": [
+        256.0,
+        256.0
+      ],
+      "outerRadius": 256.0,
+      "innerRadius": 128.0,
+      "rayRadius": 288.0,
+      "chinese": {
+        "x": 608.0,
+        "y": 83.0,
+        "width": 1312.0,
+        "height": 237.5
+      },
+      "characters": [
+        {
+          "text": "超",
+          "x": 608.0,
+          "y": 83.0,
+          "width": 295.0,
+          "height": 237.5
+        },
+        {
+          "text": "强",
+          "x": 953.0,
+          "y": 84.5,
+          "width": 291.5,
+          "height": 236.0
+        },
+        {
+          "text": "伟",
+          "x": 1288.5,
+          "y": 83.0,
+          "width": 292.5,
+          "height": 237.5
+        },
+        {
+          "text": "业",
+          "x": 1617.5,
+          "y": 84.5,
+          "width": 302.5,
+          "height": 236.0
+        }
+      ],
+      "pinyin": {
+        "x": 608.0,
+        "y": 372.0,
+        "width": 1312.0,
+        "height": 95.41
+      },
+      "redBackground": {
+        "canvas": [
+          2176,
+          776
+        ],
+        "offset": [
+          128.0,
+          116.0
+        ],
+        "center": [
+          384.0,
+          372.0
+        ]
+      }
+    },
+    {
+      "name": "上下组合",
+      "source": "assets/02-上下组合/SVG/超强伟业-上下组合-标准蓝橙.svg",
+      "canvas": [
+        1312,
+        1312
+      ],
+      "center": [
+        656.0,
+        386.0
+      ],
+      "outerRadius": 386.0,
+      "innerRadius": 193.0,
+      "rayRadius": 434.25,
+      "chinese": {
+        "x": 0.0,
+        "y": 927.5,
+        "width": 1312.0,
+        "height": 237.5
+      },
+      "characters": [
+        {
+          "text": "超",
+          "x": 0.0,
+          "y": 927.5,
+          "width": 295.0,
+          "height": 237.5
+        },
+        {
+          "text": "强",
+          "x": 345.0,
+          "y": 929.0,
+          "width": 291.5,
+          "height": 236.0
+        },
+        {
+          "text": "伟",
+          "x": 680.5,
+          "y": 927.5,
+          "width": 292.5,
+          "height": 237.5
+        },
+        {
+          "text": "业",
+          "x": 1009.5,
+          "y": 929.0,
+          "width": 302.5,
+          "height": 236.0
+        }
+      ],
+      "pinyin": {
+        "x": 0.0,
+        "y": 1216.5,
+        "width": 1312.0,
+        "height": 95.41
+      },
+      "redBackground": {
+        "canvas": [
+          1640,
+          1640
+        ],
+        "offset": [
+          164.0,
+          164.0
+        ],
+        "center": [
+          820.0,
+          550.0
+        ]
+      }
+    },
+    {
+      "name": "中文横版",
+      "source": "assets/03-中文横版/SVG/超强伟业-中文横版-标准蓝橙.svg",
+      "canvas": [
+        1696,
+        340
+      ],
+      "center": [
+        160.0,
+        160.0
+      ],
+      "outerRadius": 160.0,
+      "innerRadius": 80.0,
+      "rayRadius": 180.0,
+      "chinese": {
+        "x": 384.0,
+        "y": 44.5,
+        "width": 1312.0,
+        "height": 237.5
+      },
+      "characters": [
+        {
+          "text": "超",
+          "x": 384.0,
+          "y": 44.5,
+          "width": 295.0,
+          "height": 237.5
+        },
+        {
+          "text": "强",
+          "x": 729.0,
+          "y": 46.0,
+          "width": 291.5,
+          "height": 236.0
+        },
+        {
+          "text": "伟",
+          "x": 1064.5,
+          "y": 44.5,
+          "width": 292.5,
+          "height": 237.5
+        },
+        {
+          "text": "业",
+          "x": 1393.5,
+          "y": 46.0,
+          "width": 302.5,
+          "height": 236.0
+        }
+      ],
+      "redBackground": {
+        "canvas": [
+          1920,
+          512
+        ],
+        "offset": [
+          112.0,
+          86.0
+        ],
+        "center": [
+          272.0,
+          246.0
+        ]
+      }
+    },
+    {
+      "name": "中文竖排",
+      "source": "assets/04-中文竖排/SVG/超强伟业-中文竖排-标准蓝橙.svg",
+      "canvas": [
+        384,
+        1616
+      ],
+      "center": [
+        192.0,
+        192.0
+      ],
+      "outerRadius": 192.0,
+      "innerRadius": 96.0,
+      "rayRadius": 216.0,
+      "chinese": {
+        "x": 40.75,
+        "y": 493.5,
+        "width": 302.5,
+        "height": 1122.5
+      },
+      "characters": [
+        {
+          "text": "超",
+          "x": 44.5,
+          "y": 493.5,
+          "width": 295.0,
+          "height": 237.5
+        },
+        {
+          "text": "强",
+          "x": 46.25,
+          "y": 790.0,
+          "width": 291.5,
+          "height": 236.0
+        },
+        {
+          "text": "伟",
+          "x": 45.75,
+          "y": 1083.5,
+          "width": 292.5,
+          "height": 237.5
+        },
+        {
+          "text": "业",
+          "x": 40.75,
+          "y": 1380.0,
+          "width": 302.5,
+          "height": 236.0
+        }
+      ],
+      "redBackground": {
+        "canvas": [
+          560,
+          1836
+        ],
+        "offset": [
+          88.0,
+          110.0
+        ],
+        "center": [
+          280.0,
+          302.0
+        ]
+      }
+    },
+    {
+      "name": "独立图标",
+      "source": "assets/05-独立图标/SVG/超强伟业-独立图标-标准蓝橙.svg",
+      "canvas": [
+        640,
+        640
+      ],
+      "center": [
+        320.0,
+        304.0
+      ],
+      "outerRadius": 256.0,
+      "innerRadius": 128.0,
+      "rayRadius": 288.0,
+      "redBackground": {
+        "canvas": [
+          640,
+          640
+        ],
+        "offset": [
+          0.0,
+          0.0
+        ],
+        "center": [
+          320.0,
+          304.0
+        ]
+      }
+    },
+    {
+      "name": "社交头像",
+      "source": "assets/06-头像与网站/02-标准蓝橙-透明底/超强伟业-头像-标准蓝橙-透明底.svg",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "center": [
+        512.0,
+        512.0
+      ],
+      "outerRadius": 360.0,
+      "innerRadius": 180.0,
+      "rayRadius": 405.0,
+      "pngSizes": [
+        180,
+        1024
+      ]
+    },
+    {
+      "name": "浏览器图标",
+      "source": "assets/06-头像与网站/02-标准蓝橙-透明底/favicon.svg",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "center": [
+        512.0,
+        512.0
+      ],
+      "outerRadius": 416.0,
+      "innerRadius": 208.0,
+      "rayRadius": 468.0,
+      "pngSizes": [
+        48,
+        64,
+        128,
+        256
+      ]
+    },
+    {
+      "name": "小尺寸图标",
+      "source": "assets/06-头像与网站/02-标准蓝橙-透明底/favicon-small.svg",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "center": [
+        512.0,
+        512.0
+      ],
+      "outerRadius": 396.0,
+      "innerRadius": 198.0,
+      "rayRadius": 445.5,
+      "pngSizes": [
+        16,
+        32
+      ],
+      "tipWidthDeg": 6.5,
+      "valleyRadiusRatio": 0.35,
+      "path": "M512 512L890.831916 746.428303A445.5 445.5 0 0 1 861.858693 787.806354L631.44548 612.226658L844.368561 808.650282A445.5 445.5 0 0 1 808.650282 844.368561L612.226658 631.44548L787.806354 861.858693A445.5 445.5 0 0 1 746.428303 890.831916L589.9625 647.035011L722.863912 904.436824A445.5 445.5 0 0 1 677.083338 925.784656L565.329491 658.521572L651.514476 935.090961A445.5 445.5 0 0 1 602.7224 948.164758L539.076092 665.556149L575.925963 952.889693A445.5 445.5 0 0 1 525.604908 957.292215Z"
+    },
+    {
+      "name": "网页应用图标",
+      "source": "assets/06-头像与网站/02-标准蓝橙-透明底/web-app.svg",
+      "canvas": [
+        1024,
+        1024
+      ],
+      "center": [
+        512.0,
+        512.0
+      ],
+      "outerRadius": 408.0,
+      "innerRadius": 204.0,
+      "rayRadius": 459.0,
+      "pngSizes": [
+        192,
+        512
+      ]
+    }
+  ],
+  "standardLayoutPalettes": [
+    {
+      "name": "标准蓝橙",
+      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-标准蓝橙.svg",
+      "ring": "#144B90",
+      "rays": "url(#gold-orange)",
+      "chinese": "#144B90",
+      "pinyin": "#144B90",
+      "background": "transparent",
+      "gradients": {
+        "gold-orange": {
+          "type": "radialGradient",
+          "cx": 256.0,
+          "cy": 256.0,
+          "r": 288.0,
+          "stops": [
+            {
+              "offset": 0.0,
+              "color": "#F5C757"
+            },
+            {
+              "offset": 0.22,
+              "color": "#F7BC41"
+            },
+            {
+              "offset": 0.4,
+              "color": "#EF9017"
+            },
+            {
+              "offset": 1.0,
+              "color": "#E35F0D"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "双色平涂",
+      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-双色平涂.svg",
+      "ring": "#144B90",
+      "rays": "#ED7916",
+      "chinese": "#144B90",
+      "pinyin": "#144B90",
+      "background": "transparent",
+      "gradients": {}
+    },
+    {
+      "name": "单色蓝",
+      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-单色蓝.svg",
+      "ring": "#144B90",
+      "rays": "#144B90",
+      "chinese": "#144B90",
+      "pinyin": "#144B90",
+      "background": "transparent",
+      "gradients": {}
+    },
+    {
+      "name": "单色黑",
+      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-单色黑.svg",
+      "ring": "#000000",
+      "rays": "#000000",
+      "chinese": "#000000",
+      "pinyin": "#000000",
+      "background": "transparent",
+      "gradients": {}
+    },
+    {
+      "name": "纯白",
+      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-纯白.svg",
+      "ring": "#FFFFFF",
+      "rays": "#FFFFFF",
+      "chinese": "#FFFFFF",
+      "pinyin": "#FFFFFF",
+      "background": "transparent",
+      "gradients": {}
+    },
+    {
+      "name": "白橙",
+      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-白橙.svg",
+      "ring": "#FFFFFF",
+      "rays": "url(#gold-orange)",
+      "chinese": "#FFFFFF",
+      "pinyin": "#FFFFFF",
+      "background": "transparent",
+      "gradients": {
+        "gold-orange": {
+          "type": "radialGradient",
+          "cx": 256.0,
+          "cy": 256.0,
+          "r": 288.0,
+          "stops": [
+            {
+              "offset": 0.0,
+              "color": "#F5C757"
+            },
+            {
+              "offset": 0.22,
+              "color": "#F7BC41"
+            },
+            {
+              "offset": 0.4,
+              "color": "#EF9017"
+            },
+            {
+              "offset": 1.0,
+              "color": "#E35F0D"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "节日红金",
+      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-节日红金.svg",
+      "ring": "#D70C18",
+      "rays": "url(#gold-rays)",
+      "chinese": "#D70C18",
+      "pinyin": "#A2690C",
+      "background": "transparent",
+      "gradients": {
+        "gold-rays": {
+          "type": "radialGradient",
+          "cx": 256.0,
+          "cy": 256.0,
+          "r": 288.0,
+          "stops": [
+            {
+              "offset": 0.0,
+              "color": "#F5CF68"
+            },
+            {
+              "offset": 0.42,
+              "color": "#E0A22A"
+            },
+            {
+              "offset": 0.75,
+              "color": "#E8AE37"
+            },
+            {
+              "offset": 1.0,
+              "color": "#B3790A"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "金标透明底",
+      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-金标透明底.svg",
+      "ring": "url(#halo)",
+      "rays": "url(#gold-rays)",
+      "chinese": "url(#letters)",
+      "pinyin": "#FFE7A0",
+      "background": "transparent",
+      "gradients": {
+        "halo": {
+          "type": "linearGradient",
+          "x1": 38.379017,
+          "y1": 25.595468,
+          "x2": 473.603781,
+          "y2": 496.639126,
+          "stops": [
+            {
+              "offset": 0.0,
+              "color": "#FFE8A3"
+            },
+            {
+              "offset": 0.26,
+              "color": "#FFEDB2"
+            },
+            {
+              "offset": 0.51,
+              "color": "#F0BC4E"
+            },
+            {
+              "offset": 0.73,
+              "color": "#FFE99F"
+            },
+            {
+              "offset": 1.0,
+              "color": "#E6AB33"
+            }
+          ]
+        },
+        "gold-rays": {
+          "type": "linearGradient",
+          "x1": 256.0,
+          "y1": 256.0,
+          "x2": 394.247866,
+          "y2": 496.653693,
+          "stops": [
+            {
+              "offset": 0.0,
+              "color": "#EBAE3D"
+            },
+            {
+              "offset": 0.53,
+              "color": "#FFE397"
+            },
+            {
+              "offset": 1.0,
+              "color": "#FFEFB6"
+            }
+          ]
+        },
+        "letters": {
+          "type": "linearGradient",
+          "x1": 608.0,
+          "y1": 83.0,
+          "x2": 608.0,
+          "y2": 320.5,
+          "stops": [
+            {
+              "offset": 0.0,
+              "color": "#FFEDA8"
+            },
+            {
+              "offset": 0.44,
+              "color": "#FFE391"
+            },
+            {
+              "offset": 1.0,
+              "color": "#F5C357"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "红底金标",
+      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-红底金标.svg",
+      "ring": "url(#halo)",
+      "rays": "url(#gold-rays)",
+      "chinese": "url(#letters)",
+      "pinyin": "#FFE7A0",
+      "background": "#D70C18",
+      "gradients": {
+        "halo": {
+          "type": "linearGradient",
+          "x1": 166.379017,
+          "y1": 141.595468,
+          "x2": 601.603781,
+          "y2": 612.639126,
+          "stops": [
+            {
+              "offset": 0.0,
+              "color": "#FFE8A3"
+            },
+            {
+              "offset": 0.26,
+              "color": "#FFEDB2"
+            },
+            {
+              "offset": 0.51,
+              "color": "#F0BC4E"
+            },
+            {
+              "offset": 0.73,
+              "color": "#FFE99F"
+            },
+            {
+              "offset": 1.0,
+              "color": "#E6AB33"
+            }
+          ]
+        },
+        "gold-rays": {
+          "type": "linearGradient",
+          "x1": 384.0,
+          "y1": 372.0,
+          "x2": 522.247866,
+          "y2": 612.653693,
+          "stops": [
+            {
+              "offset": 0.0,
+              "color": "#EBAE3D"
+            },
+            {
+              "offset": 0.53,
+              "color": "#FFE397"
+            },
+            {
+              "offset": 1.0,
+              "color": "#FFEFB6"
+            }
+          ]
+        },
+        "letters": {
+          "type": "linearGradient",
+          "x1": 736.0,
+          "y1": 199.0,
+          "x2": 736.0,
+          "y2": 436.5,
+          "stops": [
+            {
+              "offset": 0.0,
+              "color": "#FFEDA8"
+            },
+            {
+              "offset": 0.44,
+              "color": "#FFE391"
+            },
+            {
+              "offset": 1.0,
+              "color": "#F5C357"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -4,24 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>超强伟业 · 品牌资源库</title>
-<meta name="description" content="预览与下载超强伟业 V3 品牌标志、头像、网站图标与 CQWY Brand 网页字体。">
+<meta name="description" content="预览与下载超强伟业 V3 品牌标志、头像、网站图标与 CQWY Brand 网页字体，查看 LOGO 绘制方法与尺寸参数。">
 <link rel="icon" href="./assets/06-头像与网站/02-标准蓝橙-透明底/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./webfont/cqwy.css">
-<link rel="stylesheet" href="./site.css?v=3.1">
+<link rel="stylesheet" href="./site.css?v=3.2">
 <script defer src="./catalog.js"></script>
-<script defer src="./site.js?v=3.1"></script>
+<link rel="stylesheet" href="./drawing/guide.css">
+<script defer src="./drawing/guide.js"></script>
+<script defer src="./site.js?v=3.2"></script>
 </head>
 <body>
 <header class="mast"><div class="wrap toprow">
 <a href="#logos" class="brand" aria-label="超强伟业品牌资源库首页"><img width="131" height="37" src="./assets/01-标准横版/SVG/超强伟业-标准横版-标准蓝橙.svg" alt="超强伟业"><b>品牌资源库</b></a>
-<nav aria-label="资源分类"><a href="#logos">品牌标志</a><a href="#icons">头像与图标</a><a href="#fonts">网页字体</a><a href="#skill">Skill 用法</a></nav>
+<nav aria-label="资源分类"><a href="#logos">品牌标志</a><a href="#icons">头像与图标</a><a href="#fonts">网页字体</a><a href="#drawing">绘制方法</a><a href="#skill">Skill 用法</a></nav>
 <div class="headtools">
 <a aria-label="GitHub 仓库" title="GitHub 仓库" class="github" href="https://github.com/suplaser/logo" target="_blank" rel="noopener noreferrer" data-i="github"></a>
 <button type="button" class="pack" id="packages" data-i="box">下载资源包</button>
 </div>
 </div></header>
 <main class="wrap">
-<div class="titlebar"><div class="tit"><h1 id="heading">品牌标志</h1><span class="version">V3</span></div><button class="help" data-i="book" id="help">使用指南</button></div>
+<div class="titlebar"><div class="tit"><h1 id="heading">品牌标志</h1><span class="version">V3</span></div><button class="help" data-i="book" id="help">使用指南</button><a id="parameter-download" class="pack" href="./drawing/v3-parameters.json" download="suplaser-logo-v3.json" data-i="dl" hidden>参数 JSON</a></div>
 <section class="workspace" aria-label="预览及下载">
 <div class="stage" id="stage" data-bg="grid">
 <div class="st-top"><div class="seg tone" id="bg" aria-label="预览背景"></div>
@@ -32,6 +34,138 @@
 <div class="settings" id="config"></div>
 </section>
 <section class="below" id="below"></section>
+<section id="drawing-panel" hidden aria-label="V3 标志绘图参数">
+  <div class="drawing-intro">
+    <div class="draft draft-main">
+      <div class="draft-row">
+        <h2>标准横版</h2>
+        <label><input id="dimension-switch" type="checkbox" checked> 显示尺寸</label>
+      </div>
+      <svg class="drawing-figure main-figure" viewBox="-180 -164 2160 872" role="img" aria-label="标准横版宽 1920，高 544。图形宽 512，图文间距 96，文字宽 1312。">
+        <g class="draft-guides">
+          <rect class="guideline" width="1920" height="544"/>
+          <path class="gap-fill" d="M512 0H608V544H512Z"/>
+          <rect class="guideline" x="608" y="83" width="1312" height="237.5"/>
+          <rect class="guideline" x="608" y="372" width="1312" height="95.41"/>
+        </g>
+        <image href="./assets/01-标准横版/SVG/超强伟业-标准横版-标准蓝橙.svg" width="1920" height="544"/>
+        <g class="draft-guides">
+          <path class="dim" d="M0 0V-82M512 0V-82M608 0V-82M1920 0V-82M0-60H1920M0 544V645M1920 544V645M0 620H1920M0 0H-107M0 544H-107M-85 0V544"/>
+          <path class="dim-tick" d="M-9-51l18-18M503-51l18-18M599-51l18-18M1911-51l18-18M-9 629l18-18M1911 629l18-18M-94 9l18-18M-94 553l18-18"/>
+          <g class="d-label" font-size="41">
+            <text x="256" y="-110">512</text><text x="560" y="-110" class="accent-ink">96</text>
+            <text x="1264" y="-110">1312</text><text x="960" y="624">1920</text>
+            <text transform="translate(-85 272) rotate(-90)">544</text>
+          </g>
+          <path class="center-mark" d="M232 256h48M256 232v48"/>
+        </g>
+      </svg>
+      <div class="draft-row draft-meta"><span>SVG 坐标 · 原点在左上角</span>
+        <a href="./assets/01-标准横版/SVG/超强伟业-标准横版-标准蓝橙.svg" download data-i="dl">原版 SVG</a>
+      </div>
+    </div>
+    <aside class="scale-box">
+      <div class="draft-row"><h2>等比换算</h2><button id="scale-reset" type="button">重置</button></div>
+      <div class="scale-entry"><label for="out-width">输出宽度</label><div>
+        <input type="number" id="out-width" min="0" step="any" inputmode="decimal" value="1920" aria-describedby="scale-note">
+        <select id="out-unit" aria-label="输出单位"><option>px</option><option>mm</option></select>
+      </div></div>
+      <dl id="scaled-result" aria-live="polite"></dl>
+      <p id="scale-note">换算系数为输出宽度除以 1920。图上标注和下方参数保留 SVG 原值。</p>
+    </aside>
+  </div>
+
+  <div class="drawing-pair">
+    <article class="drawing-card">
+      <h2><span>01</span>画出开口圆环</h2>
+      <p>以 (256, 256) 为圆心画两个同心圆，去掉右下方 30° 至 90° 的扇区。X 向右，Y 向下。从 X 轴正向起顺时针量角。</p>
+      <div class="draft detail-board">
+        <svg class="drawing-figure" viewBox="0 0 500 320" role="img" aria-label="外半径 256，内半径 128，圆环保留 300 度，右下开口 60 度">
+          <g transform="translate(104 24) scale(.5)">
+            <path class="ring-ghost" d="M256 256L477.7025 384A256 256 0 0 1 256 512Z"/>
+            <path id="ring-profile" fill="#144B90"/>
+            <g class="guideline">
+              <path d="M-42 256H594M256 -24V562"/>
+              <path d="M477.7025 384A256 256 0 0 1 256 512M366.85125 320A128 128 0 0 1 256 384"/>
+            </g>
+            <path class="angle-line" d="M256 552V256L532 415.35M375.51 325A138 138 0 0 1 256 394"/>
+            <path class="leader" d="M256 256L74.981 74.981H-70M256 256L346.51 165.49H584"/>
+            <g class="landmark"><circle cx="74.981" cy="74.981" r="7"/><circle cx="346.51" cy="165.49" r="7"/><circle cx="256" cy="256" r="7"/></g>
+          </g>
+          <g class="d-label" font-size="15">
+            <text x="70" y="45">R 256</text><text x="400" y="91">R 128</text>
+            <text x="417" y="153">0°</text><text x="215" y="165">O</text>
+            <g class="accent-ink"><text x="390" y="240">30°</text><text x="230" y="308">90°</text><text x="279" y="234">60°</text></g>
+          </g>
+        </svg>
+      </div>
+      <dl class="dimension-list">
+        <div><dt>圆心 O</dt><dd>(256, 256)</dd></div>
+        <div><dt>外径 / 内径</dt><dd>512 / 256</dd></div>
+        <div><dt>环厚</dt><dd>256 − 128 = 128</dd></div>
+        <div><dt>保留圆弧 / 开口</dt><dd>300° / 60°</dd></div>
+      </dl>
+      <details><summary>查看圆环的 SVG 路径</summary><p>从外圆底端沿顺时针画长弧，直线连到内圆，逆时针画回内圆底端，再闭合路径。</p><pre id="ring-path"></pre></details>
+    </article>
+
+    <article class="drawing-card">
+      <h2><span>02</span>排列六束光线</h2>
+      <p>从同一圆心画半径 288、张角 5° 的扇形。第一束的中线为 35°，依次旋转 10°，共画六束。两侧各留 2.5°。</p>
+      <div class="draft detail-board">
+        <svg id="beam-figure" class="drawing-figure" viewBox="0 0 500 320" role="img" aria-label="六束光线从 35 度到 85 度等角度排列">
+          <defs><radialGradient id="beam-ink" gradientUnits="userSpaceOnUse" cx="256" cy="256" r="288"></radialGradient></defs>
+          <g transform="translate(108 30) scale(.84) translate(-256 -256)">
+            <path class="guideline" d="M256 256H590M505.41532 400A288 288 0 0 1 256 544M477.7025 384A256 256 0 0 1 256 512"/>
+            <path class="dim" d="M256 256V574M256 256L533.128 416"/>
+            <g id="beam-sectors" fill="url(#beam-ink)"></g>
+            <path class="angle-line" id="beam-axis"/>
+            <circle class="landmark" cx="256" cy="256" r="4.5"/>
+          </g>
+          <g class="d-label" font-size="15"><text x="92" y="22">O</text><text x="408" y="31">0°</text><text x="374" y="158">30°</text><text x="79" y="296">90°</text><g id="ray-labels"></g></g>
+        </svg>
+      </div>
+      <div id="beam-choices" role="group" aria-label="选择光束中线角度"></div>
+      <dl class="dimension-list" id="beam-values" aria-live="polite"></dl>
+      <details><summary>查看坐标公式和选中光束的 SVG 路径</summary><p>将起止角 θ 换算为弧度 t = θ × π / 180，依次计算两个端点。先从圆心连到起点，沿半径 288 的圆弧画到终点，再闭合回圆心。</p><pre>x = 256 + 288 × cos(t)
+y = 256 + 288 × sin(t)</pre><pre id="ray-path"></pre></details>
+    </article>
+  </div>
+
+  <article class="drawing-card">
+    <h2><span>03</span>对齐中文与拼音</h2>
+    <p>图形右沿在 X = 512，向右留出 96 个单位后放置文字。中文与拼音均从 X = 608 起排，在 X = 1920 对齐。文字已转为路径，复刻时沿用原始轮廓和字距。</p>
+    <div class="draft word-board">
+      <svg class="drawing-figure" viewBox="508 -5 1585 561" role="img" aria-label="中文高度 237.5，字距依次为 50、44 和 36.5，两行之间相距 51.5，拼音含 Q 的字尾高度为 95.41">
+        <g id="glyph-boxes"></g>
+        <svg x="608" y="83" width="1312" height="384.41" viewBox="608 83 1312 384.41" overflow="hidden">
+          <image href="./assets/01-标准横版/SVG/超强伟业-标准横版-标准蓝橙.svg" width="1920" height="544"/>
+        </svg>
+        <path class="dim" d="M1920 83H1977M1920 320.5H1977M1920 372H1977M1920 467.41H1977M1950 83V467.41"/>
+        <g class="d-label" font-size="27"><text x="2030" y="202">237.5</text><text x="2030" y="347" class="accent-ink">51.5</text><text x="2030" y="422">95.41</text></g>
+      </svg>
+    </div>
+    <div class="table-pair">
+      <div><h3>中文字形</h3><div id="cn-dims"></div></div>
+      <div><h3>拼音词组</h3><div id="py-dims"></div></div>
+    </div>
+    <p class="drawing-note">X、Y 取各轮廓外接矩形的左上角。中文字距依次为 50、44、36.5，拼音词距均约为 69.21。中文下沿为 Y = 320.5，拼音上沿为 Y = 372。字母 Q 的尾部延伸至 Y = 467.41。表中小数最多保留两位。</p>
+    <details><summary>查看 14 个拼音字母的坐标与字距</summary><div id="letter-dims"></div></details>
+  </article>
+
+  <article class="drawing-card">
+    <h2><span>04</span>设置原色与渐变</h2>
+    <p>圆环、中文和拼音使用同一种蓝色。六束光共用一个径向渐变，中心为 (256, 256)，半径为 288。色标位置按离圆心的距离计算。点击色值即可复制。</p>
+    <div class="ink-strip"><div id="main-ink"></div><div id="radial-inks"></div></div>
+    <details><summary>查看其他配色的色值</summary><div class="scroll-table" id="ink-table"></div></details>
+  </article>
+
+  <article class="drawing-card">
+    <h2>不同版式的尺寸与圆心</h2>
+    <p>下表采用标准蓝橙版的 SVG 坐标。独立图标的圆心比画布中心高 16 个单位，为下方光束留出空间。头像和网站图标的圆心均位于画布正中。</p>
+    <div class="scroll-table" id="layout-table"></div>
+    <p class="drawing-note">16 和 32 px 的小尺寸图标将六束光合成一条路径。每个外端张角加宽至 6.5°，束间凹点距圆心为光束半径的 35%，便于小尺寸显示。红底金标版的额外留白和坐标偏移可查阅参数文件。</p>
+  </article>
+</section>
 <section id="skill" hidden aria-label="Skill 安装与用法">
   <div class="skill-main">
     <article class="install">

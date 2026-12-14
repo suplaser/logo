@@ -2,9 +2,15 @@
 
 [![超强伟业标准横版标志](./assets/01-标准横版/SVG/超强伟业-标准横版-标准蓝橙.svg)](https://suplaser.github.io/logo/)
 
-[浏览标志](https://suplaser.github.io/logo/) · [头像与图标](https://suplaser.github.io/logo/#icons) · [网页字体](https://suplaser.github.io/logo/#fonts) · [Skill 用法](https://suplaser.github.io/logo/#skill)
+[浏览标志](https://suplaser.github.io/logo/) · [头像与图标](https://suplaser.github.io/logo/#icons) · [网页字体](https://suplaser.github.io/logo/#fonts) · [绘制方法](https://suplaser.github.io/logo/#drawing) · [Skill 用法](https://suplaser.github.io/logo/#skill)
 
 V3 标志默认使用蓝橙原色。选好组合、配色和格式后，可下载单个文件。切换到「Skill 用法」可复制对应的项目接入指令。
+
+## 绘制方法
+
+[绘图说明与尺寸换算](https://suplaser.github.io/logo/#drawing) 以 1920 × 544 的蓝橙标准横版为基准。圆心为 (256, 256)，外半径为 256，内半径为 128。保留 300° 圆弧，在 30° 至 90° 的开口中排列六束半径 288 的扇形光线。每束张角 5°，中线从 35° 起依次增加 10°。
+
+[绘图参数 JSON](./drawing/v3-parameters.json) 含标准横版的圆环和光束路径、各字形坐标与间距、9 种版式的尺寸以及标准横版的 9 套配色。
 
 ## 下载和选用
 
