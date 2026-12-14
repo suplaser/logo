@@ -61,7 +61,7 @@ const packageFiles=['downloads/超强伟业-标志套装-v3.zip','downloads/cqwy
 const states={
  logos:{type:0,color:0,format:0,bg:'grid'},
  icons:{type:0,color:0,format:0,bg:'soft',round:true},
- fonts:{type:0,color:0,bg:'grid',size:108}
+ fonts:{type:0,color:0,bg:'grid',size:108,preferredSize:108}
 };
 let page='logos', state=states.logos, zoom=1, dx=0, dy=0, drag=null, timer;
 const canvas=$('stage'),display=$('display'),cfg=$('config'),below=$('below');
@@ -127,7 +127,7 @@ function fit(){
  if(page==='fonts'){
   const ratios=[3.53,1,4.99,.238,1,3.414];
   const max=Math.max(20,Math.floor(Math.min(h-135,(w-55)/ratios[state.type],320)));
-  state.size=Math.min(max,state.size);$('font-size').max=max;$('font-size').value=state.size;
+  state.size=Math.min(max,state.preferredSize);$('font-size').max=max;$('font-size').value=state.size;
   $('size-val').textContent=state.size+' px';
   display.style.width='auto';display.style.height='auto';display.firstElementChild.style.cssText=fontStyle(state.size);
   const background=state.bg==='dark'?'#101f35':state.bg==='red'?'#d70c18':'';
@@ -203,7 +203,7 @@ function controls(){
  html+='<div class="smallmeta">'+detail+' · '+bytes(p)+'</div></div>';
  cfg.innerHTML=html;
  if($('copy-asset'))$('copy-asset').onclick=copyAsset;
- if($('font-size'))$('font-size').oninput=e=>{state.size=+e.target.value;fit()};
+ if($('font-size'))$('font-size').oninput=e=>{state.preferredSize=+e.target.value;fit()};
 }
 function choices(){
  const isIcon=page==='icons', isFont=page==='fonts';
@@ -299,7 +299,7 @@ cfg.addEventListener('click',e=>{
 below.addEventListener('click',e=>{
  const b=e.target.closest('[data-choice]');if(!b)return;
  state.type=+b.dataset.choice;state.format=0;
- if(page==='fonts')state.size=[108,212,98,224,176,108][state.type];
+ if(page==='fonts')state.preferredSize=[108,212,98,224,176,108][state.type];
  render('[data-choice="'+state.type+'"]');
  if(window.innerWidth<761)document.querySelector('.workspace').scrollIntoView({block:'start'});
 });
