@@ -1,0 +1,742 @@
+{
+  "logo.svg": [
+    "assets/01-标准横版/SVG/超强伟业-标准横版-标准蓝橙.svg",
+    "a5cb6399f4eac939690f7a3088a5b588a43a42fb17cdaf0448b9818b3861c28c"
+  ],
+  "logo.png": [
+    "assets/01-标准横版/PNG/超强伟业-标准横版-标准蓝橙.png",
+    "9013f1efe0440ee4db3a2b86053e7ee41590bb27a40f183934286114ff8bd835"
+  ],
+  "logo-flat.svg": [
+    "assets/01-标准横版/SVG/超强伟业-标准横版-双色平涂.svg",
+    "a1d1c4d001a983850863d86e36d1fefa0be5c3274df4284b94cdb96cd696dfd4"
+  ],
+  "logo-flat.png": [
+    "assets/01-标准横版/PNG/超强伟业-标准横版-双色平涂.png",
+    "901e586c55c26748c3f922e6e38c380f2f6edd48d11f4a76666c3e5c8464ae6f"
+  ],
+  "logo-blue.svg": [
+    "assets/01-标准横版/SVG/超强伟业-标准横版-单色蓝.svg",
+    "175ba8f7aab2c666913c157612c506e74fdc71f47db1ea8add7f1094901d888d"
+  ],
+  "logo-blue.png": [
+    "assets/01-标准横版/PNG/超强伟业-标准横版-单色蓝.png",
+    "08007c23815ff292531bbdb0aba1cc9fa5309679df9b5c291513502cb2dd0e58"
+  ],
+  "logo-black.svg": [
+    "assets/01-标准横版/SVG/超强伟业-标准横版-单色黑.svg",
+    "551d575e1681512dec4c687366142fe6a8c5e7d42dd9e1e6055a38443a661084"
+  ],
+  "logo-black.png": [
+    "assets/01-标准横版/PNG/超强伟业-标准横版-单色黑.png",
+    "c0fe25a2908509bcabba45ae3f0c17cd1bb8c6395130b796a71fec35fce6d4ad"
+  ],
+  "logo-white.svg": [
+    "assets/01-标准横版/SVG/超强伟业-标准横版-纯白.svg",
+    "2251c90aef6f411d07288cddb5a6e2f8ac0629658c9a8c886fa0085d6f64eb34"
+  ],
+  "logo-white.png": [
+    "assets/01-标准横版/PNG/超强伟业-标准横版-纯白.png",
+    "44c90038f1549ce3db9a91bdce3832d8a5dfc4159f43cfbcdf76acb5b9b960fa"
+  ],
+  "logo-inverse.svg": [
+    "assets/01-标准横版/SVG/超强伟业-标准横版-白橙.svg",
+    "8cdd55b333c0ce9bf38041d676a9afe8013191c9262fba9ec545e9aee9b4f819"
+  ],
+  "logo-inverse.png": [
+    "assets/01-标准横版/PNG/超强伟业-标准横版-白橙.png",
+    "11d505014084bc05b66497290768aa75aafa3aff2b70c0654e76b1a1e4639ba2"
+  ],
+  "logo-red.svg": [
+    "assets/01-标准横版/SVG/超强伟业-标准横版-节日红金.svg",
+    "e1ab65e377db072ad7f597300e5b0b1210d25087540f66451e9e46c1e8eda125"
+  ],
+  "logo-red.png": [
+    "assets/01-标准横版/PNG/超强伟业-标准横版-节日红金.png",
+    "3246a6513795075a2a55dda0ca636fcbafd55bdf9b44779d783439f895bd60f7"
+  ],
+  "logo-gold.svg": [
+    "assets/01-标准横版/SVG/超强伟业-标准横版-金标透明底.svg",
+    "138c7bfffc4231e00d3454aecccc7b9fbcc7b99734fedecf2a7a42c491a38557"
+  ],
+  "logo-gold.png": [
+    "assets/01-标准横版/PNG/超强伟业-标准横版-金标透明底.png",
+    "05addff13bbaa69fa6bc3ef505a29165e32cb5828a34689dbc5be5d6a1935b6c"
+  ],
+  "logo-red-bg.svg": [
+    "assets/01-标准横版/SVG/超强伟业-标准横版-红底金标.svg",
+    "07d5150874f736e9a96c61b50b4648e08e43267300f5ccf983fc1afc06bf3782"
+  ],
+  "logo-red-bg.png": [
+    "assets/01-标准横版/PNG/超强伟业-标准横版-红底金标.png",
+    "15eb0f19409f617ca4576acf23071aa1f9c6da0dbd1ac6925c331a4faa64dd55"
+  ],
+  "stack.svg": [
+    "assets/02-上下组合/SVG/超强伟业-上下组合-标准蓝橙.svg",
+    "d7ea4c8ebdd49b1561a89298c10c305180b25b6398170e8438646778c72f8089"
+  ],
+  "stack.png": [
+    "assets/02-上下组合/PNG/超强伟业-上下组合-标准蓝橙.png",
+    "eb714e45e2d46b31b11f03fbfb18a3a0630c70c79d8ab1758bc073ae8c48187c"
+  ],
+  "stack-flat.svg": [
+    "assets/02-上下组合/SVG/超强伟业-上下组合-双色平涂.svg",
+    "59f4a12c631d2d11ee86138cc78c6d8492a2d7c2e7c0dd7260ca3ac4c3f16e3d"
+  ],
+  "stack-flat.png": [
+    "assets/02-上下组合/PNG/超强伟业-上下组合-双色平涂.png",
+    "dceb2b759775c5796d472127fd2f5d675dc2a03ddd8b789b9a7860ed0985524d"
+  ],
+  "stack-blue.svg": [
+    "assets/02-上下组合/SVG/超强伟业-上下组合-单色蓝.svg",
+    "43b4cee50613a0bd00bf32f34c4b4e37700068155e41f7397771362f000ca072"
+  ],
+  "stack-blue.png": [
+    "assets/02-上下组合/PNG/超强伟业-上下组合-单色蓝.png",
+    "db921b4ca64295ed0c6270d4b2016e287eff42b2d44b4409da8e97a69c51ce64"
+  ],
+  "stack-black.svg": [
+    "assets/02-上下组合/SVG/超强伟业-上下组合-单色黑.svg",
+    "bfee4c15cb1cf7590adc521b185dd29e1edbdef9c8ddb9a16c465d6ab40aad2a"
+  ],
+  "stack-black.png": [
+    "assets/02-上下组合/PNG/超强伟业-上下组合-单色黑.png",
+    "5bf59076ecfc4851f3c6fd06547a160eea13ca1b23d4b0e54059d199fb2715e3"
+  ],
+  "stack-white.svg": [
+    "assets/02-上下组合/SVG/超强伟业-上下组合-纯白.svg",
+    "cc178ea442d9b571b7607b63ce3f748aee1b52264d5bee365ee77bd838600efc"
+  ],
+  "stack-white.png": [
+    "assets/02-上下组合/PNG/超强伟业-上下组合-纯白.png",
+    "29c8f8dfd0c29180c8f16479199c35f00cf87a9e82e33ac059255556ef9df001"
+  ],
+  "stack-inverse.svg": [
+    "assets/02-上下组合/SVG/超强伟业-上下组合-白橙.svg",
+    "3e34b4d34849cda8014499ef5fa1e76f42da3554120c7f0c868e8c8e5e33fa9f"
+  ],
+  "stack-inverse.png": [
+    "assets/02-上下组合/PNG/超强伟业-上下组合-白橙.png",
+    "577dc5542811bfbc8f2f67d9ae8cb83a4119ca3b575f5e7ba5c2c9158d781140"
+  ],
+  "stack-red.svg": [
+    "assets/02-上下组合/SVG/超强伟业-上下组合-节日红金.svg",
+    "5bde97301ceec646a96f534238bb5c77a8c716083eed080d6a37a3f5c55fca7b"
+  ],
+  "stack-red.png": [
+    "assets/02-上下组合/PNG/超强伟业-上下组合-节日红金.png",
+    "c848ba8a93b66fda5de4866c38df0e4ade885ecd0e76a874378f6e9e04e0cd60"
+  ],
+  "stack-gold.svg": [
+    "assets/02-上下组合/SVG/超强伟业-上下组合-金标透明底.svg",
+    "1dad05e806d9b78b1de501e7f487760d9e56cf3b6a08a54cf9d44fe747b3bac5"
+  ],
+  "stack-gold.png": [
+    "assets/02-上下组合/PNG/超强伟业-上下组合-金标透明底.png",
+    "85e56373710876dc59eeca72d58e6390bb9979055aa3327cd832cf5d91451b35"
+  ],
+  "stack-red-bg.svg": [
+    "assets/02-上下组合/SVG/超强伟业-上下组合-红底金标.svg",
+    "39b7c32333d3f8927313c00a3d915b1ef8fb1206cd9059adab796de1339c5912"
+  ],
+  "stack-red-bg.png": [
+    "assets/02-上下组合/PNG/超强伟业-上下组合-红底金标.png",
+    "91e2cca43cd28995b29a6c71d8b984e9b5a01f81b433a5fd2eb499e80d910d18"
+  ],
+  "short.svg": [
+    "assets/03-中文横版/SVG/超强伟业-中文横版-标准蓝橙.svg",
+    "a2c283da5b05222a32a640e0abab5e8867bf54db600874b91727641cb082fd54"
+  ],
+  "short.png": [
+    "assets/03-中文横版/PNG/超强伟业-中文横版-标准蓝橙.png",
+    "0a8b5d66086a37c3b889f5a0c514e2da9810978416d913c69e993738687a207a"
+  ],
+  "short-flat.svg": [
+    "assets/03-中文横版/SVG/超强伟业-中文横版-双色平涂.svg",
+    "90ad73ec73218b5ddfd9f6a4324e833cb1db9be8c14e6ca91b13a38e8ef7687d"
+  ],
+  "short-flat.png": [
+    "assets/03-中文横版/PNG/超强伟业-中文横版-双色平涂.png",
+    "de5f07c628849ebea8c51c4ce29b1c245a1bba0d1fdcfba0d79ad78a4155d1f4"
+  ],
+  "short-blue.svg": [
+    "assets/03-中文横版/SVG/超强伟业-中文横版-单色蓝.svg",
+    "9ecd908314b98a67402ab6a42d3fea61cb5eb820198b98503fba968c10466ba8"
+  ],
+  "short-blue.png": [
+    "assets/03-中文横版/PNG/超强伟业-中文横版-单色蓝.png",
+    "9e2a5be0775f647220037b85f636f733e1ef69f1dd9c8cbf25a0dff92c51ffe7"
+  ],
+  "short-black.svg": [
+    "assets/03-中文横版/SVG/超强伟业-中文横版-单色黑.svg",
+    "13de3e6d01bb30e3946c199d5397049879e3aa85787d626d7510edd4aa0799cb"
+  ],
+  "short-black.png": [
+    "assets/03-中文横版/PNG/超强伟业-中文横版-单色黑.png",
+    "b8b2f7892d92346618115af71e181b328ae75dd341a98961f665b188cceef583"
+  ],
+  "short-white.svg": [
+    "assets/03-中文横版/SVG/超强伟业-中文横版-纯白.svg",
+    "3f711b6d05d42ec0f974ce70449c6f1135c9a7fdc0853b26050673efda38f55b"
+  ],
+  "short-white.png": [
+    "assets/03-中文横版/PNG/超强伟业-中文横版-纯白.png",
+    "ddd5aa3bedca9771fead4022f62154506e062296d2d419ff8d5e8ac97f803821"
+  ],
+  "short-inverse.svg": [
+    "assets/03-中文横版/SVG/超强伟业-中文横版-白橙.svg",
+    "52c19923077433bb5bf18c99f31f448b13ac7b844caba96913c9eb4c0fd80253"
+  ],
+  "short-inverse.png": [
+    "assets/03-中文横版/PNG/超强伟业-中文横版-白橙.png",
+    "7d1d9543fcf83f3ee4758d12042d9b9b75e27d9852503d5bd507ed3351453fb3"
+  ],
+  "short-red.svg": [
+    "assets/03-中文横版/SVG/超强伟业-中文横版-节日红金.svg",
+    "c0586d584417ce2975168b0bf09c3b5f31c521c4bb5b7aa057a24cbc90d7f604"
+  ],
+  "short-red.png": [
+    "assets/03-中文横版/PNG/超强伟业-中文横版-节日红金.png",
+    "aa3b8c4037c259d9056be701f14918b71d749e71b18e605595d538670d30201c"
+  ],
+  "short-gold.svg": [
+    "assets/03-中文横版/SVG/超强伟业-中文横版-金标透明底.svg",
+    "5c507260b06f04025b58c254128ec0c571cfb639bd5ccd339021213784ca830d"
+  ],
+  "short-gold.png": [
+    "assets/03-中文横版/PNG/超强伟业-中文横版-金标透明底.png",
+    "73b63388ada9ae556bd73561c6ed7b707de45d6749566e43bfc215500172df6c"
+  ],
+  "short-red-bg.svg": [
+    "assets/03-中文横版/SVG/超强伟业-中文横版-红底金标.svg",
+    "8dd149d94fbcf122bce5099fa3921e1b61e1948d146babc0479f3929daa8c010"
+  ],
+  "short-red-bg.png": [
+    "assets/03-中文横版/PNG/超强伟业-中文横版-红底金标.png",
+    "8c8471820c9db711184c4b49097652dee56140d3c7b2964579ba27bd2297753e"
+  ],
+  "column.svg": [
+    "assets/04-中文竖排/SVG/超强伟业-中文竖排-标准蓝橙.svg",
+    "19d464b603cb463f1d9f09d760b949951f6008254f48363fed9f0db530fa4192"
+  ],
+  "column.png": [
+    "assets/04-中文竖排/PNG/超强伟业-中文竖排-标准蓝橙.png",
+    "6016b13dbb0283dda14322fa7a6686b7bfccc5f5d8aa80e39d173340356d4e74"
+  ],
+  "column-flat.svg": [
+    "assets/04-中文竖排/SVG/超强伟业-中文竖排-双色平涂.svg",
+    "aa3c73d8d42e1583de90c989c453d970c2df9e0a5361e2da7d36bedd34cc2954"
+  ],
+  "column-flat.png": [
+    "assets/04-中文竖排/PNG/超强伟业-中文竖排-双色平涂.png",
+    "83750820cf7277fafb6d2f668adba4d7067f2ae98af90f014ac43e839a08305f"
+  ],
+  "column-blue.svg": [
+    "assets/04-中文竖排/SVG/超强伟业-中文竖排-单色蓝.svg",
+    "f9cad2207731fc06bd3ebe1d00950b3b8a46942098a71b406ac299a48a7ff289"
+  ],
+  "column-blue.png": [
+    "assets/04-中文竖排/PNG/超强伟业-中文竖排-单色蓝.png",
+    "4352262a40d11689c86a27395e0dbd3740902f1d4dbb2baffb80d0298b24a9b1"
+  ],
+  "column-black.svg": [
+    "assets/04-中文竖排/SVG/超强伟业-中文竖排-单色黑.svg",
+    "71452a41ba5ca1b8627c46bc770a6c0a83f7c4f5b4041a281c44e1d29b04b3cd"
+  ],
+  "column-black.png": [
+    "assets/04-中文竖排/PNG/超强伟业-中文竖排-单色黑.png",
+    "4d376f2af77a8f115dd5d2fc71dda657db1800fdb343ff605895f7249767c287"
+  ],
+  "column-white.svg": [
+    "assets/04-中文竖排/SVG/超强伟业-中文竖排-纯白.svg",
+    "a2e00d2e3941704214b685502eccd04b7e8955248d949e1c3c454d4009c67498"
+  ],
+  "column-white.png": [
+    "assets/04-中文竖排/PNG/超强伟业-中文竖排-纯白.png",
+    "42cf2f13b41dda6a1fdb9ceb7f5e63967719cf0c8520656f55cfb709dd63f0bd"
+  ],
+  "column-inverse.svg": [
+    "assets/04-中文竖排/SVG/超强伟业-中文竖排-白橙.svg",
+    "b4e27a3b2001ba1e76f04f7ee7a40258194a69b1871ae5e42d1de565e9e1c6cc"
+  ],
+  "column-inverse.png": [
+    "assets/04-中文竖排/PNG/超强伟业-中文竖排-白橙.png",
+    "b485dcbe4d3e8f87121795d978a75bd0b002715d9ec1d5b39e5982a666bd4893"
+  ],
+  "column-red.svg": [
+    "assets/04-中文竖排/SVG/超强伟业-中文竖排-节日红金.svg",
+    "46d9c442bd05f9335a9493a3e6c83bb806b5c8ee0c88cd395fef1d906cc91cfc"
+  ],
+  "column-red.png": [
+    "assets/04-中文竖排/PNG/超强伟业-中文竖排-节日红金.png",
+    "cfe94c4bd10578bbbae04534d6fa4e5e6c8d28516c881a68476376099a698855"
+  ],
+  "column-gold.svg": [
+    "assets/04-中文竖排/SVG/超强伟业-中文竖排-金标透明底.svg",
+    "9a1c53a6978e9662113e5760326629c6230177c69879b068150a34555355fe67"
+  ],
+  "column-gold.png": [
+    "assets/04-中文竖排/PNG/超强伟业-中文竖排-金标透明底.png",
+    "fbd79c1b1a59c24fbfaffd62cb386cb94200ea049d9926a6b5f152b60058f86c"
+  ],
+  "column-red-bg.svg": [
+    "assets/04-中文竖排/SVG/超强伟业-中文竖排-红底金标.svg",
+    "e2eabcfb4cacd77ba9820fb5c124c43e4413a0c17cc073c01f3227473f5ee41c"
+  ],
+  "column-red-bg.png": [
+    "assets/04-中文竖排/PNG/超强伟业-中文竖排-红底金标.png",
+    "649488e8832ef7dbb6c8bfb9e8babe56ddf03f0b05b7cbc76cbc13cad7b40b7f"
+  ],
+  "mark.svg": [
+    "assets/05-独立图标/SVG/超强伟业-独立图标-标准蓝橙.svg",
+    "9389d51b0fad0c62fa589c95f19394bc775f6795644d693806239327826804b2"
+  ],
+  "mark.png": [
+    "assets/05-独立图标/PNG/超强伟业-独立图标-标准蓝橙.png",
+    "f8b6a06958c2acf194676691bef70a3a78f589f0df892f7cecbd1d2ce25851ed"
+  ],
+  "mark-flat.svg": [
+    "assets/05-独立图标/SVG/超强伟业-独立图标-双色平涂.svg",
+    "fd674ddbb770e70eb338cf33d8f3c70f22cf47f57b3ff601ab205bc606514fcb"
+  ],
+  "mark-flat.png": [
+    "assets/05-独立图标/PNG/超强伟业-独立图标-双色平涂.png",
+    "c901746f1ecc13e72b374c10da73d0dc997951057f6bfb4265c02d25c58404f7"
+  ],
+  "mark-blue.svg": [
+    "assets/05-独立图标/SVG/超强伟业-独立图标-单色蓝.svg",
+    "876b1d0e7c129755f13ea51d2e29e2d8c8381e3a9e11e8ddd72e9d7a0bdc5273"
+  ],
+  "mark-blue.png": [
+    "assets/05-独立图标/PNG/超强伟业-独立图标-单色蓝.png",
+    "0c6f8835244e14df9701ddc7a5cf310a02c2e7c8ed9632ee42debc5805432913"
+  ],
+  "mark-black.svg": [
+    "assets/05-独立图标/SVG/超强伟业-独立图标-单色黑.svg",
+    "53abfce85fb1702f029b9c7eb1e726325204662fe8912675dd7d3fb856519eb1"
+  ],
+  "mark-black.png": [
+    "assets/05-独立图标/PNG/超强伟业-独立图标-单色黑.png",
+    "a343b8431f0dbfb7bff4ee88cf748dcf95e0124d87b97b9964077b97bf2d6f92"
+  ],
+  "mark-white.svg": [
+    "assets/05-独立图标/SVG/超强伟业-独立图标-纯白.svg",
+    "d0b517c727e9276f9b8e1a1ffafa98fd8f1207811dece461467c9af9ab06d586"
+  ],
+  "mark-white.png": [
+    "assets/05-独立图标/PNG/超强伟业-独立图标-纯白.png",
+    "9fccaa58960e2c5f311bef8b76b2809db2ae6dffa7ee4f93037f8b70041e1d6e"
+  ],
+  "mark-inverse.svg": [
+    "assets/05-独立图标/SVG/超强伟业-独立图标-白橙.svg",
+    "62c2a09636841812e9e44dfcc4f354d53e3bd2020c1a544d7e5d91370e64e5f1"
+  ],
+  "mark-inverse.png": [
+    "assets/05-独立图标/PNG/超强伟业-独立图标-白橙.png",
+    "c76d7374bbf4427b04addad7365e4cd936220c3dcd49745f21cc79e831ec9b9a"
+  ],
+  "mark-red.svg": [
+    "assets/05-独立图标/SVG/超强伟业-独立图标-节日红金.svg",
+    "baef2c8ce2d305bf30d3510f93588dd4048a8ce6735ca0edf444b8dde95a3d44"
+  ],
+  "mark-red.png": [
+    "assets/05-独立图标/PNG/超强伟业-独立图标-节日红金.png",
+    "44d723586fcb1892fe7b1f565023c8b9c783b590418d1686f2c989b2416da56f"
+  ],
+  "mark-gold.svg": [
+    "assets/05-独立图标/SVG/超强伟业-独立图标-金标透明底.svg",
+    "09979a667fda7d550fc024ea2c5aea50e6360abef47089410e8e63d6ee5c5b69"
+  ],
+  "mark-gold.png": [
+    "assets/05-独立图标/PNG/超强伟业-独立图标-金标透明底.png",
+    "0f53e34dc12021590b01dde96ec7a35fba553d897b4aa59cc39b017d4d914ff0"
+  ],
+  "mark-red-bg.svg": [
+    "assets/05-独立图标/SVG/超强伟业-独立图标-红底金标.svg",
+    "3850bdafe547c876517d8b066503b3e389b445f73b4ae4df46fd959a4140c4f3"
+  ],
+  "mark-red-bg.png": [
+    "assets/05-独立图标/PNG/超强伟业-独立图标-红底金标.png",
+    "ddf82a25f9d3bf67e1b633e5f277c8228117561554bf7e44e69f9955e5725b42"
+  ],
+  "apple-touch-icon-light.png": [
+    "assets/06-头像与网站/01-标准蓝橙-白底/apple-touch-icon.png",
+    "961b304a941723001c09adf9476d226fb124b09743b241481f645e0558ca5661"
+  ],
+  "favicon-128-light.png": [
+    "assets/06-头像与网站/01-标准蓝橙-白底/favicon-128.png",
+    "b926fc95af4c17856f1bd1e62a66ed30bbdce6ebe76a1b19a8aeee78a51c0d57"
+  ],
+  "favicon-16-light.png": [
+    "assets/06-头像与网站/01-标准蓝橙-白底/favicon-16.png",
+    "09b15bab6e655e1bd193cb79d79559e3f4dd45a8ebfc3ecadf8a7165356a68b4"
+  ],
+  "favicon-192-light.png": [
+    "assets/06-头像与网站/01-标准蓝橙-白底/favicon-192.png",
+    "86764a2b2b392def1e927f57f9d5c544a8a33b3c1156b5b321f287afbd5bc327"
+  ],
+  "favicon-256-light.png": [
+    "assets/06-头像与网站/01-标准蓝橙-白底/favicon-256.png",
+    "227b4288be70acd511d1dcef9255fca974da56671de0fe552c9c5e15445488e6"
+  ],
+  "favicon-32-light.png": [
+    "assets/06-头像与网站/01-标准蓝橙-白底/favicon-32.png",
+    "eb06f7304bab68b0c48d6d5e1f8502975632fefe34a443cd2c3c1f3eadd93e5a"
+  ],
+  "favicon-48-light.png": [
+    "assets/06-头像与网站/01-标准蓝橙-白底/favicon-48.png",
+    "8cbc5e6161adb5a02900cc2a282cc7f3d85c15d1779d794540a03769c7f00439"
+  ],
+  "favicon-512-light.png": [
+    "assets/06-头像与网站/01-标准蓝橙-白底/favicon-512.png",
+    "e19e3fb4f05d77f4ff3902d4ddbb06c39eddbcdf4e1fb6fe3c02bcde689d03ca"
+  ],
+  "favicon-64-light.png": [
+    "assets/06-头像与网站/01-标准蓝橙-白底/favicon-64.png",
+    "c581f0e42a2be8d84705668514ddeb653c5d5238d329928e3dc635ae74678d41"
+  ],
+  "favicon-small-light.svg": [
+    "assets/06-头像与网站/01-标准蓝橙-白底/favicon-small.svg",
+    "579d125063d2023aeb0f517f7ca5cda7e46a0aa61886af07b4cfe10e18394627"
+  ],
+  "favicon-light.ico": [
+    "assets/06-头像与网站/01-标准蓝橙-白底/favicon.ico",
+    "e69209c0370e8935bb7b8c6070e87d563b507f12de29a5327713004599065718"
+  ],
+  "favicon-light.svg": [
+    "assets/06-头像与网站/01-标准蓝橙-白底/favicon.svg",
+    "b1fdb8384fd1f7257884a2f0079cc358fa9cbbf1752add60ab90887da5f2793a"
+  ],
+  "web-app-light.svg": [
+    "assets/06-头像与网站/01-标准蓝橙-白底/web-app.svg",
+    "c088120bcb65694ffb6e800d6f1bace60ed30d3f0e38328e2c1860cff2dfd947"
+  ],
+  "avatar.png": [
+    "assets/06-头像与网站/01-标准蓝橙-白底/超强伟业-头像-标准蓝橙-白底.png",
+    "b33a09ccc7a822ac601281521d9bc3ed75dfb601a39bc7601fbc74a7d5fe864b"
+  ],
+  "avatar.svg": [
+    "assets/06-头像与网站/01-标准蓝橙-白底/超强伟业-头像-标准蓝橙-白底.svg",
+    "71a166ddd23a0ee3ebc26f7589aadef6c18834bceda62cd72a81bf5437fd37a1"
+  ],
+  "apple-touch-icon.png": [
+    "assets/06-头像与网站/02-标准蓝橙-透明底/apple-touch-icon.png",
+    "7ebab73b11e8913db47e5be03d0697d9091cfbf1bce7bfa204eec6e85bb1a9bf"
+  ],
+  "favicon-128.png": [
+    "assets/06-头像与网站/02-标准蓝橙-透明底/favicon-128.png",
+    "b3704ecb9665bfa165721fab782306bf22a94985c39541cf21493e80106ff595"
+  ],
+  "favicon-16.png": [
+    "assets/06-头像与网站/02-标准蓝橙-透明底/favicon-16.png",
+    "694233bfe0a02d1f0ba0eff3e479c804e9cfe2f4c5b2a6ac2ddfb38d66c99803"
+  ],
+  "favicon-192.png": [
+    "assets/06-头像与网站/02-标准蓝橙-透明底/favicon-192.png",
+    "f25614c1af667efa03a72a9c396c92002be6416431f07d7c5ed23534c74807fc"
+  ],
+  "favicon-256.png": [
+    "assets/06-头像与网站/02-标准蓝橙-透明底/favicon-256.png",
+    "5c1312da041c4826d3ca8072365944b9742405889955473f5e576610277c6995"
+  ],
+  "favicon-32.png": [
+    "assets/06-头像与网站/02-标准蓝橙-透明底/favicon-32.png",
+    "f537698276449ff8bd7795ef22a5612e10ce772b10023a101eed125f78b8f9d9"
+  ],
+  "favicon-48.png": [
+    "assets/06-头像与网站/02-标准蓝橙-透明底/favicon-48.png",
+    "f11544b3b0865d20b47aec363a29c3cc47b6d0171b3611891e43a6a915940d6d"
+  ],
+  "favicon-512.png": [
+    "assets/06-头像与网站/02-标准蓝橙-透明底/favicon-512.png",
+    "98dfebca065d7d7d924ad81e688ef5a6a496400e270957b023fbb544724c621a"
+  ],
+  "favicon-64.png": [
+    "assets/06-头像与网站/02-标准蓝橙-透明底/favicon-64.png",
+    "65896550edd3ec23eeb7144d9cb14d72c7c7c720932bcc7e931357e3ac3473da"
+  ],
+  "favicon-small.svg": [
+    "assets/06-头像与网站/02-标准蓝橙-透明底/favicon-small.svg",
+    "22814b4cc4a61c8edff465afe9b58907b34f4e76fedc3e9863d6d07c77b58c8d"
+  ],
+  "favicon.ico": [
+    "assets/06-头像与网站/02-标准蓝橙-透明底/favicon.ico",
+    "409e993199d9541620bf2e2f59a80528a781483666f749f7b7567732a9182d07"
+  ],
+  "favicon.svg": [
+    "assets/06-头像与网站/02-标准蓝橙-透明底/favicon.svg",
+    "8037605f5b7b0c070c05243963693853d936fa1e70298899087e3dd27fc97796"
+  ],
+  "web-app.svg": [
+    "assets/06-头像与网站/02-标准蓝橙-透明底/web-app.svg",
+    "de06127491dd55c351b67979fee41399743c807a15d2096acea744b52d33e62b"
+  ],
+  "avatar-transparent.png": [
+    "assets/06-头像与网站/02-标准蓝橙-透明底/超强伟业-头像-标准蓝橙-透明底.png",
+    "f3853f6c42b1b23d78264d0777d7fbd1d192e91128be357007aed6f80842de8e"
+  ],
+  "avatar-transparent.svg": [
+    "assets/06-头像与网站/02-标准蓝橙-透明底/超强伟业-头像-标准蓝橙-透明底.svg",
+    "11ce8aa91dd88b57ecd1770faa6cb34142b5ce02b1ca533ac50eea0ba4917d14"
+  ],
+  "apple-touch-icon-blue.png": [
+    "assets/06-头像与网站/03-蓝底白橙/apple-touch-icon.png",
+    "d3026c238f484dd0706ae5bea76cb10d47e273f492c282b64d30a532d2447d63"
+  ],
+  "favicon-128-blue.png": [
+    "assets/06-头像与网站/03-蓝底白橙/favicon-128.png",
+    "62c3b95da60529ad84a2dc19c47ba5d6105adcd30205d470d9545328e21a9ab6"
+  ],
+  "favicon-16-blue.png": [
+    "assets/06-头像与网站/03-蓝底白橙/favicon-16.png",
+    "ced1fef64017ddbb13c9049fba84dadfefd6b6a177aeb01d12e4d896b7b46684"
+  ],
+  "favicon-192-blue.png": [
+    "assets/06-头像与网站/03-蓝底白橙/favicon-192.png",
+    "b1ef8dc0f3d9d19558405e6118ca1f12ec0ffb2be9a832030fa6ab89343ca28e"
+  ],
+  "favicon-256-blue.png": [
+    "assets/06-头像与网站/03-蓝底白橙/favicon-256.png",
+    "80a48aaac59a4ceba68c9d4d888af7412206eb66a4f9bf0a7ed58089d49f9923"
+  ],
+  "favicon-32-blue.png": [
+    "assets/06-头像与网站/03-蓝底白橙/favicon-32.png",
+    "5348305d90c3fbb4b62421b4202f83b0de30d444b0260b4897def9b2f64afe4a"
+  ],
+  "favicon-48-blue.png": [
+    "assets/06-头像与网站/03-蓝底白橙/favicon-48.png",
+    "ad99e7357da4ba50303ea1dc7f125ef874004eb59a9ad2100f61a204982e5db8"
+  ],
+  "favicon-512-blue.png": [
+    "assets/06-头像与网站/03-蓝底白橙/favicon-512.png",
+    "2b1d66db1760203789fdc88535977ef8fd4aa5f7b27f10427ac7639a9b52b909"
+  ],
+  "favicon-64-blue.png": [
+    "assets/06-头像与网站/03-蓝底白橙/favicon-64.png",
+    "089688fadbf5279d95ca38826e556007be0236d02887b91e0956e69ff9380557"
+  ],
+  "favicon-small-blue.svg": [
+    "assets/06-头像与网站/03-蓝底白橙/favicon-small.svg",
+    "a6bdf68f7bae80d64d54bf7bfd1bf9996b7fb168c450bc450b26ae5063790ee3"
+  ],
+  "favicon-blue.ico": [
+    "assets/06-头像与网站/03-蓝底白橙/favicon.ico",
+    "a00b3272319e2226a97b62a7db1b22685dfc996eca814986030df55d35b225fe"
+  ],
+  "favicon-blue.svg": [
+    "assets/06-头像与网站/03-蓝底白橙/favicon.svg",
+    "89fd09a8a2d923649e6aa1b5453a177aa813736d8a22d4b23de82f49a6db2bf5"
+  ],
+  "web-app-blue.svg": [
+    "assets/06-头像与网站/03-蓝底白橙/web-app.svg",
+    "aed0b1c153dd5dcc0c1c816227140960ffc8d0a385a54b66e49147e98cee256d"
+  ],
+  "avatar-blue.png": [
+    "assets/06-头像与网站/03-蓝底白橙/超强伟业-蓝底头像.png",
+    "5bd3471f40eb93c9d23db154355bd7f4a86da03c80396f137c12e1ca8d4f8017"
+  ],
+  "avatar-blue.svg": [
+    "assets/06-头像与网站/03-蓝底白橙/超强伟业-蓝底头像.svg",
+    "166a5e97691fe0a2fa5ef54114f825eab2d184cb8abf464891674b6b55abeb59"
+  ],
+  "apple-touch-icon-red-light.png": [
+    "assets/06-头像与网站/04-节日红金-白底/apple-touch-icon.png",
+    "8786ebbef5781136cb2afe11f6f5ac5e769f488375d31cac5c1b062a2d5fc21a"
+  ],
+  "favicon-128-red-light.png": [
+    "assets/06-头像与网站/04-节日红金-白底/favicon-128.png",
+    "a489a360edb3e5a93c709c1ce3cbb614a3cff76e659ac00e3ce90a18fd5d14c4"
+  ],
+  "favicon-16-red-light.png": [
+    "assets/06-头像与网站/04-节日红金-白底/favicon-16.png",
+    "0075d0b5b15a51ea3904613db20a7c0dc9ad2e86435be941c21b59b66643a195"
+  ],
+  "favicon-192-red-light.png": [
+    "assets/06-头像与网站/04-节日红金-白底/favicon-192.png",
+    "e871cfe9b2bcd9210e094f50980e1c651bf4ad6eddb13941985ce391ab507e77"
+  ],
+  "favicon-256-red-light.png": [
+    "assets/06-头像与网站/04-节日红金-白底/favicon-256.png",
+    "b54e4eb801e72b335e2551e26908dc6ca6fc4e2d8458b997570da6c232ab7d5c"
+  ],
+  "favicon-32-red-light.png": [
+    "assets/06-头像与网站/04-节日红金-白底/favicon-32.png",
+    "e20e8482470e37fe4ea7f74d6c7a8085724d7f461c5d1cf5965bf640c02e36b3"
+  ],
+  "favicon-48-red-light.png": [
+    "assets/06-头像与网站/04-节日红金-白底/favicon-48.png",
+    "9ee8f847b6e8951365ac4b4c2834b6bee8a69e9be0b6150be15a88614df95f3a"
+  ],
+  "favicon-512-red-light.png": [
+    "assets/06-头像与网站/04-节日红金-白底/favicon-512.png",
+    "64b54e411675bb66441ca57aff422d7315a3f8b5c172458fde09038bf1bb0206"
+  ],
+  "favicon-64-red-light.png": [
+    "assets/06-头像与网站/04-节日红金-白底/favicon-64.png",
+    "8c9ed7a3193bd865184af61823d5a01528b89b33ba48aefeefb0b554730af85d"
+  ],
+  "favicon-small-red-light.svg": [
+    "assets/06-头像与网站/04-节日红金-白底/favicon-small.svg",
+    "6322e6e5e7be5195b45ffd992cd4a43ca16ede66d27347c556f915f5834f1bf7"
+  ],
+  "favicon-red-light.ico": [
+    "assets/06-头像与网站/04-节日红金-白底/favicon.ico",
+    "74d7c9af05760e8ea5372035744451ede9ed76fa0310c2340578a73e1b367e37"
+  ],
+  "favicon-red-light.svg": [
+    "assets/06-头像与网站/04-节日红金-白底/favicon.svg",
+    "77cfb11737d21214a5a16b9ac8cec973ee0563cc301f509e7ad7bf3a302ce14c"
+  ],
+  "web-app-red-light.svg": [
+    "assets/06-头像与网站/04-节日红金-白底/web-app.svg",
+    "8cba93e7fffec7cbbfef8ae9388222a40a14b4edb86850baf2f6e3dcb93b0f55"
+  ],
+  "avatar-red-light.png": [
+    "assets/06-头像与网站/04-节日红金-白底/超强伟业-红金头像-白底.png",
+    "5aac3d529a2ced311b2340057d16ebad830cdec631e9967d808ee595ab9cec05"
+  ],
+  "avatar-red-light.svg": [
+    "assets/06-头像与网站/04-节日红金-白底/超强伟业-红金头像-白底.svg",
+    "72889e806147f543bc879e9f4ddf287e77cefb8a9044224cb8e720c8f83a7d62"
+  ],
+  "apple-touch-icon-red-transparent.png": [
+    "assets/06-头像与网站/05-节日红金-透明底/apple-touch-icon.png",
+    "8a26709e5e176cf816579d11e721c58189a262c250028834de425dd30a8a21fa"
+  ],
+  "favicon-128-red-transparent.png": [
+    "assets/06-头像与网站/05-节日红金-透明底/favicon-128.png",
+    "a358f05184178ca9016b962ee041991f1e6db5648590210ef295891d08961320"
+  ],
+  "favicon-16-red-transparent.png": [
+    "assets/06-头像与网站/05-节日红金-透明底/favicon-16.png",
+    "75f7b194ce3323cd073c202c9b38d1c237ea3d16af64b06c7b029fd9d9345a6a"
+  ],
+  "favicon-192-red-transparent.png": [
+    "assets/06-头像与网站/05-节日红金-透明底/favicon-192.png",
+    "4114ef65473fbf2b3db98b6c9578364b7d99040b4e8170b8008092b99be89f68"
+  ],
+  "favicon-256-red-transparent.png": [
+    "assets/06-头像与网站/05-节日红金-透明底/favicon-256.png",
+    "5dbbc52b7fc1f2294f3d842abf53b60617daf16afd9cd9aa187ff4ef316bff19"
+  ],
+  "favicon-32-red-transparent.png": [
+    "assets/06-头像与网站/05-节日红金-透明底/favicon-32.png",
+    "b20e14729a58ac7aaf812b86f875a3b2abc0090108992b23007a688944abf28d"
+  ],
+  "favicon-48-red-transparent.png": [
+    "assets/06-头像与网站/05-节日红金-透明底/favicon-48.png",
+    "9ed4651aae1f5c5da94307de663c1af54297b99cce77c6f953b030a5015b8406"
+  ],
+  "favicon-512-red-transparent.png": [
+    "assets/06-头像与网站/05-节日红金-透明底/favicon-512.png",
+    "d4f3d08c390a6211cf4288472c283c982c54a6329929edd2725b291eebbfd969"
+  ],
+  "favicon-64-red-transparent.png": [
+    "assets/06-头像与网站/05-节日红金-透明底/favicon-64.png",
+    "9d5edece82663cbe8e39c92c5b9486ea6f3b8bc5e2b233c8ccc7b62e53594a28"
+  ],
+  "favicon-small-red-transparent.svg": [
+    "assets/06-头像与网站/05-节日红金-透明底/favicon-small.svg",
+    "3eae983ab6623f300759a2f6f8b9c052dcdee6c2835fd62ab544ac38af14a2e3"
+  ],
+  "favicon-red-transparent.ico": [
+    "assets/06-头像与网站/05-节日红金-透明底/favicon.ico",
+    "550537b49be92a932618c22e31b0164c2e707a552f1797d0835ed3268cca2db8"
+  ],
+  "favicon-red-transparent.svg": [
+    "assets/06-头像与网站/05-节日红金-透明底/favicon.svg",
+    "707b8d2ecf8da1712a6337659cdd38da872d6342f8c6b35cb51ea07f0538694f"
+  ],
+  "web-app-red-transparent.svg": [
+    "assets/06-头像与网站/05-节日红金-透明底/web-app.svg",
+    "fd0e90d2f87af126026fb4ad4f21b927709a603c8a34b0f409b0beb4126562f0"
+  ],
+  "avatar-red-transparent.png": [
+    "assets/06-头像与网站/05-节日红金-透明底/超强伟业-红金头像-透明底.png",
+    "4154474b4ed2ffa7b8a10d7b27fa6dbcb4a517ee9e94741669bd1ccec23bd575"
+  ],
+  "avatar-red-transparent.svg": [
+    "assets/06-头像与网站/05-节日红金-透明底/超强伟业-红金头像-透明底.svg",
+    "25489328a6a5417230f65887701ac7233a17b5444d1d058aa811d9e5b3bfe0ab"
+  ],
+  "apple-touch-icon-red-bg.png": [
+    "assets/06-头像与网站/06-节日红金-红底/apple-touch-icon.png",
+    "175d3ccd52d76d894393f93c2f86d6c6e3fdf4c77d4b7b5c056ac768e3a09099"
+  ],
+  "favicon-128-red-bg.png": [
+    "assets/06-头像与网站/06-节日红金-红底/favicon-128.png",
+    "3a427da7036001501189419eedffc3c2ef30ed83b379a81a68e1c866968315e1"
+  ],
+  "favicon-16-red-bg.png": [
+    "assets/06-头像与网站/06-节日红金-红底/favicon-16.png",
+    "2aade43a178036b3fa3c6c604269aed465c793b8c79792f410bb667a86a933a8"
+  ],
+  "favicon-192-red-bg.png": [
+    "assets/06-头像与网站/06-节日红金-红底/favicon-192.png",
+    "45a65a7f7a8812e2e8743383e894339ac179a3cc0fd7a4726c97cf7711521ebf"
+  ],
+  "favicon-256-red-bg.png": [
+    "assets/06-头像与网站/06-节日红金-红底/favicon-256.png",
+    "7f95f553b8ddfc77c2a08cbe022ea57d3c2c70b5ec28d5ce7068cea4db146004"
+  ],
+  "favicon-32-red-bg.png": [
+    "assets/06-头像与网站/06-节日红金-红底/favicon-32.png",
+    "e86c2b1346555150ae89baa2c910e6e1cba59ac9ccbb51c7589f32045fe54dbb"
+  ],
+  "favicon-48-red-bg.png": [
+    "assets/06-头像与网站/06-节日红金-红底/favicon-48.png",
+    "5cc40cda85167e4172146e3481b96623f16bed6aab305f68a0e399299e087928"
+  ],
+  "favicon-512-red-bg.png": [
+    "assets/06-头像与网站/06-节日红金-红底/favicon-512.png",
+    "f3b19a9f5d51b1c2dd42df8089313e2ba5a7da5a4e6e5989d144d1742f004e9e"
+  ],
+  "favicon-64-red-bg.png": [
+    "assets/06-头像与网站/06-节日红金-红底/favicon-64.png",
+    "4710dc67bb0ebb59c1ba5c7b2265278bcc6d7fcf1a3695751dc4c8aef51a9e01"
+  ],
+  "favicon-small-red-bg.svg": [
+    "assets/06-头像与网站/06-节日红金-红底/favicon-small.svg",
+    "f01571dbc2ac417ad7bcf3a4fd5fe857f855e7d7259ffff15c1e13f080e6bd37"
+  ],
+  "favicon-red-bg.ico": [
+    "assets/06-头像与网站/06-节日红金-红底/favicon.ico",
+    "45086ec4765e62a5c08e2cbc090906947bb68726afa8b472b9d4396dc9dfdc0c"
+  ],
+  "favicon-red-bg.svg": [
+    "assets/06-头像与网站/06-节日红金-红底/favicon.svg",
+    "88feda327c2ab50041386a2cfebdbc87d69f9c926359bf84708733438390ad9a"
+  ],
+  "web-app-red-bg.svg": [
+    "assets/06-头像与网站/06-节日红金-红底/web-app.svg",
+    "15634755eed6e49d9da9b46bb86fba8c863a134ef7b8aa2e9731510836b02566"
+  ],
+  "avatar-red-bg.png": [
+    "assets/06-头像与网站/06-节日红金-红底/超强伟业-红底金标头像.png",
+    "872b52909044812d4bf289017b7a787841d33af7b0f320e7833db864b40f8646"
+  ],
+  "avatar-red-bg.svg": [
+    "assets/06-头像与网站/06-节日红金-红底/超强伟业-红底金标头像.svg",
+    "1e2e4e32be86be5020c2b8c7e6797a4b2a77decea13cf72572ddaf4d33227740"
+  ],
+  "cqwy-brand.ttf": [
+    "webfont/cqwy-brand.ttf",
+    "cce7ba59f62902fadd3d0dcb3c7cd6b808562b7fbbc478c9d66abfa4c047ae4b"
+  ],
+  "cqwy-brand.woff": [
+    "webfont/cqwy-brand.woff",
+    "9757d436e87d4212949bc822ef1076c45d2ad46e5d11fb2075113b3dfabacf92"
+  ],
+  "cqwy-brand.woff2": [
+    "webfont/cqwy-brand.woff2",
+    "dd20148017eae50319046dca9966bbddd335798fa4b0acd037b0678cf7727f14"
+  ],
+  "cqwy-inline.css": [
+    "webfont/cqwy-inline.css",
+    "274216339137b5ab2bfd2d1e2eb6a1972b6d05dc5267f7978782cd08536ca779"
+  ],
+  "cqwy.css": [
+    "webfont/cqwy.css",
+    "f3b2a7dd89467435ced98073ede9747deba797905de83a22ff87b24fd4352c9a"
+  ]
+}

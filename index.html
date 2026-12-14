@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>超强伟业 · 品牌资源库</title>
+<meta name="description" content="预览与下载超强伟业 V3 品牌标志、头像、网站图标与 CQWY Brand 网页字体。">
+<link rel="icon" href="./assets/06-头像与网站/02-标准蓝橙-透明底/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./webfont/cqwy.css">
+<link rel="stylesheet" href="./site.css">
+<script defer src="./catalog.js"></script>
+<script defer src="./site.js"></script>
+</head>
+<body>
+<header class="mast"><div class="wrap toprow">
+<a href="#logos" class="brand" aria-label="超强伟业品牌资源库首页"><img width="131" height="37" src="./assets/01-标准横版/SVG/超强伟业-标准横版-标准蓝橙.svg" alt="超强伟业"><b>品牌资源库</b></a>
+<nav aria-label="资源分类"><a href="#logos">品牌标志</a><a href="#icons">头像与图标</a><a href="#fonts">网页字体</a><a href="#skill">Skill 用法</a></nav>
+<div class="headtools">
+<a aria-label="GitHub 仓库" title="GitHub 仓库" class="github" href="https://github.com/suplaser/logo" target="_blank" rel="noopener noreferrer" data-i="github"></a>
+<button type="button" class="pack" id="packages" data-i="box">下载资源包</button>
+</div>
+</div></header>
+<main class="wrap">
+<div class="titlebar"><div class="tit"><h1 id="heading">品牌标志</h1><span class="version">V3</span></div><button class="help" data-i="book" id="help">使用指南</button></div>
+<section class="workspace" aria-label="预览及下载">
+<div class="stage" id="stage" data-bg="grid">
+<div class="st-top"><div class="seg tone" id="bg" aria-label="预览背景"></div>
+<button class="square" id="expand" title="放大预览" aria-label="放大预览" data-i="expand"></button></div>
+<div class="viewport" id="viewport"><div class="display" id="display"></div></div>
+<div class="st-bottom"><span class="measure" id="measure"></span><div class="zoom" id="zoom"><button id="minus" title="缩小" aria-label="缩小" data-i="minus"></button><button id="reset" title="重置缩放">100%</button><button id="plus" title="放大" aria-label="放大" data-i="plus"></button></div></div>
+</div>
+<div class="settings" id="config"></div>
+</section>
+<section class="below" id="below"></section>
+<section id="skill" hidden aria-label="Skill 安装与用法">
+  <div class="skill-main">
+    <article class="install">
+      <h2>在 Codex 中安装</h2>
+      <p>复制下面的指令，发给 Codex。安装后，在项目中输入 <code>$suplaser-logo</code>，再说明要放在哪里、用什么配色。</p>
+      <div class="command"><code id="installer">$skill-installer 请从 https://github.com/suplaser/logo/tree/main/skills/suplaser-logo 安装 suplaser-logo</code><button data-copy="installer" data-i="copy">复制安装指令</button></div>
+      <p>在 ChatGPT 中已安装的用户，输入 <code>@</code> 选择「超强伟业品牌标志」即可使用。</p>
+      <a class="source" href="https://github.com/suplaser/logo/tree/main/skills/suplaser-logo" data-i="github" target="_blank" rel="noopener noreferrer">查看 Skill 源码</a>
+    </article>
+    <article class="try-skill">
+      <h2>使用当前选择</h2>
+      <p>在其他标签页选好样式，回到这里即可复制对应的指令。</p>
+      <div class="skill-preview" id="skill-preview"></div>
+      <p id="request"></p>
+      <button class="primary" data-copy="request" data-i="copy">复制使用指令</button>
+    </article>
+  </div>
+  <h2 class="examples-heading">常用示例</h2>
+  <div class="examples">
+    <article><h3>官网页眉</h3><p id="ex-web">$suplaser-logo 在页眉加入蓝橙标准横版 SVG，高度 40px，等比缩放，并配置浏览器图标。</p><button data-copy="ex-web" data-i="copy">复制示例</button></article>
+    <article><h3>节日头像</h3><p id="ex-avatar">$suplaser-logo 导出 1024 × 1024 的红底金标 PNG 头像，保持圆环居中，检查圆形裁切效果。</p><button data-copy="ex-avatar" data-i="copy">复制示例</button></article>
+    <article><h3>网页字体</h3><p id="ex-font">$suplaser-logo 用内嵌 CSS 在深色导航栏显示白橙横版标志，高度 36px，并添加无障碍名称。</p><button data-copy="ex-font" data-i="copy">复制示例</button></article>
+  </div>
+  <details class="cli"><summary>在本地用 Python 导出文件</summary>
+    <p>在仓库根目录用 Python 3 执行。第一行按名称查找，第二行将蓝橙横版、透明底图标和内嵌字体样式导出到 <code>public/brand</code>。已有不同内容的同名文件会保留。</p>
+    <div class="command"><code id="local-export">python3 skills/suplaser-logo/scripts/export.py --list 标准横版
+python3 skills/suplaser-logo/scripts/export.py logo.svg favicon.svg cqwy-inline.css --out public/brand</code><button data-copy="local-export" data-i="copy">复制命令</button></div>
+  </details>
+</section>
+<noscript>请启用 JavaScript 浏览全部样式，或直接下载 <a href="./downloads/超强伟业-标志套装-v3.zip">V3 标志包</a> 和 <a href="./downloads/cqwy-webfont.zip">网页字体包</a>。</noscript>
+</main>
+<footer class="wrap"><span>© <span id="year">2026</span> 超强伟业 版权所有</span><span lang="en">CHAO QIANG WEI YE</span></footer>
+<dialog id="popup" aria-labelledby="modalTitle"><div class="dialog-head"><h2 id="modalTitle"></h2><button type="button" class="square" id="dismiss" aria-label="关闭" data-i="close"></button></div><div id="inside"></div></dialog>
+<div id="feedback" role="status" aria-live="polite"></div>
+</body>
+</html>

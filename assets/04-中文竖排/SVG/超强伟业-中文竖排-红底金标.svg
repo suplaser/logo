@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="1836" viewBox="0 0 560 1836">
+  <title>超强伟业 · 中文竖排 · 红底金标</title>
+  <defs>
+    <linearGradient id="halo" gradientUnits="userSpaceOnUse" x1="116.784263" y1="129.196601" x2="443.202835" y2="482.479344">
+      <stop offset="0" stop-color="#FFE8A3" />
+      <stop offset="0.26" stop-color="#FFEDB2" />
+      <stop offset="0.51" stop-color="#F0BC4E" />
+      <stop offset="0.73" stop-color="#FFE99F" />
+      <stop offset="1" stop-color="#E6AB33" />
+    </linearGradient>
+    <linearGradient id="gold-rays" gradientUnits="userSpaceOnUse" x1="280" y1="302" x2="383.6859" y2="482.49027">
+      <stop offset="0" stop-color="#EBAE3D" />
+      <stop offset="0.53" stop-color="#FFE397" />
+      <stop offset="1" stop-color="#FFEFB6" />
+    </linearGradient>
+    <linearGradient id="letters" gradientUnits="userSpaceOnUse" x1="128.75" y1="603.5" x2="128.75" y2="1726">
+      <stop offset="0" stop-color="#FFEDA8" />
+      <stop offset="0.44" stop-color="#FFE391" />
+      <stop offset="1" stop-color="#F5C357" />
+    </linearGradient>
+  </defs>
+  <rect width="560" height="1836" fill="#D70C18" />
+  <g id="symbol" aria-label="图形标志">
+    <path id="ring" fill="url(#halo)" d="M280 494A192 192 0 1 1 446.27686 398L363.13846 350A96 96 0 1 0 280 398Z" />
+    <g id="rays" fill="url(#gold-rays)">
+      <path id="ray-35" d="M280 302L462.17254 418.05674A216 216 0 0 1 451.36432 433.49246Z" />
+      <path id="ray-45" d="M280 302L439.25188 447.9275A216 216 0 0 1 425.9275 461.25188Z" />
+      <path id="ray-55" d="M280 302L411.49246 473.36432A216 216 0 0 1 396.05674 484.17254Z" />
+      <path id="ray-65" d="M280 302L379.7377 493.59434A216 216 0 0 1 362.6596 501.55796Z" />
+      <path id="ray-75" d="M280 302L344.95246 508.00286A216 216 0 0 1 326.75098 512.87996Z" />
+      <path id="ray-85" d="M280 302L308.19364 516.15212A216 216 0 0 1 289.4218 517.79444Z" />
+    </g>
+  </g>
+  <g id="chinese" aria-label="超强伟业" fill="url(#letters)" fill-rule="evenodd">
+    <path id="glyph-01-chao" d="M176.5 603.5H226V620H250V643H226V672.5H250V693.5H226V730H249.5V754H226V812Q237.5 816 259.5 816H427.5Q426.5 828.5 421 841H242.5Q226.5 841 212.5 838.5L170.5 831L167.5 841H132.5Q135.5 793.5 135.5 709H162V805.5L177.5 809.5V693.5H133V672.5H176.5V643H133.5V620H176.5ZM257 605H425.5V664A28 28 0 0 1 397.5 692H368Q373.5 681.5 373.5 668.5V627H325.5L317 692H267.5L276 627H257ZM257.5 701.5H425V777A28 28 0 0 1 397 805H257.5ZM308 724V782H363.5A9.5 9.5 0 0 0 373 772.5V724Z" />
+    <path id="glyph-02-qiang" d="M134.25 900H228.25V974.5H176.75V1014H228.25V1104A32 32 0 0 1 196.25 1136H134.25V1112H168.25A9.5 9.5 0 0 0 177.75 1102.5V1035.5H134.25V953.5H180.75V923H134.25ZM240.25 900H425.75V944.5A29 29 0 0 1 396.75 973.5H357.75V987H425.75V1061.5A27.5 27.5 0 0 1 398.25 1089H358.25V1112.5H378.25A5 5 0 0 0 383.25 1107.5V1099H425.75V1112A24 24 0 0 1 401.75 1136H238.75V1112.5H305.25V1089H239.75V987H306.25V973.5H240.25ZM288.25 923V951H367.25A9 9 0 0 0 376.25 942V923ZM281.25 1009.5V1067.5H306.25V1009.5ZM358.25 1009.5V1067.5H374.25A9 9 0 0 0 383.25 1058.5V1009.5Z" />
+    <path id="glyph-03-wei" d="M133.75 1204.5L203.75 1193.5V1431H147.75V1228H133.75ZM262.25 1193.5H321.75V1205H426.25V1229.5H321.75V1248.5H425.25V1270H321.75V1295H425.25V1404.5A26.5 26.5 0 0 1 398.75 1431H342.25V1406H359.25A9.5 9.5 0 0 0 368.75 1396.5V1319H321.75V1431H262.25V1319H216.75V1295H262.25V1270H217.25V1248.5H262.25V1229.5H216.25V1205H262.25Z" />
+    <path id="glyph-04-ye" d="M175.25 1490H238.75V1701.5H313.25V1490H377.25V1551.5Q407.25 1539.5 430.25 1534.5V1566L377.25 1584.5V1701.5H431.25V1726H129.75V1701.5H175.25V1583.5L128.75 1566.5V1535Q150.25 1540.5 175.25 1550.5Z" />
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>超强伟业 · 网站图标 · 标准蓝橙 · 透明底</title>
+  <defs>
+    <radialGradient id="gold-orange" gradientUnits="userSpaceOnUse" cx="512" cy="512" r="468">
+      <stop offset="0" stop-color="#F5C757" />
+      <stop offset="0.22" stop-color="#F7BC41" />
+      <stop offset="0.4" stop-color="#EF9017" />
+      <stop offset="1" stop-color="#E35F0D" />
+    </radialGradient>
+  </defs>
+  <g id="symbol" aria-label="图形标志">
+    <path id="ring" fill="#144B90" d="M512 928A416 416 0 1 1 872.26653 720L692.13333 616A208 208 0 1 0 512 720Z" />
+    <g id="rays" fill="url(#gold-orange)">
+      <path id="ray-35" d="M512 512L906.70717 763.45627A468 468 0 0 1 883.28936 796.90033Z" />
+      <path id="ray-45" d="M512 512L857.04574 828.17625A468 468 0 0 1 828.17625 857.04574Z" />
+      <path id="ray-55" d="M512 512L796.90033 883.28936A468 468 0 0 1 763.45627 906.70717Z" />
+      <path id="ray-65" d="M512 512L728.09835 927.12107A468 468 0 0 1 691.0958 944.37558Z" />
+      <path id="ray-75" d="M512 512L652.73033 958.33953A468 468 0 0 1 613.29379 968.90658Z" />
+      <path id="ray-85" d="M512 512L573.08622 975.99626A468 468 0 0 1 532.4139 979.55462Z" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>超强伟业 · 节日红金 · 头像 · 红底</title>
+  <defs>
+    <linearGradient id="halo" gradientUnits="userSpaceOnUse" x1="205.970493" y1="187.993627" x2="818.005317" y2="850.398771">
+      <stop offset="0" stop-color="#FFE8A3" />
+      <stop offset="0.26" stop-color="#FFEDB2" />
+      <stop offset="0.51" stop-color="#F0BC4E" />
+      <stop offset="0.73" stop-color="#FFE99F" />
+      <stop offset="1" stop-color="#E6AB33" />
+    </linearGradient>
+    <linearGradient id="gold-rays" gradientUnits="userSpaceOnUse" x1="512" y1="512" x2="706.411062" y2="850.419256">
+      <stop offset="0" stop-color="#EBAE3D" />
+      <stop offset="0.53" stop-color="#FFE397" />
+      <stop offset="1" stop-color="#FFEFB6" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1024" height="1024" rx="0" fill="#D70C18" />
+  <g id="symbol" aria-label="图形标志">
+    <path id="ring" fill="url(#halo)" d="M512 872A360 360 0 1 1 823.769113 692L667.884613 602A180 180 0 1 0 512 692Z" />
+    <g id="rays" fill="url(#gold-rays)">
+      <path id="ray-35" d="M512 512L853.573512 729.606387A405 405 0 0 1 833.3081 758.548363Z" />
+      <path id="ray-45" d="M512 512L810.597275 785.614063A405 405 0 0 1 785.614063 810.597275Z" />
+      <path id="ray-55" d="M512 512L758.548363 833.3081A405 405 0 0 1 729.606387 853.573512Z" />
+      <path id="ray-65" d="M512 512L699.008188 871.239388A405 405 0 0 1 666.98675 886.171175Z" />
+      <path id="ray-75" d="M512 512L633.785862 898.255363A405 405 0 0 1 599.658087 907.399925Z" />
+      <path id="ray-85" d="M512 512L564.863075 913.535225A405 405 0 0 1 529.665875 916.614575Z" />
+    </g>
+  </g>
+</svg>
