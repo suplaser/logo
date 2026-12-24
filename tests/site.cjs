@@ -11,7 +11,15 @@ const api = {
   localStorage:{setItem(key,value){this.value=value;},getItem(){return this.value;}},
   assert
 };
+for (const file of ['index.html','webfont/index.html','webfont/cqwy-preview.html']) {
+  const page=fs.readFileSync(file,'utf8');
+  assert.ok(!page.includes('{{'),file);
+  for(const match of page.matchAll(/<script>([\s\S]*?)<\/script>/g))new vm.Script(match[1],{filename:file});
+}
 vm.runInNewContext(fs.readFileSync('catalog.js','utf8')+'\n'+script.replace('restore();\nroute();','')+`
+for (const [,name] of types) assert.ok(fontRatios[name]>0, name);
+assert.equal(digital.length,brandIcons.length);
+assert.equal(brandInks.blue,brandColors.blue.ring);
 for (page of ['logos','icons','fonts']) {
   state=states[page];
   for (state.type=0;state.type<({logos:5,icons:3,fonts:6})[page];state.type++) {

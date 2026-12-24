@@ -221,8 +221,8 @@ th:first-child{width:24%}th:nth-child(2){width:22%}
 </section>
 </main>
 <script>
-const shapes=[['logo','标准横版',3.5293,112,2],['short','中文横版',4.9883,82,3],['mark','独立图标',1,164,1],['stack','上下组合',1,205,4],['column','中文竖排',0.2378,212,5],['wordmark','双行文字',3.4131,112,6]];
-const colors=[['','蓝橙','#144B90','#ed7916','#fff'],['flat','双色平涂','#144B90','#ED7916','#fff'],['mono','单色','#000000','#000000','#fff'],['inverse','深底白橙','#0b2546','#fff','#0b2546'],['red','节日红金','#d70c18','#CD8D12','#fffcf7'],['gold','红底金标','#FFDE84','#d70c18','#d70c18']];
+const shapes=[["logo", "标准横版", 3.529296875, 112, 57602, 57346], ["short", "中文横版", 4.98828125, 82, 57603, 57347], ["mark", "独立图标", 1.0, 164, 57601, 57345], ["stack", "上下组合", 1.0, 205, 57604, 57348], ["column", "中文竖排", 0.23779296875, 212, 57605, 57349], ["wordmark", "双行文字", 3.4130859375, 112, 57606, 57350]];
+const colors=[["", "蓝橙", "#144B90", "#ED7916", "#FFFFFF"], ["flat", "双色平涂", "#144B90", "#ED7916", "#FFFFFF"], ["mono", "单色", "#000000", "#000000", "#FFFFFF"], ["inverse", "深底白橙", "#0B2546", "#FFFFFF", "#0B2546"], ["red", "节日红金", "#D70C18", "#CD8D12", "#FFFCF7"], ["gold", "红底金标", "#FFDE84", "#D70C18", "#D70C18"]];
 const $=s=>document.getElementById(s);
 let s=0,c=0;
 function setup(id,items){
@@ -246,12 +246,12 @@ function render(){
 }
 setup('shapes',shapes);setup('colors',colors);$('range').oninput=render;
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('source').textContent);$('copy').textContent='已复制'}catch{const sel=window.getSelection();sel.selectAllChildren($('source'));$('copy').textContent='请手动复制'}setTimeout(()=>$('copy').textContent='复制代码',1800)};
-for(const [name,label,,,n] of shapes){
+for(const [name,label,,,colorCode,monoCode] of shapes){
  const row=document.createElement('tr');
- for(const cp of [0xe100+n,0xe000+n]){const cell=row.insertCell();const ch=document.createElement('span');ch.className='cqwy-text';ch.setAttribute('role','img');ch.setAttribute('aria-label',label);ch.textContent=String.fromCodePoint(cp);cell.append(ch)}
- for(const code of ['.cqwy-'+name,'&#xE10'+n+';','&#xE00'+n+';']){const val=document.createElement('code');val.textContent=code;row.insertCell().append(val)}
+ for(const cp of [colorCode,monoCode]){const cell=row.insertCell();const ch=document.createElement('span');ch.className='cqwy-text';ch.setAttribute('role','img');ch.setAttribute('aria-label',label);ch.textContent=String.fromCodePoint(cp);cell.append(ch)}
+ for(const code of ['.cqwy-'+name,...[colorCode,monoCode].map(n=>'&#x'+n.toString(16).toUpperCase()+';')]){const val=document.createElement('code');val.textContent=code;row.insertCell().append(val)}
  $('grid').append(row);
 }
 render();window.addEventListener('resize',render);
-document.fonts.load('32px "CQWY Brand"', '超强伟业\ue002').then(f=>{$('status').textContent=f.length?'CQWY Brand · 已加载':'字体未加载'}).catch(()=>{$('status').textContent='字体加载失败，请检查文件路径'});
+document.fonts.load('32px "CQWY Brand"', '超强伟业'+String.fromCodePoint(shapes[0][5])).then(f=>{$('status').textContent=f.length?'CQWY Brand · 已加载':'字体未加载'}).catch(()=>{$('status').textContent='字体加载失败，请检查文件路径'});
 </script></body></html>

@@ -79,7 +79,7 @@ function initDrawing(data) {
     const beam = rays[index];
     const t = beam.axisDeg * Math.PI / 180;
     const [cx,cy] = base.center;
-    const r = base.rayRadius+17;
+    const r = base.rayRadius*1.06;
     $('beam-axis').setAttribute('d','M'+cx+' '+cy+'l'+(r*Math.cos(t))+' '+(r*Math.sin(t)));
     rays.forEach((_,i) => {
       picker.children[i].setAttribute('aria-pressed',String(i===index));
@@ -100,8 +100,9 @@ function initDrawing(data) {
 
   // Outline bounds, not advance widths or CSS line boxes.
   function measureText(rows, target, caption, lower) {
-    const top = lower ? 372 : 83, end = lower ? 467.41 : 320.5;
-    const bar = lower ? 495 : 54, label = lower ? 531 : 23;
+    const line = lower ? base.pinyin : base.chinese;
+    const top = line.y, end = top + line.height;
+    const bar = lower ? end + 28 : top - 29, label = lower ? bar + 36 : bar - 31;
     const guides = rows.map((g,i) => {
       const right = g.x + g.width, next = rows[i+1];
       const box = '<rect class="guideline" x="' + g.x + '" y="'+g.y+'" width="'+g.width+'" height="'+g.height+'"/>';

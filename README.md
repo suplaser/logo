@@ -75,6 +75,14 @@ python3 skills/suplaser-logo/scripts/export.py logo.svg favicon.svg cqwy-inline.
 
 ## 本地预览
 
-在仓库根目录运行 `python3 -m http.server 8080` 后访问 [本地首页](http://localhost:8080/)。GitHub Pages 直接使用 main 分支的根目录。
+在仓库根目录运行 `python3 -m http.server 8080` 后访问 [本地首页](http://localhost:8080/)。
+
+## 自动发布
+
+[构建与发布记录](https://github.com/suplaser/logo/actions/workflows/brand.yml) · [工作流配置](./.github/workflows/brand.yml)
+
+提交到 main 或发起面向 main 的拉取请求时，GitHub Actions 会从母版重新生成、执行回归测试、在空目录复建并核对导出清单。拉取请求只做检查。只有 main 当前提交通过检查后才会发布到 GitHub Pages。公开站点包含页面、绘图数据、品牌资源、字体及下载包。母版、脚本和测试留在仓库中。
+
+如需重新发布，在上方工作流页面选择 Run workflow，并选中 main。仓库的 Settings → Pages → Source 应保持为 GitHub Actions。
 
 © 2026 超强伟业 版权所有

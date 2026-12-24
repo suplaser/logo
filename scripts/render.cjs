@@ -1,7 +1,7 @@
 // Rasterization and ICO assembly. Each PNG is rendered from the matching vector.
 const fs = require('node:fs');
 const sharp = require('sharp');
-const { images, icons } = JSON.parse(fs.readFileSync(0, 'utf8'));
+const { images, icons, previews } = JSON.parse(fs.readFileSync(0, 'utf8'));
 const png = { compressionLevel: 9 };
 
 async function raster(src, dest, width, supersample = 1) {
@@ -41,14 +41,30 @@ async function iconSet(item) {
 }
 
 // The caption strips are baked into the templates, so no system fonts are needed.
-async function sheet({file, template, layers}) {
+async function backdrop(template, colors = {}) {
+  const base = sharp('source/' + template);
+  const changes = new Map();
+  for (const [from, to] of Object.entries(colors)) {
+    if (from.toLowerCase() !== to.toLowerCase()) {
+      changes.set(parseInt(from.slice(1),16), parseInt(to.slice(1),16));
+    }
+  }
+  if (!changes.size) return base;
+  const {data,info} = await base.ensureAlpha().raw().toBuffer({resolveWithObject:true});
+  for (let i=0; i<data.length; i+=4) {
+    const rgb = data.readUIntBE(i,3);
+    if (changes.has(rgb)) data.writeUIntBE(changes.get(rgb),i,3);
+  }
+  return sharp(data,{raw:info});
+}
+
+async function sheet({file, template, layers, backgroundColors}) {
   const overlays = [];
-  for (const [source,left,top,w,h] of layers) {
+  for (const [source,left,top,w,h,shape] of layers) {
     const input = await sharp(source,{density:144}).resize(w,h,{
       fit:'contain',background:'#00000000'
     }).png().toBuffer();
-    const avatar = source.includes('头像.svg') || source.includes('头像-白底.svg');
-    if (avatar && file.includes('节日红金')) {
+    if (shape === 'circle') {
       const mask = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}"><circle cx="50%" cy="50%" r="50%"/></svg>`);
       const round = await sharp(input).composite([{input:mask,blend:'dest-in'}]).png().toBuffer();
       overlays.push({input:round,left,top});
@@ -56,12 +72,13 @@ async function sheet({file, template, layers}) {
       overlays.push({input,left,top});
     }
   }
-  await sharp('source/' + template).composite(overlays).png(png).toFile(file);
+  const base = await backdrop(template,backgroundColors);
+  await base.composite(overlays).png(png).toFile(file);
 }
 
 async function run() {
   for (const row of images) await raster(...row);
   for (const icon of icons) await iconSet(icon);
-  for (const preview of require('../source/previews.json')) await sheet(preview);
+  for (const preview of previews) await sheet(preview);
 }
 run().catch(error => {console.error(error); process.exitCode = 1;});

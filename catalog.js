@@ -1212,10 +1212,10 @@ const catalog = {
     "0fb926fd8d"
   ],
   "downloads/cqwy-webfont.zip": [
-    34683,
+    34752,
     null,
     null,
-    "42ac14cbb2"
+    "2611b024ae"
   ],
   "downloads/超强伟业-标志套装.zip": [
     4799435,
@@ -1254,10 +1254,10 @@ const catalog = {
     "3caf0fd1d4"
   ],
   "webfont/cqwy-preview.html": [
-    22052,
+    22302,
     null,
     null,
-    "9ba76bd23a"
+    "ea996016c8"
   ],
   "webfont/cqwy.css": [
     5933,
@@ -1266,10 +1266,10 @@ const catalog = {
     "b6413d8759"
   ],
   "webfont/index.html": [
-    8848,
+    9098,
     null,
     null,
-    "05647f94b4"
+    "1b58f88ecd"
   ]
 };
 const extraFiles = {
@@ -1302,9 +1302,6 @@ const brandColors = {
     "gradients": {
       "gold-orange": {
         "type": "radialGradient",
-        "cx": 256.0,
-        "cy": 256.0,
-        "r": 288.0,
         "stops": [
           {
             "offset": 0.0,
@@ -1377,9 +1374,6 @@ const brandColors = {
     "gradients": {
       "gold-rays": {
         "type": "radialGradient",
-        "cx": 256.0,
-        "cy": 256.0,
-        "r": 288.0,
         "stops": [
           {
             "offset": 0.0,
@@ -1461,10 +1455,6 @@ const brandColors = {
       },
       "letters": {
         "type": "linearGradient",
-        "x1": 608.0,
-        "y1": 83.0,
-        "x2": 608.0,
-        "y2": 320.5,
         "stops": [
           {
             "offset": 0.0,
@@ -1491,4 +1481,96 @@ const brandColors = {
     "background": "#D70C18",
     "inherit": "gold"
   }
+};
+const brandIcons = [
+  {
+    "directory": "01-标准蓝橙-白底",
+    "avatar": "超强伟业-头像-标准蓝橙-白底.svg",
+    "background": "#FFFFFF",
+    "palette": "blue",
+    "label": "标准蓝橙 · 白底",
+    "swatch": "#144B90",
+    "cornerRadius": 0
+  },
+  {
+    "directory": "02-标准蓝橙-透明底",
+    "avatar": "超强伟业-头像-标准蓝橙-透明底.svg",
+    "background": "transparent",
+    "palette": "blue",
+    "label": "标准蓝橙 · 透明底",
+    "swatch": "#144B90",
+    "cornerRadius": 0
+  },
+  {
+    "directory": "03-蓝底白橙",
+    "avatar": "超强伟业-蓝底头像.svg",
+    "background": "#144B90",
+    "palette": "inverse",
+    "label": "蓝底白橙",
+    "swatch": "#FFA52F",
+    "cornerRadius": 224,
+    "web": {
+      "rays": "#FFA52F"
+    }
+  },
+  {
+    "directory": "04-节日红金-白底",
+    "avatar": "超强伟业-红金头像-白底.svg",
+    "background": "#FFFFFF",
+    "palette": "red",
+    "label": "节日红金 · 白底",
+    "swatch": "#D70C18",
+    "cornerRadius": 0,
+    "small": {
+      "rays": "#CD8D12"
+    }
+  },
+  {
+    "directory": "05-节日红金-透明底",
+    "avatar": "超强伟业-红金头像-透明底.svg",
+    "background": "transparent",
+    "palette": "red",
+    "label": "节日红金 · 透明底",
+    "swatch": "#D70C18",
+    "cornerRadius": 0,
+    "small": {
+      "rays": "#CD8D12"
+    }
+  },
+  {
+    "directory": "06-节日红金-红底",
+    "avatar": "超强伟业-红底金标头像.svg",
+    "background": "#D70C18",
+    "palette": "gold",
+    "label": "红底金标",
+    "swatch": "#FFDE84",
+    "cornerRadius": 224,
+    "small": {
+      "ring": "#FFDE84",
+      "rays": "#FFF0AF"
+    }
+  }
+];
+const fontRatios = {
+  "logo": 3.529296875,
+  "stack": 1.0,
+  "short": 4.98828125,
+  "column": 0.23779296875,
+  "mark": 1.0,
+  "wordmark": 3.4130859375
+};
+const brandInks = {
+  "blue": "#144B90",
+  "orange": "#ED7916",
+  "black": "#000000",
+  "white": "#FFFFFF",
+  "red": "#D70C18",
+  "bronze": "#A2690C",
+  "goldText": "#FFE7A0",
+  "inverseRay": "#FFA52F",
+  "redRay": "#CD8D12",
+  "redFontRay": "#CF9015",
+  "paleGold": "#FFDE84",
+  "goldRay": "#FFF0AF",
+  "dark": "#0B2546"
 };

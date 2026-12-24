@@ -13,6 +13,7 @@ from pathlib import Path
 
 sys.dont_write_bytecode = True
 import fonts
+import guide
 import vectors
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -58,10 +59,11 @@ def metadata(p):
 def main():
     os.chdir(ROOT)
     art, images, icons, exports = vectors.generate()
-    fonts.generate(art)
+    guide.generate()
+    ratios = fonts.generate(art)
     refresh(Path('webfont/cqwy.css'),r'(\./cqwy-brand\.(?:woff2|woff|ttf))(?=[?"])')
     refresh(Path('webfont/index.html'),r'(?<=href=")(cqwy\.css)')
-    subprocess.run(['node','scripts/render.cjs'],input=json.dumps(dict(images=images,icons=icons)).encode(),check=True)
+    subprocess.run(['node','scripts/render.cjs'],input=json.dumps(dict(images=images,icons=icons,previews=vectors.read("previews"))).encode(),check=True)
 
     assets = [p for p in Path("assets").rglob("*") if p.suffix in ('.html','.json','.png','.svg','.ico')]
     font_files = [p for p in Path("webfont").iterdir() if p.suffix in ('.md','.html','.css','.ttf','.woff','.woff2')]
@@ -75,12 +77,14 @@ def main():
     vectors.write(BUNDLE/'catalog.json',{k:[v,digest(v)] for k,v in exports.items()})
     catalog={p.as_posix():metadata(p) for p in sorted(assets+font_files+archives)}
     extras={k:v for k,v in exports.items() if v.startswith(('assets/07-','assets/08-'))}
-    values={'catalog':catalog,'extraFiles':extras,'brandColors':vectors.read('colors')}
+    values={'catalog':catalog,'extraFiles':extras,'brandColors':vectors.read('colors'),
+            'brandIcons':icons,'fontRatios':ratios,'brandInks':vectors.read('inks')}
     Path('catalog.js').write_text(''.join('const '+k+' = '+json.dumps(v,ensure_ascii=False,indent=2)+';\n'
                                           for k,v in values.items()),encoding='utf-8')
     refresh(Path('index.html'),r'(?<=")(\./(?:site\.(?:js|css)|catalog\.js|drawing/(?:guide\.(?:css|js)|parameters\.json)|webfont/cqwy\.css|assets/[^"?]+\.svg|downloads/[^"?]+\.zip))')
     subprocess.run([sys.executable,'-B','tests/check.py'],check=True)
     subprocess.run(['node','tests/site.cjs'],check=True)
+    subprocess.run([sys.executable,'-B','tests/parameters.py'],check=True)
 
 
 if __name__=='__main__':

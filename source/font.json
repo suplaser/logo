@@ -1,0 +1,105 @@
+{
+  "palettes": [
+    [
+      "$blue",
+      "$orange",
+      "$blue"
+    ],
+    [
+      "$red",
+      "$redFontRay",
+      "$bronze"
+    ],
+    [
+      "$paleGold",
+      "$goldRay",
+      "$goldText"
+    ],
+    [
+      "$white",
+      "$inverseRay",
+      "$white"
+    ]
+  ],
+  "linearAngles": {
+    "halo": 148,
+    "gold-rays": 150
+  },
+  "swatches": [
+    [
+      "",
+      "蓝橙",
+      "$blue",
+      "$orange",
+      "$white"
+    ],
+    [
+      "flat",
+      "双色平涂",
+      "$blue",
+      "$orange",
+      "$white"
+    ],
+    [
+      "mono",
+      "单色",
+      "$black",
+      "$black",
+      "$white"
+    ],
+    [
+      "inverse",
+      "深底白橙",
+      "$dark",
+      "$white",
+      "$dark"
+    ],
+    [
+      "red",
+      "节日红金",
+      "$red",
+      "$redRay",
+      "#FFFCF7"
+    ],
+    [
+      "gold",
+      "红底金标",
+      "$paleGold",
+      "$red",
+      "$red"
+    ]
+  ],
+  "samples": [
+    [
+      "logo",
+      "标准横版",
+      112
+    ],
+    [
+      "short",
+      "中文横版",
+      82
+    ],
+    [
+      "mark",
+      "独立图标",
+      164
+    ],
+    [
+      "stack",
+      "上下组合",
+      205
+    ],
+    [
+      "column",
+      "中文竖排",
+      212
+    ],
+    [
+      "wordmark",
+      "双行文字",
+      112
+    ]
+  ],
+  "splitClearance": 24
+}

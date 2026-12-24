@@ -8,8 +8,8 @@ import tempfile
 
 root = Path(__file__).resolve().parents[1]
 os.chdir(root)
-inputs = ['scripts', 'source', 'tests', 'index.html', 'site.js', 'site.css',
-          'drawing/guide.js', 'drawing/guide.css', 'webfont/index.html', 'webfont/README.md',
+inputs = ['scripts', 'source', 'tests', 'site.js', 'site.css',
+          'drawing/guide.js', 'drawing/guide.css', 'webfont/README.md',
           'assets/00-选用与下载.html','assets/06-头像与网站/00-标准蓝橙选用页.html']
 with tempfile.TemporaryDirectory() as location:
     dst = Path(location)

@@ -1,17 +1,14 @@
 {
   "blue": {
     "name": "标准蓝橙",
-    "ring": "#144B90",
+    "ring": "$blue",
     "rays": "url(#gold-orange)",
-    "chinese": "#144B90",
-    "pinyin": "#144B90",
+    "chinese": "$blue",
+    "pinyin": "$blue",
     "background": "transparent",
     "gradients": {
       "gold-orange": {
         "type": "radialGradient",
-        "cx": 256.0,
-        "cy": 256.0,
-        "r": 288.0,
         "stops": [
           {
             "offset": 0.0,
@@ -35,58 +32,55 @@
   },
   "flat": {
     "name": "双色平涂",
-    "ring": "#144B90",
-    "rays": "#ED7916",
-    "chinese": "#144B90",
-    "pinyin": "#144B90",
+    "ring": "$blue",
+    "rays": "$orange",
+    "chinese": "$blue",
+    "pinyin": "$blue",
     "background": "transparent"
   },
   "mono": {
     "name": "单色蓝",
-    "ring": "#144B90",
-    "rays": "#144B90",
-    "chinese": "#144B90",
-    "pinyin": "#144B90",
+    "ring": "$blue",
+    "rays": "$blue",
+    "chinese": "$blue",
+    "pinyin": "$blue",
     "background": "transparent"
   },
   "black": {
     "name": "单色黑",
-    "ring": "#000000",
-    "rays": "#000000",
-    "chinese": "#000000",
-    "pinyin": "#000000",
+    "ring": "$black",
+    "rays": "$black",
+    "chinese": "$black",
+    "pinyin": "$black",
     "background": "transparent"
   },
   "white": {
     "name": "纯白",
-    "ring": "#FFFFFF",
-    "rays": "#FFFFFF",
-    "chinese": "#FFFFFF",
-    "pinyin": "#FFFFFF",
+    "ring": "$white",
+    "rays": "$white",
+    "chinese": "$white",
+    "pinyin": "$white",
     "background": "transparent"
   },
   "inverse": {
     "name": "白橙",
-    "ring": "#FFFFFF",
+    "ring": "$white",
     "rays": "url(#gold-orange)",
-    "chinese": "#FFFFFF",
-    "pinyin": "#FFFFFF",
+    "chinese": "$white",
+    "pinyin": "$white",
     "background": "transparent",
     "inherit": "blue"
   },
   "red": {
     "name": "节日红金",
-    "ring": "#D70C18",
+    "ring": "$red",
     "rays": "url(#gold-rays)",
-    "chinese": "#D70C18",
-    "pinyin": "#A2690C",
+    "chinese": "$red",
+    "pinyin": "$bronze",
     "background": "transparent",
     "gradients": {
       "gold-rays": {
         "type": "radialGradient",
-        "cx": 256.0,
-        "cy": 256.0,
-        "r": 288.0,
         "stops": [
           {
             "offset": 0.0,
@@ -113,7 +107,7 @@
     "ring": "url(#halo)",
     "rays": "url(#gold-rays)",
     "chinese": "url(#letters)",
-    "pinyin": "#FFE7A0",
+    "pinyin": "$goldText",
     "background": "transparent",
     "gradients": {
       "halo": {
@@ -168,10 +162,6 @@
       },
       "letters": {
         "type": "linearGradient",
-        "x1": 608.0,
-        "y1": 83.0,
-        "x2": 608.0,
-        "y2": 320.5,
         "stops": [
           {
             "offset": 0.0,
@@ -194,8 +184,8 @@
     "ring": "url(#halo)",
     "rays": "url(#gold-rays)",
     "chinese": "url(#letters)",
-    "pinyin": "#FFE7A0",
-    "background": "#D70C18",
+    "pinyin": "$goldText",
+    "background": "$red",
     "inherit": "gold"
   }
 }

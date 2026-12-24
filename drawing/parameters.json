@@ -31,21 +31,21 @@
     "symbolToTextGap": 96.0,
     "lineGap": 51.5,
     "ring": {
-      "thickness": 128,
-      "gapStartDeg": 30,
-      "gapEndDeg": 90,
-      "retainedDeg": 300,
+      "thickness": 128.0,
+      "gapStartDeg": 30.0,
+      "gapEndDeg": 90.0,
+      "retainedDeg": 300.0,
       "path": "M256 512A256 256 0 1 1 477.70248 384L366.85128 320A128 128 0 1 0 256 384Z"
     },
     "rays": {
       "count": 6,
-      "sectorWidthDeg": 5,
-      "stepDeg": 10,
+      "sectorWidthDeg": 5.0,
+      "stepDeg": 10.0,
       "edgeClearanceDeg": 2.5,
       "items": [
         {
           "id": "ray-35",
-          "axisDeg": 35,
+          "axisDeg": 35.0,
           "startDeg": 32.5,
           "endDeg": 37.5,
           "arcStart": [
@@ -60,7 +60,7 @@
         },
         {
           "id": "ray-45",
-          "axisDeg": 45,
+          "axisDeg": 45.0,
           "startDeg": 42.5,
           "endDeg": 47.5,
           "arcStart": [
@@ -75,7 +75,7 @@
         },
         {
           "id": "ray-55",
-          "axisDeg": 55,
+          "axisDeg": 55.0,
           "startDeg": 52.5,
           "endDeg": 57.5,
           "arcStart": [
@@ -90,7 +90,7 @@
         },
         {
           "id": "ray-65",
-          "axisDeg": 65,
+          "axisDeg": 65.0,
           "startDeg": 62.5,
           "endDeg": 67.5,
           "arcStart": [
@@ -105,7 +105,7 @@
         },
         {
           "id": "ray-75",
-          "axisDeg": 75,
+          "axisDeg": 75.0,
           "startDeg": 72.5,
           "endDeg": 77.5,
           "arcStart": [
@@ -120,7 +120,7 @@
         },
         {
           "id": "ray-85",
-          "axisDeg": 85,
+          "axisDeg": 85.0,
           "startDeg": 82.5,
           "endDeg": 87.5,
           "arcStart": [
@@ -711,9 +711,6 @@
       "gradients": {
         "gold-orange": {
           "type": "radialGradient",
-          "cx": 256.0,
-          "cy": 256.0,
-          "r": 288.0,
           "stops": [
             {
               "offset": 0.0,
@@ -731,7 +728,10 @@
               "offset": 1.0,
               "color": "#E35F0D"
             }
-          ]
+          ],
+          "cx": 256.0,
+          "cy": 256.0,
+          "r": 288.0
         }
       },
       "source": "assets/01-标准横版/SVG/超强伟业-标准横版-标准蓝橙.svg"
@@ -786,9 +786,6 @@
       "gradients": {
         "gold-orange": {
           "type": "radialGradient",
-          "cx": 256.0,
-          "cy": 256.0,
-          "r": 288.0,
           "stops": [
             {
               "offset": 0.0,
@@ -806,7 +803,10 @@
               "offset": 1.0,
               "color": "#E35F0D"
             }
-          ]
+          ],
+          "cx": 256.0,
+          "cy": 256.0,
+          "r": 288.0
         }
       },
       "source": "assets/01-标准横版/SVG/超强伟业-标准横版-白橙.svg"
@@ -821,9 +821,6 @@
       "gradients": {
         "gold-rays": {
           "type": "radialGradient",
-          "cx": 256.0,
-          "cy": 256.0,
-          "r": 288.0,
           "stops": [
             {
               "offset": 0.0,
@@ -841,7 +838,10 @@
               "offset": 1.0,
               "color": "#B3790A"
             }
-          ]
+          ],
+          "cx": 256.0,
+          "cy": 256.0,
+          "r": 288.0
         }
       },
       "source": "assets/01-标准横版/SVG/超强伟业-标准横版-节日红金.svg"
@@ -906,10 +906,6 @@
         },
         "letters": {
           "type": "linearGradient",
-          "x1": 608.0,
-          "y1": 83.0,
-          "x2": 608.0,
-          "y2": 320.5,
           "stops": [
             {
               "offset": 0.0,
@@ -923,7 +919,11 @@
               "offset": 1.0,
               "color": "#F5C357"
             }
-          ]
+          ],
+          "x1": 608.0,
+          "y1": 83.0,
+          "x2": 608.0,
+          "y2": 320.5
         }
       },
       "source": "assets/01-标准横版/SVG/超强伟业-标准横版-金标透明底.svg"
@@ -988,10 +988,6 @@
         },
         "letters": {
           "type": "linearGradient",
-          "x1": 736.0,
-          "y1": 199.0,
-          "x2": 736.0,
-          "y2": 436.5,
           "stops": [
             {
               "offset": 0.0,
@@ -1005,7 +1001,11 @@
               "offset": 1.0,
               "color": "#F5C357"
             }
-          ]
+          ],
+          "x1": 736.0,
+          "y1": 199.0,
+          "x2": 736.0,
+          "y2": 436.5
         }
       },
       "source": "assets/01-标准横版/SVG/超强伟业-标准横版-红底金标.svg"

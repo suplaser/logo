@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>超强伟业 · 网页字体</title>
+<link rel="stylesheet" href="cqwy.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f7fa;color:#122d4a;font:15px/1.6 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+main{width:min(1096px,92%);margin:auto;padding:28px 0 52px}
+header,.row,.bar,.blockhead,.size{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header{margin-bottom:24px}.label{display:flex;align-items:center;gap:12px}
+h1,h2,p{margin:0}h1{font-size:21px;font-weight:650}h2{font-size:17px}small,.note{font-size:13px;color:#53697c}
+code,pre,.meta,output{font:13px/1.7 Consolas,ui-monospace,monospace}
+header .meta{color:#556b80}.label .cqwy-mark{font-size:42px}
+.card{background:white;border:1px solid #dfe6ee;border-radius:15px;overflow:hidden}
+.top{display:grid;grid-template-columns:minmax(0,1fr) 326px}
+.preview{display:flex;align-items:center;justify-content:center;position:relative;min-height:345px;overflow:hidden;isolation:isolate}
+.preview:before{content:'';position:absolute;inset:20px;border:1px dashed #8da3bb40;pointer-events:none;border-radius:6px}
+.preview .meta{position:absolute;top:32px;left:36px;font-size:11px;color:#5a728a;letter-spacing:1px}
+.preview.dark .meta{color:#ffffffe0}.preview.dark:before{border-color:#ffffff4d}
+aside{border-left:1px solid #e3e8ef;background:#fbfcfe;padding:22px 24px}
+fieldset{padding:0;border:none;margin:0 0 18px}legend,.size label{padding:0;font-size:14px;font-weight:600;margin-bottom:10px}
+button{font:inherit;line-height:1.4;cursor:pointer;border:1px solid #dce4ed;border-radius:7px;background:white;color:#354e68;padding:9px 5px;font-size:13px}
+button:hover{border-color:#5584b6}button[aria-pressed=true]{background:#eaf3ff;color:#104582;border-color:#3375bd;font-weight:600}
+button:focus-visible,input:focus-visible{outline:3px solid #ee992b;outline-offset:3px}
+.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.swatches{grid-template-columns:1fr 1fr}
+.swatches button{display:flex;align-items:center;gap:8px;padding:8px 9px}
+.swatches i{width:15px;height:15px;border-radius:50%;box-shadow:inset 0 0 0 1px #142c4817;flex:none}
+.size label{margin:0}.size output{color:{{blue}}}input{width:100%;accent-color:{{blue}};margin:10px 0 0}
+.bar{background:#102841;padding:17px 23px;color:white}
+.bar pre{margin:0;white-space:pre-wrap;word-break:break-all;color:#e6f0ff}
+#copy{flex:none;background:#23415f;color:white;border-color:#55728f;padding:8px 15px}
+.section{padding:22px 25px 24px;margin-top:22px}
+.samples{display:grid;grid-template-columns:3fr 4fr;gap:14px;margin-top:17px}
+.sample{display:flex;align-items:center;justify-content:center;min-height:103px;background:#f4f7fb;border-radius:8px;overflow:hidden}
+.sample .cqwy-text{color:{{blue}};font-size:clamp(22px,4.6vw,53px)}.sample .latin{font-size:clamp(14px,2.85vw,32px)}
+.row{margin-top:12px;font-size:13px;flex-wrap:wrap}
+table{width:100%;border-collapse:collapse;margin-top:12px;text-align:left}
+th,td{padding:9px 6px;border-bottom:1px solid #e9eef2;font-size:13px}th{font-weight:500;color:#63788d}tr:last-child td{border:none}
+td .cqwy-text{font-size:34px;display:inline-block;vertical-align:middle}.mono{color:#142c48}
+th:first-child{width:24%}th:nth-child(2){width:22%}
+@media(max-width:800px){.top{grid-template-columns:1fr}.preview{min-height:276px}aside{border:0;border-top:1px solid #e3e8ef}.bar,.row,.blockhead{align-items:flex-start;flex-wrap:wrap}.samples{grid-template-columns:1fr}.sample{min-height:76px}.sample .latin{font-size:clamp(15px,5vw,32px)}.sample .cn{font-size:40px}.section{padding:18px 14px}.bar{padding:17px 14px}.opt{gap:4px}header .meta{display:none}th,td{padding:7px 2px;font-size:12px}td code{font-size:11px}td .cqwy-text{font-size:21px}th:nth-child(2),td:nth-child(2){display:none}}
+</style>
+</head>
+<body><main>
+<header><div class="label"><span aria-hidden="true" class="cqwy-mark"></span><h1>超强伟业 · 网页字体</h1></div><span id="status" class="meta">CQWY Brand · 加载中</span></header>
+<section class="card">
+<div class="top">
+<div class="preview" id="stage"><span class="meta" id="className">.cqwy-logo</span><span id="view" class="cqwy-logo" role="img" aria-label="超强伟业" style="font-size:112px"></span></div>
+<aside>
+<fieldset><legend>组合方式</legend><div id="shapes" class="opts"></div></fieldset>
+<fieldset><legend>配色</legend><div id="colors" class="opts swatches"></div></fieldset>
+<div class="size"><label for="range">标志高度</label><output id="height" for="range"></output></div>
+<input type="range" min="16" max="240" value="112" step="1" id="range">
+</aside>
+</div>
+<div class="bar"><pre id="source"></pre><button id="copy">复制代码</button></div>
+</section>
+<section class="card section">
+<div class="blockhead"><h2>直接输入文字</h2><span class="note">文字可选中、复制</span></div>
+<div class="samples"><div class="sample"><span class="cqwy-text cn">超强伟业</span></div>
+<div class="sample"><span lang="en" class="cqwy-text latin">CHAO QIANG WEI YE</span></div></div>
+<div class="row"><code>&lt;span class="cqwy-text"&gt;超强伟业&lt;/span&gt;</code><span class="note">字库仅含品牌用字，其他文字由系统字体补齐。</span></div>
+</section>
+<section class="card section">
+<div class="blockhead"><h2>单字符用法</h2><span class="note">使用 CQWY Brand 字体，右侧两列为 HTML 字符实体</span></div>
+<table><thead><tr><th>原生彩色</th><th>单色</th><th>CSS 类名</th><th>彩色字符</th><th>单色字符</th></tr></thead><tbody id="grid"></tbody></table>
+</section>
+</main>
+<script>
+const shapes={{shapes}};
+const colors={{swatches}};
+const $=s=>document.getElementById(s);
+let s=0,c=0;
+function setup(id,items){
+ items.forEach((it,j)=>{
+ const b=document.createElement('button');b.type='button';
+ if(id==='colors'){const sw=document.createElement('i');sw.style.background='linear-gradient(135deg,'+it[2]+' 50%,'+it[3]+' 50%)';b.append(sw)}
+ b.append(it[1]);b.onclick=()=>{if(id==='shapes'){s=j;$('range').max='260';$('range').value=it[3]}else c=j;render()};$(id).append(b);
+ })
+}
+function render(){
+ const a=shapes[s],p=colors[c],stage=$('stage');
+ for(const [name,sel] of [['shapes',s],['colors',c]])Array.from($(name).children).forEach((b,j)=>b.setAttribute('aria-pressed',String(sel===j)));
+ const names='cqwy-'+a[0]+(p[0]?' cqwy-'+p[0]:'');
+ const max=Math.max(16,Math.floor(Math.min((stage.clientWidth-72)/a[2],stage.clientHeight-108)));
+ $('range').max=max;
+ const px=Math.min(max,+$('range').value);
+ $('view').className=names;$('view').style.fontSize=px+'px';
+ stage.style.backgroundColor=p[4];stage.classList.toggle('dark',c===3||c===5);
+ $('height').textContent=px+' px';$('className').textContent='.'+names.split(' ').join(' .');
+ $('source').textContent='<link rel="stylesheet" href="./cqwy.css">\n<span class="'+names+'" role="img" aria-label="超强伟业"\n      style="font-size:'+px+'px'+((c===3||c===5)?'; background:'+p[4]+'; padding:0.2em':'')+'"></span>';
+}
+setup('shapes',shapes);setup('colors',colors);$('range').oninput=render;
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('source').textContent);$('copy').textContent='已复制'}catch{const sel=window.getSelection();sel.selectAllChildren($('source'));$('copy').textContent='请手动复制'}setTimeout(()=>$('copy').textContent='复制代码',1800)};
+for(const [name,label,,,colorCode,monoCode] of shapes){
+ const row=document.createElement('tr');
+ for(const cp of [colorCode,monoCode]){const cell=row.insertCell();const ch=document.createElement('span');ch.className='cqwy-text';ch.setAttribute('role','img');ch.setAttribute('aria-label',label);ch.textContent=String.fromCodePoint(cp);cell.append(ch)}
+ for(const code of ['.cqwy-'+name,...[colorCode,monoCode].map(n=>'&#x'+n.toString(16).toUpperCase()+';')]){const val=document.createElement('code');val.textContent=code;row.insertCell().append(val)}
+ $('grid').append(row);
+}
+render();window.addEventListener('resize',render);
+document.fonts.load('32px "CQWY Brand"', '超强伟业'+String.fromCodePoint(shapes[0][5])).then(f=>{$('status').textContent=f.length?'CQWY Brand · 已加载':'字体未加载'}).catch(()=>{$('status').textContent='字体加载失败，请检查文件路径'});
+</script></body></html>

@@ -2,37 +2,68 @@
   {
     "directory": "01-标准蓝橙-白底",
     "avatar": "超强伟业-头像-标准蓝橙-白底.svg",
-    "background": "#FFFFFF",
-    "palette": "blue"
+    "background": "$white",
+    "palette": "blue",
+    "label": "标准蓝橙 · 白底",
+    "swatch": "$blue",
+    "cornerRadius": 0
   },
   {
     "directory": "02-标准蓝橙-透明底",
     "avatar": "超强伟业-头像-标准蓝橙-透明底.svg",
     "background": "transparent",
-    "palette": "blue"
+    "palette": "blue",
+    "label": "标准蓝橙 · 透明底",
+    "swatch": "$blue",
+    "cornerRadius": 0
   },
   {
     "directory": "03-蓝底白橙",
     "avatar": "超强伟业-蓝底头像.svg",
-    "background": "#144B90",
-    "palette": "inverse"
+    "background": "$blue",
+    "palette": "inverse",
+    "label": "蓝底白橙",
+    "swatch": "$inverseRay",
+    "cornerRadius": 224,
+    "web": {
+      "rays": "$inverseRay"
+    }
   },
   {
     "directory": "04-节日红金-白底",
     "avatar": "超强伟业-红金头像-白底.svg",
-    "background": "#FFFFFF",
-    "palette": "red"
+    "background": "$white",
+    "palette": "red",
+    "label": "节日红金 · 白底",
+    "swatch": "$red",
+    "cornerRadius": 0,
+    "small": {
+      "rays": "$redRay"
+    }
   },
   {
     "directory": "05-节日红金-透明底",
     "avatar": "超强伟业-红金头像-透明底.svg",
     "background": "transparent",
-    "palette": "red"
+    "palette": "red",
+    "label": "节日红金 · 透明底",
+    "swatch": "$red",
+    "cornerRadius": 0,
+    "small": {
+      "rays": "$redRay"
+    }
   },
   {
     "directory": "06-节日红金-红底",
     "avatar": "超强伟业-红底金标头像.svg",
-    "background": "#D70C18",
-    "palette": "gold"
+    "background": "$red",
+    "palette": "gold",
+    "label": "红底金标",
+    "swatch": "$paleGold",
+    "cornerRadius": 224,
+    "small": {
+      "ring": "$paleGold",
+      "rays": "$goldRay"
+    }
   }
 ]

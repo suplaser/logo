@@ -37,6 +37,8 @@ jobs:
         run: |
           python scripts/build.py
           python tests/rebuild.py
+      - name: Check published export checksums against the repository
+        run: git diff --exit-code -- skills/suplaser-logo/assets/catalog.json
       - name: Stage the public site
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         run: |
@@ -44,7 +46,7 @@ jobs:
           cp -R index.html site.css site.js catalog.js drawing assets downloads webfont _site/
           test -s _site/index.html
           test -s _site/downloads/cqwy-webfont.zip
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:
           path: _site
@@ -76,4 +78,4 @@ jobs:
       - name: Publish verified site
         if: steps.target.outputs.ready == 'true'
         id: publish
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

@@ -33,14 +33,7 @@ const palettes=Object.values(brandColors).map((theme,i)=>[
  ['grid','grid','grid','grid','dark','dark','white','red','grid'][i],
  ['','flat','mono','mono','mono','inverse','red','gold','gold'][i]
 ]);
-const digital=[
- ['标准蓝橙 · 白底','标准蓝橙-白底','头像-标准蓝橙-白底','#fff','#144b90','soft'],
- ['标准蓝橙 · 透明底','标准蓝橙-透明底','头像-标准蓝橙-透明底','transparent','#144b90','grid'],
- ['蓝底白橙','蓝底白橙','蓝底头像','#144b90','#ffa52f','soft'],
- ['节日红金 · 白底','节日红金-白底','红金头像-白底','#fff','#d70c18','soft'],
- ['节日红金 · 透明底','节日红金-透明底','红金头像-透明底','transparent','#d70c18','grid'],
- ['红底金标','节日红金-红底','红底金标头像','#d70c18','#ffd875','soft']
-];
+const digital=brandIcons.map(c=>[c.label,c.background,c.swatch,c.background==='transparent'?'grid':'soft']);
 const iconTypes=[
  ['社交头像','avatar','圆环与画布同心。圆形仅用于预览，下载文件为正方形。'],
  ['浏览器图标','browser','ICO 包含 16、32、48、64、128 和 256 px 六种尺寸。'],
@@ -68,8 +61,9 @@ function logoFile(i=state.type,c=state.color,ext='svg'){
  return 'assets/0'+(i+1)+'-'+n+'/'+ext.toUpperCase()+'/超强伟业-'+n+'-'+palettes[c][0]+'.'+ext;
 }
 function iconFile(file,c=state.color){
- const row=digital[c];
- return 'assets/06-头像与网站/0'+(c+1)+'-'+row[1]+'/'+file.replace('avatar.', '超强伟业-'+row[2]+'.');
+ const icon=brandIcons[c];
+ const name=file.startsWith('avatar.')?icon.avatar.replace('.svg',file.slice(6)):file;
+ return 'assets/06-头像与网站/'+icon.directory+'/'+name;
 }
 function selected(){
  if(page==='logos')return logoFile(state.type,state.color,state.format?'png':'svg');
@@ -127,12 +121,12 @@ function fit(){
  const w=canvas.clientWidth,h=canvas.clientHeight;
  if(!w||!h)return;
  if(page==='fonts'){
-  const ratios=[3.53,1,4.99,.238,1,3.414];
+  const ratios=types.map(([,name])=>fontRatios[name]);
   const max=Math.max(20,Math.floor(Math.min(h-135,(w-55)/ratios[state.type],320)));
   state.size=Math.min(max,state.preferredSize);$('font-size').max=max;$('font-size').value=state.size;
   $('size-val').textContent=state.size+' px';
   display.style.width='auto';display.style.height='auto';display.firstElementChild.style.cssText=fontStyle(state.size);
-  const background=state.bg==='dark'?'#101f35':state.bg==='red'?'#d70c18':'';
+  const background=state.bg==='dark'?'#101f35':state.bg==='red'?brandInks.red:'';
   const attr=fontStyle(state.size)+(background?';background:'+background:'');
   $('snippet').textContent='<link rel="stylesheet" href="./webfont/cqwy-inline.css">\n<span class="'+fontClass()+'" role="img" aria-label="超强伟业" style="'+attr+'"></span>';
   return;
@@ -163,7 +157,7 @@ function showPreview(){
 }
 function paint(c,idx){
  if(page==='icons'){
-  const [label,,,a,b]=c;
+  const [,a,b]=c;
   return a==='transparent'?'linear-gradient(135deg,transparent 48%,'+b+' 49%),repeating-conic-gradient(#ccd5df 0% 25%,white 0% 50%) 0 0 / 10px 10px':
    'linear-gradient(135deg,'+a+' 54%,'+b+' 54%)';
  }
@@ -222,7 +216,7 @@ function choices(){
    src=iconFile(['avatar.png','favicon.svg','favicon-192.png'][i]);
    back=state.color===0||state.color===3?'#eef2f7':'#fff';
   }else{
-   back=state.color===7?'#d70c18':[4,5].includes(state.color)?'#102641':'#fff';
+   back=state.color===7?brandInks.red:[4,5].includes(state.color)?'#102641':'#fff';
    if(i<5)src=logoFile(i,state.color);
   }
   const media=isFont?'<span class="'+fontClass(i)+'" style="'+fontStyle([37,76,26,82,69,35][i])+'"></span>':
@@ -247,7 +241,7 @@ let lastPage='logos';
 function showSkill(){
  const s=states[lastPage],font=lastPage==='fonts',digitalIcon=lastPage==='icons';
  const el=$('skill-preview');
- el.style.background=({dark:'#101f35',red:'#d70c18',white:'#fff',soft:'#e6ecf3'})[s.bg]||'#f0f4fa';
+ el.style.background=({dark:'#101f35',red:brandInks.red,white:'#fff',soft:'#e6ecf3'})[s.bg]||'#f0f4fa';
  const use=(digitalIcon?iconTypes:types)[s.type][0];
  const color=(digitalIcon?digital:palettes)[s.color][0];
  let request='';
@@ -327,7 +321,7 @@ cfg.addEventListener('click',e=>{
  if(key==='crop')state.round=!v;
  else if(key==='color'){
   state.color=v;
-  state.bg=page==='icons'?digital[v][5]:palettes[v][3];
+  state.bg=page==='icons'?digital[v][3]:palettes[v][3];
  }else state.format=v;
  render('[data-'+key+'="'+v+'"]');
 });
@@ -369,7 +363,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.class
 $('dismiss').onclick=()=>$('popup').close();
 $('popup').onclick=e=>{if(e.target===$('popup')){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close()}};
 $('packages').onclick=()=>dialog('下载资源包',packageFiles.map((p,i)=>'<a class="download-item" href="'+assetUrl(p)+'" download="'+basename(p)+'"><span class="glyph">'+icon(i?'type':'box',23)+'</span><span><strong>'+(i?'CQWY Brand 网页字体':'标志套装')+'</strong><small>'+(i?'字体、CSS 和示例页':'标志、头像和网站图标')+' · '+bytes(p)+'</small></span>'+icon('dl',21)+'</a>').join(''));
-$('help').onclick=()=>dialog('使用指南','<div class="guide"><h3>选择合适的组合</h3><p>官网页眉使用标准横版，方形展板可选上下组合。窄长的设备侧面可使用中文竖排。</p><h3>配色与背景</h3><p>标准蓝橙使用蓝色 #144B90 和橙色渐变。预览背景不会写入下载文件。白橙、纯白和透明金标适合深色底图。</p><h3>文件格式</h3><p>SVG 适合缩放和编辑，PNG 适合直接插入文档。选择 PNG 后可以自定义尺寸。在标志组合下方可单独下载文字和加工轮廓。请按成品尺寸核对内孔和光束间隙。</p><h3>网页字体</h3><p>引用 cqwy-inline.css 即可显示组合标志。通过 font-size 设置高度，使用 cqwy-text 输入品牌文字。</p><h3>用 Skill 接入项目</h3><p>先选好样式，再打开顶部的「Skill 用法」。页面会自动生成对应指令，可直接复制给 Codex。</p></div>');
+$('help').onclick=()=>dialog('使用指南','<div class="guide"><h3>选择合适的组合</h3><p>官网页眉使用标准横版，方形展板可选上下组合。窄长的设备侧面可使用中文竖排。</p><h3>配色与背景</h3><p>标准蓝橙使用蓝色 '+brandInks.blue+' 和橙色渐变。预览背景不会写入下载文件。白橙、纯白和透明金标适合深色底图。</p><h3>文件格式</h3><p>SVG 适合缩放和编辑，PNG 适合直接插入文档。选择 PNG 后可以自定义尺寸。在标志组合下方可单独下载文字和加工轮廓。请按成品尺寸核对内孔和光束间隙。</p><h3>网页字体</h3><p>引用 cqwy-inline.css 即可显示组合标志。通过 font-size 设置高度，使用 cqwy-text 输入品牌文字。</p><h3>用 Skill 接入项目</h3><p>先选好样式，再打开顶部的「Skill 用法」。页面会自动生成对应指令，可直接复制给 Codex。</p></div>');
 window.addEventListener('hashchange',route);window.addEventListener('resize',fit);
 restore();
 route();

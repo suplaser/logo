@@ -3,6 +3,7 @@ from pathlib import Path
 from copy import deepcopy
 import json
 import re
+import math
 import xml.etree.ElementTree as ET
 
 from fontTools.svgLib.path import parse_path
@@ -13,7 +14,11 @@ SOURCE = Path('source')
 
 
 def read(name):
-    return json.loads((SOURCE / (name + '.json')).read_text(encoding='utf-8'))
+    raw = (SOURCE / (name + '.json')).read_text(encoding='utf-8')
+    if name != 'inks' and '"$' in raw:
+        tokens = read('inks')
+        raw = re.sub(r'"\$(\w+)"', lambda m: json.dumps(tokens[m[1]]), raw)
+    return json.loads(raw)
 
 
 def write(file, data):
@@ -67,22 +72,61 @@ def lettering(layout, dx, dy):
         yield group
 
 
+def geometry(group):
+    """Measure the circular arcs in the master rather than the cubic approximation."""
+    ring = expand(group.find('path').get('d'))
+    sectors = [expand(p.get('d')) for p in group.find('g')]
+    x, y = map(float, sectors[0][0][-2:])
+    outer, inner = float(ring[1][1]), float(ring[3][1])
+    radius = float(sectors[0][2][1])
+    return (x, y), outer, inner, radius
+
+
 def symbol(layout, cx, cy):
     group = layer('symbol')
-    k = layout['outerRadius']/256
+    (x,y), outer, _, _ = geometry(group)
+    k = layout['outerRadius']/outer
     for p in group.iter('path'):
-        p.set('d', place(p.get('d'), cx-256*k, cy-256*k, k, 6, False))
+        p.set('d', place(p.get('d'), cx-x*k, cy-y*k, k, 6, False))
     if layout['name'] == '小尺寸图标':
+        tips = layer('small')
+        path = tips.find('path')
+        coords = expand(path.get('d'))
+        tx,ty = map(float,coords[0][-2:])
+        r = float(coords[2][1])
+        scale = geometry(group)[3]/r
+        if (tx,ty,r) != (cx,cy,geometry(group)[3]):
+            path.set('d',place(path.get('d'),cx-tx*scale,cy-ty*scale,scale,6,False))
         group.remove(group.find('g'))
-        group.append(layer('small'))
+        group.append(tips)
     return group
+
+
+def palette_for(layout, color, offset=(0,0), letters=None):
+    """Project gradient handles from master coordinates into the target layout."""
+    result = deepcopy(color)
+    (ox,oy),outer,_,ray = geometry(layer('symbol'))
+    scale = layout['outerRadius']/outer
+    cx,cy = [n+d for n,d in zip(layout['center'],offset)]
+    for name,g in result['gradients'].items():
+        if g['type']=='radialGradient':
+            g.update(cx=cx,cy=cy,r=ray*scale)
+        elif name=='letters':
+            if letters is not None:
+                box=bounds(letters.iter('path'))
+                g.update(x1=box['x'],y1=box['y'],x2=box['x'],y2=round(box['y']+box['height'],6))
+        else:
+            for prop in ('x1','x2','y1','y2'):
+                center,origin=(cx,ox) if prop[0]=='x' else (cy,oy)
+                g[prop]=round(center+(g[prop]-origin)*scale,6)
+    return result
 
 
 def fmt(n):
     return str(round(n,6)).removesuffix('.0')
 
 
-def paint(svg, palette, cx, cy, radius, prefix):
+def paint(svg, palette, prefix):
     defs = ET.Element('defs')
     for key in ('ring','rays','chinese','pinyin'):
         item = svg.find(".//*[@id='%s']" % key)
@@ -98,12 +142,7 @@ def paint(svg, palette, cx, cy, radius, prefix):
             for prop, n in spec.items():
                 if prop in ('type','stops'):
                     continue
-                if ref == 'letters':
-                    v = bounds(item.iter('path'))
-                    val = v['x'] if prop.startswith('x') else v['y']+(v['height'] if prop=='y2' else 0)
-                else:
-                    val = n*radius/256 if prop=='r' else (cx if 'x' in prop else cy)+(n-256)*radius/256
-                g.set(prop, fmt(val))
+                g.set(prop, fmt(n))
             for stop in spec['stops']:
                 ET.SubElement(g,'stop',{'offset':fmt(stop['offset']), 'stop-color':stop['color']})
         item.set('fill',color)
@@ -111,7 +150,7 @@ def paint(svg, palette, cx, cy, radius, prefix):
         svg.insert(1,defs)
 
 
-def assemble(i, layout, key, palette, file, prefix, digital=False):
+def assemble(i, layout, key, palette, file, prefix, corner=0):
     red = key == 'red-bg'
     canvas = layout['redBackground'] if red else layout
     w,h = map(fmt,canvas['canvas'])
@@ -121,11 +160,12 @@ def assemble(i, layout, key, palette, file, prefix, digital=False):
     ET.SubElement(svg,'title').text = '超强伟业 · '+layout['name']+' · '+palette['name']
     if palette['background'] != 'transparent':
         rect = ET.SubElement(svg,'rect',width=w,height=h,fill=palette['background'])
-        if digital and i!=5 and key in ('inverse','gold'):
-            rect.set('rx','224')
+        if corner:
+            rect.set('rx',fmt(corner))
     svg.append(symbol(layout,cx+dx,cy+dy))
     svg.extend(lettering(layout,dx,dy))
-    paint(svg,palette,cx+dx,cy+dy,layout['outerRadius'],prefix)
+    palette=palette_for(layout,palette,(dx,dy),svg.find("./g[@id='chinese']"))
+    paint(svg,palette,prefix)
     save(svg,file,prefix)
     return svg
 
@@ -144,7 +184,8 @@ def drawing(layouts, art, palettes):
     details = []
     for i,(layout,svg) in enumerate(zip(layouts,art,strict=True)):
         d = {k:v for k,v in layout.items() if k in ('name','source','canvas','center','outerRadius','redBackground')}
-        d.update(innerRadius=d['outerRadius']/2, rayRadius=d['outerRadius']*1.125)
+        _,outer,inner,ray = geometry(layer('symbol'))
+        d.update(innerRadius=d['outerRadius']*inner/outer, rayRadius=d['outerRadius']*ray/outer)
         if i<5:
             red = d['redBackground']
             red['center'] = [a+b for a,b in zip(d['center'],red['offset'])]
@@ -160,18 +201,29 @@ def drawing(layouts, art, palettes):
     cn=svg.find("./g[@id='chinese']")
     py=svg.find("./g[@id='pinyin']")
     c, p=base['chinese'],base['pinyin']
-    base.update(symbolWidth=2*base['outerRadius'],symbolToTextGap=c['x']-2*base['outerRadius'],
-                lineGap=p['y']-c['y']-c['height'])
-    base['ring']=dict(thickness=128,gapStartDeg=30,gapEndDeg=90,retainedDeg=300,
-                      path=svg.find(".//*[@id='ring']").get('d'))
+    cx,cy=base['center']
+    def angle(op):
+        a,b=map(float,op[-2:])
+        return round(math.degrees(math.atan2(b-cy,a-cx)) % 360,3)
+
+    right=cx+base['outerRadius']
+    base.update(symbolWidth=2*base['outerRadius'],symbolToTextGap=c['x']-right,
+                lineGap=round(p['y']-c['y']-c['height'],3))
+    path=svg.find(".//*[@id='ring']").get('d')
+    start,arc,*_=expand(path)
+    lo,hi=angle(arc),angle(start)
+    base['ring']=dict(thickness=base['outerRadius']-base['innerRadius'],gapStartDeg=lo,
+                      gapEndDeg=hi,retainedDeg=360-(hi-lo),path=path)
     rays=[]
     for ray in svg.find(".//*[@id='rays']"):
-        axis=int(ray.get('id').split('-')[-1])
         path=ray.get('d')
         ops=expand(path)
-        rays.append(dict(id=ray.get('id'),axisDeg=axis,startDeg=axis-2.5,endDeg=axis+2.5,
+        a,b=angle(ops[1]),angle(ops[2])
+        rays.append(dict(id=ray.get('id'),axisDeg=(a+b)/2,startDeg=a,endDeg=b,
                          arcStart=list(map(float,ops[1][-2:])),arcEnd=list(map(float,ops[2][-2:])),path=path))
-    base['rays']=dict(count=len(rays),sectorWidthDeg=5,stepDeg=10,edgeClearanceDeg=2.5,items=rays)
+    base['rays']=dict(count=len(rays),sectorWidthDeg=rays[0]['endDeg']-rays[0]['startDeg'],
+                      stepDeg=rays[1]['axisDeg']-rays[0]['axisDeg'],
+                      edgeClearanceDeg=rays[0]['startDeg']-lo,items=rays)
     base['characters']=measure(cn,'超强伟业')
     base['words']=measure(py,['CHAO','QIANG','WEI','YE'])
     base['letters']=measure(py.iter('path'),'CHAOQIANGWEIYE')
@@ -225,14 +277,8 @@ def generate():
             if key=='blue':
                 art.append(svg)
             if i==0:
-                palette=dict(c,source=str(file))
-                if key=='red-bg':
-                    palette=deepcopy(palette)
-                    for g in svg.find('defs'):
-                        ref=g.get('id').removeprefix('cq-1-red-bg-')
-                        for k,v in g.attrib.items():
-                            if k in ('x1','x2','y1','y2'):
-                                palette['gradients'][ref][k]=float(v)
+                offset=l['redBackground']['offset'] if key=='red-bg' else (0,0)
+                palette=palette_for(l,dict(c,source=str(file)),offset,svg.find("./g[@id='chinese']"))
                 palettes.append(palette)
             png=file.parent.parent/'PNG'/file.with_suffix('.png').name
             images.append([str(file),str(png),l['pngWidth'][key=='red-bg']])
@@ -243,13 +289,11 @@ def generate():
             l=layouts[i]
             file=folder/(icon['avatar'] if i==5 else Path(l['source']).name)
             c=dict(colors[key],background=icon['background'],name=icon['directory'][3:])
-            if key=='inverse' and i!=5:
-                c['rays']='#FFA52F'
-            if i==7 and key=='red':
-                c['rays']='#CD8D12'
-            if i==7 and key=='gold':
-                c.update(ring='#FFDE84',rays='#FFF0AF')
-            svg=assemble(i,l,key,c,file,f'cq-icon-{idx}-{i}',True)
+            if i!=5:
+                c.update(icon.get('web',{}))
+            if i==7:
+                c.update(icon.get('small',{}))
+            svg=assemble(i,l,key,c,file,f'cq-icon-{idx}-{i}',icon['cornerRadius'] if i!=5 else 0)
             if idx==2:
                 art.append(svg)
     drawing(layouts,art,palettes)
