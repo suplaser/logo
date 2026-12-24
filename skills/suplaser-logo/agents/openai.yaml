@@ -1,4 +1,4 @@
 interface:
   display_name: "超强伟业品牌标志"
-  short_description: "按场景选取超强伟业 V3 标志、头像与网站图标，接入网页字体"
+  short_description: "按场景选取超强伟业标志、头像与网站图标，接入网页字体"
   default_prompt: "用 $suplaser-logo 为当前网站接入蓝橙原色横版标志和浏览器图标，检查在移动端的显示。"

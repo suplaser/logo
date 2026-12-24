@@ -1,6 +1,6 @@
 ---
 name: suplaser-logo
-description: 在网站、应用、社交头像、文档和铭牌中选取、导出并接入超强伟业（Suplaser / CQWY）V3 标志、favicon 和 CQWY Brand 网页字体。用户要求使用该品牌、切换标志布局、深浅背景或节日配色时使用。
+description: 在网站、应用、社交头像、文档和铭牌中选取、导出并接入超强伟业（Suplaser / CQWY）标志、favicon 和 CQWY Brand 网页字体。用户要求使用该品牌、切换标志布局、深浅背景或节日配色时使用。
 ---
 
 # 超强伟业品牌标志

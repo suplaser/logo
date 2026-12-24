@@ -4,7 +4,7 @@
 let drawingReady;
 function showDrawing() {
   if (!drawingReady) {
-    drawingReady = fetch('./drawing/v3-parameters.json')
+    drawingReady = fetch('./drawing/parameters.json')
       .then(response => {
         if (!response.ok) throw Error(response.status);
         return response.json();

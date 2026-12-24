@@ -1,5 +1,4 @@
 {
-  "version": "V3",
   "units": "SVG user units",
   "coordinates": "左上角为原点，X 向右，Y 向下。角度从 X 轴正向顺时针计算。",
   "reference": "标准横版 · 标准蓝橙",

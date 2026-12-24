@@ -57,7 +57,7 @@ const iconFiles=[
  [['ICO','favicon.ico'],['SVG','favicon.svg'],['小尺寸 SVG','favicon-small.svg'],...[16,32,48,64,128,256].map(n=>['PNG · '+n,'favicon-'+n+'.png'])],
  [['PNG · 180','apple-touch-icon.png'],['PNG · 192','favicon-192.png'],['PNG · 512','favicon-512.png'],['SVG','web-app.svg']]
 ];
-const packageFiles=['downloads/超强伟业-标志套装-v3.zip','downloads/cqwy-webfont.zip'];
+const packageFiles=['downloads/超强伟业-标志套装.zip','downloads/cqwy-webfont.zip'];
 const states={
  logos:{type:0,color:0,format:0,bg:'grid'},
  icons:{type:0,color:0,format:0,bg:'soft',round:true},
@@ -269,7 +269,9 @@ function render(focus){
  document.body.dataset.page=page;
  $('heading').textContent=pages[page];
  document.title=pages[page]+' · 超强伟业品牌资源库';
- document.querySelector('.version').textContent=page==='skill'?'suplaser-logo':page==='fonts'?'CQWY Brand':'V3';
+ const tag=document.querySelector('.resource-name');
+ tag.textContent=page==='skill'?'suplaser-logo':page==='fonts'?'CQWY Brand':'';
+ tag.hidden=!tag.textContent;
  document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+page)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  const guide=page==='skill', drawing=page==='drawing';
  document.querySelector('.workspace').hidden=below.hidden=guide||drawing;
@@ -331,7 +333,7 @@ $('expand').onclick=toggleExpand;
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('zoomed'))toggleExpand()});
 $('dismiss').onclick=()=>$('popup').close();
 $('popup').onclick=e=>{if(e.target===$('popup')){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close()}};
-$('packages').onclick=()=>dialog('下载资源包',packageFiles.map((p,i)=>'<a class="download-item" href="'+p+'" download="'+basename(p)+'"><span class="glyph">'+icon(i?'type':'box',23)+'</span><span><strong>'+(i?'CQWY Brand 网页字体':'V3 标志套装')+'</strong><small>'+(i?'字体、CSS 和示例页':'标志、头像和网站图标')+' · '+bytes(p)+'</small></span>'+icon('dl',21)+'</a>').join(''));
+$('packages').onclick=()=>dialog('下载资源包',packageFiles.map((p,i)=>'<a class="download-item" href="'+p+'" download="'+basename(p)+'"><span class="glyph">'+icon(i?'type':'box',23)+'</span><span><strong>'+(i?'CQWY Brand 网页字体':'标志套装')+'</strong><small>'+(i?'字体、CSS 和示例页':'标志、头像和网站图标')+' · '+bytes(p)+'</small></span>'+icon('dl',21)+'</a>').join(''));
 $('help').onclick=()=>dialog('使用指南','<div class="guide"><h3>选择合适的组合</h3><p>官网页眉使用标准横版，方形展板可选上下组合。窄长的设备侧面可使用中文竖排。</p><h3>配色与背景</h3><p>标准蓝橙使用蓝色 #144B90 和橙色渐变。预览背景不会写入下载文件。白橙、纯白和透明金标适合深色底图。</p><h3>文件格式</h3><p>SVG 适合缩放和编辑，PNG 适合直接插入文档。单色打标推荐黑色 SVG，按成品尺寸核对内孔和光束间隙。</p><h3>网页字体</h3><p>引用 cqwy-inline.css 即可显示组合标志。通过 font-size 设置高度，使用 cqwy-text 输入品牌文字。</p><h3>用 Skill 接入项目</h3><p>先选好样式，再打开顶部的「Skill 用法」。页面会自动生成对应指令，可直接复制给 Codex。</p></div>');
 window.addEventListener('hashchange',route);window.addEventListener('resize',fit);
 route();

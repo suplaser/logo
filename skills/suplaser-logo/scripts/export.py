@@ -1,4 +1,4 @@
-"""Export selected V3 assets from the bundle, a local checkout, or GitHub Pages."""
+"""Export selected assets from the bundle, a local checkout, or GitHub Pages."""
 import argparse
 import hashlib
 import json

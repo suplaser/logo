@@ -1,7 +1,7 @@
 {
   "logo.svg": [
     "assets/01-标准横版/SVG/超强伟业-标准横版-标准蓝橙.svg",
-    "a5cb6399f4eac939690f7a3088a5b588a43a42fb17cdaf0448b9818b3861c28c"
+    "f8049eefcd601bdaaf5a2da9123174f98880ded94c11d25a1e807dda54be3811"
   ],
   "logo.png": [
     "assets/01-标准横版/PNG/超强伟业-标准横版-标准蓝橙.png",
@@ -9,7 +9,7 @@
   ],
   "logo-flat.svg": [
     "assets/01-标准横版/SVG/超强伟业-标准横版-双色平涂.svg",
-    "a1d1c4d001a983850863d86e36d1fefa0be5c3274df4284b94cdb96cd696dfd4"
+    "ebf55f78750a2b03c4939e9583c9f7ef64dc4d3b6d829703ee4e984e7523cf46"
   ],
   "logo-flat.png": [
     "assets/01-标准横版/PNG/超强伟业-标准横版-双色平涂.png",
@@ -17,7 +17,7 @@
   ],
   "logo-blue.svg": [
     "assets/01-标准横版/SVG/超强伟业-标准横版-单色蓝.svg",
-    "175ba8f7aab2c666913c157612c506e74fdc71f47db1ea8add7f1094901d888d"
+    "bb9e704a5abd44c39eaca36d47e878e5895fa712374e9adc5853466450da6a74"
   ],
   "logo-blue.png": [
     "assets/01-标准横版/PNG/超强伟业-标准横版-单色蓝.png",
@@ -25,7 +25,7 @@
   ],
   "logo-black.svg": [
     "assets/01-标准横版/SVG/超强伟业-标准横版-单色黑.svg",
-    "551d575e1681512dec4c687366142fe6a8c5e7d42dd9e1e6055a38443a661084"
+    "25c084981f9b5957cdbb1e0221db122ba53cab75f174dc93e4a85b3e5cb5123a"
   ],
   "logo-black.png": [
     "assets/01-标准横版/PNG/超强伟业-标准横版-单色黑.png",
@@ -33,7 +33,7 @@
   ],
   "logo-white.svg": [
     "assets/01-标准横版/SVG/超强伟业-标准横版-纯白.svg",
-    "2251c90aef6f411d07288cddb5a6e2f8ac0629658c9a8c886fa0085d6f64eb34"
+    "35d9bf6a7cac66bff7a5dd1cb33cf4df711949cc119f574c2d18858fa8c4b8ea"
   ],
   "logo-white.png": [
     "assets/01-标准横版/PNG/超强伟业-标准横版-纯白.png",
@@ -41,7 +41,7 @@
   ],
   "logo-inverse.svg": [
     "assets/01-标准横版/SVG/超强伟业-标准横版-白橙.svg",
-    "8cdd55b333c0ce9bf38041d676a9afe8013191c9262fba9ec545e9aee9b4f819"
+    "ae21bdcc65950e0123eb47017473682a41b019f56773e3b1259f7a6bf45f5d2e"
   ],
   "logo-inverse.png": [
     "assets/01-标准横版/PNG/超强伟业-标准横版-白橙.png",
@@ -49,7 +49,7 @@
   ],
   "logo-red.svg": [
     "assets/01-标准横版/SVG/超强伟业-标准横版-节日红金.svg",
-    "e1ab65e377db072ad7f597300e5b0b1210d25087540f66451e9e46c1e8eda125"
+    "e06013f308286adb2aeda935f4214a41f8fbba76eae45eb9e1113bf6af8eca62"
   ],
   "logo-red.png": [
     "assets/01-标准横版/PNG/超强伟业-标准横版-节日红金.png",
@@ -57,7 +57,7 @@
   ],
   "logo-gold.svg": [
     "assets/01-标准横版/SVG/超强伟业-标准横版-金标透明底.svg",
-    "138c7bfffc4231e00d3454aecccc7b9fbcc7b99734fedecf2a7a42c491a38557"
+    "4198d6b343ebf03c1910f25f3cf20e6487bd00ba87b3afadde79fe1b8f8bf576"
   ],
   "logo-gold.png": [
     "assets/01-标准横版/PNG/超强伟业-标准横版-金标透明底.png",
@@ -65,7 +65,7 @@
   ],
   "logo-red-bg.svg": [
     "assets/01-标准横版/SVG/超强伟业-标准横版-红底金标.svg",
-    "07d5150874f736e9a96c61b50b4648e08e43267300f5ccf983fc1afc06bf3782"
+    "f17151db2fd4f4522d66549b4fb9d605b0db5aaa3fa595d7dbf0809121d4249d"
   ],
   "logo-red-bg.png": [
     "assets/01-标准横版/PNG/超强伟业-标准横版-红底金标.png",
@@ -73,7 +73,7 @@
   ],
   "stack.svg": [
     "assets/02-上下组合/SVG/超强伟业-上下组合-标准蓝橙.svg",
-    "d7ea4c8ebdd49b1561a89298c10c305180b25b6398170e8438646778c72f8089"
+    "f05411aa582bf724343bb2741fc1c5c7ea2d5f2d4763a33f6c0dd6799a41b7b9"
   ],
   "stack.png": [
     "assets/02-上下组合/PNG/超强伟业-上下组合-标准蓝橙.png",
@@ -81,7 +81,7 @@
   ],
   "stack-flat.svg": [
     "assets/02-上下组合/SVG/超强伟业-上下组合-双色平涂.svg",
-    "59f4a12c631d2d11ee86138cc78c6d8492a2d7c2e7c0dd7260ca3ac4c3f16e3d"
+    "6f4c7ce72cce273804f2d9d24f7b39b031f9457032e1c1167ed14136273dff2b"
   ],
   "stack-flat.png": [
     "assets/02-上下组合/PNG/超强伟业-上下组合-双色平涂.png",
@@ -89,7 +89,7 @@
   ],
   "stack-blue.svg": [
     "assets/02-上下组合/SVG/超强伟业-上下组合-单色蓝.svg",
-    "43b4cee50613a0bd00bf32f34c4b4e37700068155e41f7397771362f000ca072"
+    "3fb8d4d1126362e1de51d94c1ccb0424751859ed6c174b778d42e65e6ed796ad"
   ],
   "stack-blue.png": [
     "assets/02-上下组合/PNG/超强伟业-上下组合-单色蓝.png",
@@ -97,7 +97,7 @@
   ],
   "stack-black.svg": [
     "assets/02-上下组合/SVG/超强伟业-上下组合-单色黑.svg",
-    "bfee4c15cb1cf7590adc521b185dd29e1edbdef9c8ddb9a16c465d6ab40aad2a"
+    "a37c9e9bc91e47dfa9a4d3ff2fb85da6540d216785b6ecd1e5cba507c196b0b3"
   ],
   "stack-black.png": [
     "assets/02-上下组合/PNG/超强伟业-上下组合-单色黑.png",
@@ -105,7 +105,7 @@
   ],
   "stack-white.svg": [
     "assets/02-上下组合/SVG/超强伟业-上下组合-纯白.svg",
-    "cc178ea442d9b571b7607b63ce3f748aee1b52264d5bee365ee77bd838600efc"
+    "d0e4175eb9e7497780c6d89f38f2be06c43bd79a31f6f32e540f094bc25d33f0"
   ],
   "stack-white.png": [
     "assets/02-上下组合/PNG/超强伟业-上下组合-纯白.png",
@@ -113,7 +113,7 @@
   ],
   "stack-inverse.svg": [
     "assets/02-上下组合/SVG/超强伟业-上下组合-白橙.svg",
-    "3e34b4d34849cda8014499ef5fa1e76f42da3554120c7f0c868e8c8e5e33fa9f"
+    "e42ae450a4c17ed150b0522a9fff68d6cd57eeac573a130f7a68deab8ee960ba"
   ],
   "stack-inverse.png": [
     "assets/02-上下组合/PNG/超强伟业-上下组合-白橙.png",
@@ -121,7 +121,7 @@
   ],
   "stack-red.svg": [
     "assets/02-上下组合/SVG/超强伟业-上下组合-节日红金.svg",
-    "5bde97301ceec646a96f534238bb5c77a8c716083eed080d6a37a3f5c55fca7b"
+    "ed744edd7d0c1a855729603a73c5447728621c5960de9f0cb935e900ac8ed184"
   ],
   "stack-red.png": [
     "assets/02-上下组合/PNG/超强伟业-上下组合-节日红金.png",
@@ -129,7 +129,7 @@
   ],
   "stack-gold.svg": [
     "assets/02-上下组合/SVG/超强伟业-上下组合-金标透明底.svg",
-    "1dad05e806d9b78b1de501e7f487760d9e56cf3b6a08a54cf9d44fe747b3bac5"
+    "75654433dd570d1a495e569539554b3e4a980e0fc55bbfd070c3f604755c13fd"
   ],
   "stack-gold.png": [
     "assets/02-上下组合/PNG/超强伟业-上下组合-金标透明底.png",
@@ -137,7 +137,7 @@
   ],
   "stack-red-bg.svg": [
     "assets/02-上下组合/SVG/超强伟业-上下组合-红底金标.svg",
-    "39b7c32333d3f8927313c00a3d915b1ef8fb1206cd9059adab796de1339c5912"
+    "d2ac0738cebca80d644306cd733616eaae1a15bf95aa7b9d43dc2b678b77ec4c"
   ],
   "stack-red-bg.png": [
     "assets/02-上下组合/PNG/超强伟业-上下组合-红底金标.png",
@@ -145,7 +145,7 @@
   ],
   "short.svg": [
     "assets/03-中文横版/SVG/超强伟业-中文横版-标准蓝橙.svg",
-    "a2c283da5b05222a32a640e0abab5e8867bf54db600874b91727641cb082fd54"
+    "98e5d2863d356b5f49f044be1ab4e1a05edc03e86aeab27f77b0fc5d2c8ad2ab"
   ],
   "short.png": [
     "assets/03-中文横版/PNG/超强伟业-中文横版-标准蓝橙.png",
@@ -153,7 +153,7 @@
   ],
   "short-flat.svg": [
     "assets/03-中文横版/SVG/超强伟业-中文横版-双色平涂.svg",
-    "90ad73ec73218b5ddfd9f6a4324e833cb1db9be8c14e6ca91b13a38e8ef7687d"
+    "171ec76567271091cdeefbfba7142afcac98c3cdc8878614f3e861fff9a2c442"
   ],
   "short-flat.png": [
     "assets/03-中文横版/PNG/超强伟业-中文横版-双色平涂.png",
@@ -161,7 +161,7 @@
   ],
   "short-blue.svg": [
     "assets/03-中文横版/SVG/超强伟业-中文横版-单色蓝.svg",
-    "9ecd908314b98a67402ab6a42d3fea61cb5eb820198b98503fba968c10466ba8"
+    "4a6b471e1a4662943b09215019e6a66d95ea6b3ea476f9661459f6045d3bb945"
   ],
   "short-blue.png": [
     "assets/03-中文横版/PNG/超强伟业-中文横版-单色蓝.png",
@@ -169,7 +169,7 @@
   ],
   "short-black.svg": [
     "assets/03-中文横版/SVG/超强伟业-中文横版-单色黑.svg",
-    "13de3e6d01bb30e3946c199d5397049879e3aa85787d626d7510edd4aa0799cb"
+    "07c328808d1a08b3ee7e62869368fd92a98dfc9fd3328c4c513af1e14b95ee90"
   ],
   "short-black.png": [
     "assets/03-中文横版/PNG/超强伟业-中文横版-单色黑.png",
@@ -177,7 +177,7 @@
   ],
   "short-white.svg": [
     "assets/03-中文横版/SVG/超强伟业-中文横版-纯白.svg",
-    "3f711b6d05d42ec0f974ce70449c6f1135c9a7fdc0853b26050673efda38f55b"
+    "d6d979b1e4786bfa3317d456943840fde1dc6cfb1dab29ae90f399d0418f75d0"
   ],
   "short-white.png": [
     "assets/03-中文横版/PNG/超强伟业-中文横版-纯白.png",
@@ -185,7 +185,7 @@
   ],
   "short-inverse.svg": [
     "assets/03-中文横版/SVG/超强伟业-中文横版-白橙.svg",
-    "52c19923077433bb5bf18c99f31f448b13ac7b844caba96913c9eb4c0fd80253"
+    "66116dc1915349fe4f4f182d8aa46a7e2b97d360c45d6a854cb072f4297bcf70"
   ],
   "short-inverse.png": [
     "assets/03-中文横版/PNG/超强伟业-中文横版-白橙.png",
@@ -193,7 +193,7 @@
   ],
   "short-red.svg": [
     "assets/03-中文横版/SVG/超强伟业-中文横版-节日红金.svg",
-    "c0586d584417ce2975168b0bf09c3b5f31c521c4bb5b7aa057a24cbc90d7f604"
+    "a023bba46d1d51951a87384b5e0f956aefeff3ada47155e61c5a2ffef41b2b39"
   ],
   "short-red.png": [
     "assets/03-中文横版/PNG/超强伟业-中文横版-节日红金.png",
@@ -201,7 +201,7 @@
   ],
   "short-gold.svg": [
     "assets/03-中文横版/SVG/超强伟业-中文横版-金标透明底.svg",
-    "5c507260b06f04025b58c254128ec0c571cfb639bd5ccd339021213784ca830d"
+    "51ad3e62063f7348900ca8bd1690a19fe8d7931a616dafb2c25766158e387ede"
   ],
   "short-gold.png": [
     "assets/03-中文横版/PNG/超强伟业-中文横版-金标透明底.png",
@@ -209,7 +209,7 @@
   ],
   "short-red-bg.svg": [
     "assets/03-中文横版/SVG/超强伟业-中文横版-红底金标.svg",
-    "8dd149d94fbcf122bce5099fa3921e1b61e1948d146babc0479f3929daa8c010"
+    "f71150eac1340614d8bd6592a3525fd1106b0cd376713045dbb76966eafec948"
   ],
   "short-red-bg.png": [
     "assets/03-中文横版/PNG/超强伟业-中文横版-红底金标.png",
@@ -217,7 +217,7 @@
   ],
   "column.svg": [
     "assets/04-中文竖排/SVG/超强伟业-中文竖排-标准蓝橙.svg",
-    "19d464b603cb463f1d9f09d760b949951f6008254f48363fed9f0db530fa4192"
+    "29763370db97f7a2c0f51ccb6e2d968252c934d1b0451966a52822d0822bb804"
   ],
   "column.png": [
     "assets/04-中文竖排/PNG/超强伟业-中文竖排-标准蓝橙.png",
@@ -225,7 +225,7 @@
   ],
   "column-flat.svg": [
     "assets/04-中文竖排/SVG/超强伟业-中文竖排-双色平涂.svg",
-    "aa3c73d8d42e1583de90c989c453d970c2df9e0a5361e2da7d36bedd34cc2954"
+    "bd71404bdb6ce0490870ba7d772d3584d330b2ebd00440b597bff68a6a940f8f"
   ],
   "column-flat.png": [
     "assets/04-中文竖排/PNG/超强伟业-中文竖排-双色平涂.png",
@@ -233,7 +233,7 @@
   ],
   "column-blue.svg": [
     "assets/04-中文竖排/SVG/超强伟业-中文竖排-单色蓝.svg",
-    "f9cad2207731fc06bd3ebe1d00950b3b8a46942098a71b406ac299a48a7ff289"
+    "b2c2bb96a6f42d42d69730ddb1cf27eaca151539223384774e43b8a8a1f0e537"
   ],
   "column-blue.png": [
     "assets/04-中文竖排/PNG/超强伟业-中文竖排-单色蓝.png",
@@ -241,7 +241,7 @@
   ],
   "column-black.svg": [
     "assets/04-中文竖排/SVG/超强伟业-中文竖排-单色黑.svg",
-    "71452a41ba5ca1b8627c46bc770a6c0a83f7c4f5b4041a281c44e1d29b04b3cd"
+    "b46883ff08e1e178f14819652993a25e9ac4f307c3590a2c03b2964d8afb87c1"
   ],
   "column-black.png": [
     "assets/04-中文竖排/PNG/超强伟业-中文竖排-单色黑.png",
@@ -249,7 +249,7 @@
   ],
   "column-white.svg": [
     "assets/04-中文竖排/SVG/超强伟业-中文竖排-纯白.svg",
-    "a2e00d2e3941704214b685502eccd04b7e8955248d949e1c3c454d4009c67498"
+    "440993001eceaad1c0f3ecfd1a849ce2a10154344d748eef3e77c6343330395d"
   ],
   "column-white.png": [
     "assets/04-中文竖排/PNG/超强伟业-中文竖排-纯白.png",
@@ -257,7 +257,7 @@
   ],
   "column-inverse.svg": [
     "assets/04-中文竖排/SVG/超强伟业-中文竖排-白橙.svg",
-    "b4e27a3b2001ba1e76f04f7ee7a40258194a69b1871ae5e42d1de565e9e1c6cc"
+    "fec5720f660ef870e18c12c95cef67225b176b613a36765a0869dd4dc6d9231d"
   ],
   "column-inverse.png": [
     "assets/04-中文竖排/PNG/超强伟业-中文竖排-白橙.png",
@@ -265,7 +265,7 @@
   ],
   "column-red.svg": [
     "assets/04-中文竖排/SVG/超强伟业-中文竖排-节日红金.svg",
-    "46d9c442bd05f9335a9493a3e6c83bb806b5c8ee0c88cd395fef1d906cc91cfc"
+    "2e39f5419f957bfcf8da05aa0648f1a96be6533baa29cafcf8ee2f098eabd63b"
   ],
   "column-red.png": [
     "assets/04-中文竖排/PNG/超强伟业-中文竖排-节日红金.png",
@@ -273,7 +273,7 @@
   ],
   "column-gold.svg": [
     "assets/04-中文竖排/SVG/超强伟业-中文竖排-金标透明底.svg",
-    "9a1c53a6978e9662113e5760326629c6230177c69879b068150a34555355fe67"
+    "4c3084d907183917dc2fbdf03b322c33bc10033c3c154467242e99827a3b986a"
   ],
   "column-gold.png": [
     "assets/04-中文竖排/PNG/超强伟业-中文竖排-金标透明底.png",
@@ -281,7 +281,7 @@
   ],
   "column-red-bg.svg": [
     "assets/04-中文竖排/SVG/超强伟业-中文竖排-红底金标.svg",
-    "e2eabcfb4cacd77ba9820fb5c124c43e4413a0c17cc073c01f3227473f5ee41c"
+    "001ea4980794463187245c6912377fa0b9b41dc2844aab1fc679060143a5dc63"
   ],
   "column-red-bg.png": [
     "assets/04-中文竖排/PNG/超强伟业-中文竖排-红底金标.png",
@@ -721,19 +721,19 @@
   ],
   "cqwy-brand.ttf": [
     "webfont/cqwy-brand.ttf",
-    "cce7ba59f62902fadd3d0dcb3c7cd6b808562b7fbbc478c9d66abfa4c047ae4b"
+    "d7719a7ce8049a1129e6ac1198ab833f7e55fa2e93daba3ecac83e222dcf752c"
   ],
   "cqwy-brand.woff": [
     "webfont/cqwy-brand.woff",
-    "9757d436e87d4212949bc822ef1076c45d2ad46e5d11fb2075113b3dfabacf92"
+    "d50cf125d053a8fe7be90fafcf61ff5ed384a8d32e3ed59e95e34cc5a6b2a292"
   ],
   "cqwy-brand.woff2": [
     "webfont/cqwy-brand.woff2",
-    "dd20148017eae50319046dca9966bbddd335798fa4b0acd037b0678cf7727f14"
+    "0baaff3064d04b6c4ca0603247719d066a6da6a7bfb46dfa3c82e49e3a9f3a4f"
   ],
   "cqwy-inline.css": [
     "webfont/cqwy-inline.css",
-    "274216339137b5ab2bfd2d1e2eb6a1972b6d05dc5267f7978782cd08536ca779"
+    "c4133092ed7465d45971af04d6f570bbc5cfdf98bcd33fcb6042efca4c522e52"
   ],
   "cqwy.css": [
     "webfont/cqwy.css",

@@ -4,20 +4,20 @@
 
 [浏览标志](https://suplaser.github.io/logo/) · [头像与图标](https://suplaser.github.io/logo/#icons) · [网页字体](https://suplaser.github.io/logo/#fonts) · [绘制方法](https://suplaser.github.io/logo/#drawing) · [Skill 用法](https://suplaser.github.io/logo/#skill)
 
-V3 标志默认使用蓝橙原色。选好组合、配色和格式后，可下载单个文件。切换到「Skill 用法」可复制对应的项目接入指令。
+品牌标志默认使用蓝橙原色。选好组合、配色和格式后，可下载单个文件。切换到「Skill 用法」可复制对应的项目接入指令。
 
 ## 绘制方法
 
 [绘图说明与尺寸换算](https://suplaser.github.io/logo/#drawing) 以 1920 × 544 的蓝橙标准横版为基准。圆心为 (256, 256)，外半径为 256，内半径为 128。保留 300° 圆弧，在 30° 至 90° 的开口中排列六束半径 288 的扇形光线。每束张角 5°，中线从 35° 起依次增加 10°。
 
-[绘图参数 JSON](./drawing/v3-parameters.json) 含标准横版的圆环和光束路径、各字形坐标与间距、9 种版式的尺寸以及标准横版的 9 套配色。
+[绘图参数 JSON](./drawing/parameters.json) 含标准横版的圆环和光束路径、各字形坐标与间距、9 种版式的尺寸以及标准横版的 9 套配色。
 
 ## 下载和选用
 
 | 场景 | 资源 |
 | --- | --- |
-| 网站页眉、封面、设备铭牌 | [V3 标志套装](https://suplaser.github.io/logo/downloads/超强伟业-标志套装-v3.zip) 含标准横版、上下组合、中文横版、中文竖排和独立图标，每种提供 9 款配色的 SVG 和 PNG |
-| 社交头像、浏览器、移动端主屏幕 | [头像与网站图标](./assets/06-头像与网站/) 有 6 套配色，圆环与画布同心，已包含在 V3 套装中 |
+| 网站页眉、封面、设备铭牌 | [标志套装](https://suplaser.github.io/logo/downloads/超强伟业-标志套装.zip) 含标准横版、上下组合、中文横版、中文竖排和独立图标，每种提供 9 款配色的 SVG 和 PNG |
+| 社交头像、浏览器、移动端主屏幕 | [头像与网站图标](./assets/06-头像与网站/) 有 6 套配色，圆环与画布同心，已包含在标志套装中 |
 | 网页组件、导航栏、品牌文字 | [CQWY Brand 字体包](https://suplaser.github.io/logo/downloads/cqwy-webfont.zip) 含 WOFF2、WOFF、TTF、CSS 及示例页 |
 
 保留标志原始比例。深色背景可选白橙或纯白，单色印刷可选黑色，节庆场景可选红金。
