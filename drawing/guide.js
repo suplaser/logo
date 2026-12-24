@@ -4,7 +4,7 @@
 let drawingReady;
 function showDrawing() {
   if (!drawingReady) {
-    drawingReady = fetch('./drawing/parameters.json')
+    drawingReady = fetch('./drawing/parameters.json?h=144582fdd7')
       .then(response => {
         if (!response.ok) throw Error(response.status);
         return response.json();
@@ -142,6 +142,6 @@ function initDrawing(data) {
   $('ink-table').innerHTML=table('标准横版其他配色',['配色','圆环','光束','中文','拼音','背景'],
     colors.slice(1).map(theme => [theme.name,...['ring','rays','chinese','pinyin','background'].map(key =>describe(theme[key],theme))]));
   $('layout-table').innerHTML=table('蓝橙原色版式尺寸对照',['版式 · 下载 SVG','画布','圆心 (X, Y)','外半径','内半径','光束半径'],
-    data.layouts.map(l=>['<a href="'+l.source+'" download>'+l.name+icon('dl',15)+'</a>',l.canvas.join(' × '),pair(l.center),
+    data.layouts.map(l=>['<a href="'+assetUrl(l.source)+'" download>'+l.name+icon('dl',15)+'</a>',l.canvas.join(' × '),pair(l.center),
       l.outerRadius,l.innerRadius,l.rayRadius]));
 }

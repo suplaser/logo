@@ -57,6 +57,10 @@ const iconFiles=[
  [['ICO','favicon.ico'],['SVG','favicon.svg'],['小尺寸 SVG','favicon-small.svg'],...[16,32,48,64,128,256].map(n=>['PNG · '+n,'favicon-'+n+'.png'])],
  [['PNG · 180','apple-touch-icon.png'],['PNG · 192','favicon-192.png'],['PNG · 512','favicon-512.png'],['SVG','web-app.svg']]
 ];
+function assetUrl(path) {
+ if(location.protocol==='file:')return path;
+ return path+(path.startsWith('webfont/')||path===packageFiles[1]?'?h=f4cb819066':'?h=a3a187df3f');
+}
 const packageFiles=['downloads/超强伟业-标志套装.zip','downloads/cqwy-webfont.zip'];
 const states={
  logos:{type:0,color:0,format:0,bg:'grid'},
@@ -101,7 +105,7 @@ async function copyAsset(){
  const p=selected();
  if(location.protocol==='file:'){notice('请在 HTTP 网站中使用复制功能，或直接下载文件');return}
  try{
-  const res=await fetch(p);if(!res.ok)throw Error();
+  const res=await fetch(assetUrl(p));if(!res.ok)throw Error();
   if(p.endsWith('.svg'))return copyText(await res.text());
   if(!navigator.clipboard||!window.ClipboardItem)throw Error();
   await navigator.clipboard.write([new ClipboardItem({'image/png':await res.blob()})]);notice('图片已复制');
@@ -135,7 +139,7 @@ function fit(){
   $('snippet').textContent='<link rel="stylesheet" href="./webfont/cqwy-inline.css">\n<span class="'+fontClass()+'" role="img" aria-label="超强伟业" style="'+attr+'"></span>';
   return;
  }
- const p=display.querySelector('img').getAttribute('src');
+ const p=display.querySelector('img').getAttribute('src').split('?')[0];
  const [,x,y]=catalog[p],ratio=x/y;
  const wide=ratio>2;
  const mxW=w*(wide?(w<530?.87:.72):.69);
@@ -152,7 +156,7 @@ function showPreview(){
  }else{
   const p=file.endsWith('.ico')?iconFile('favicon-256.png'):file;
   const alt=(page==='icons'?iconTypes:types)[state.type][0]+'预览';
-  display.innerHTML='<img alt="'+alt+'" draggable="false" class="'+(page==='icons'&&state.type===0&&state.round?'round':'')+'" src="'+p+'">';
+  display.innerHTML='<img alt="'+alt+'" draggable="false" class="'+(page==='icons'&&state.type===0&&state.round?'round':'')+'" src="'+assetUrl(p)+'">';
   const [,x,y]=catalog[file];
   label=file.endsWith('.ico')?'16 – 256 px':x+' × '+y+(file.endsWith('.svg')?'':' px');
  }
@@ -198,7 +202,7 @@ function controls(){
  const ext=p.split('.').pop().toUpperCase();
  const copyLabel=ext==='SVG'?'复制 SVG 代码':'复制 PNG 图片';
  const copyBtn=ext==='SVG'||ext==='PNG'?'<button class="copy" id="copy-asset" title="'+copyLabel+'" aria-label="'+copyLabel+'">'+icon('copy',19)+'</button>':'';
- html+='<div class="actions"><div class="link-row"><a class="primary" href="'+p+'" download="'+basename(p)+'">'+icon('dl',19)+(page==='fonts'?'下载字体包':'下载 '+ext)+'</a>'+copyBtn+'</div>';
+ html+='<div class="actions"><div class="link-row"><a class="primary" href="'+assetUrl(p)+'" download="'+basename(p)+'">'+icon('dl',19)+(page==='fonts'?'下载字体包':'下载 '+ext)+'</a>'+copyBtn+'</div>';
  let detail=page==='fonts'?'WOFF2 · WOFF · TTF · CSS':ext==='ICO'?'多尺寸图标':page==='icons'?(state.color===1||state.color===4?'透明背景':'自带底色'):(state.color===8?'自带红底':'透明背景')+(ext==='SVG'?' · 文字已转曲':'');
  html+='<div class="smallmeta">'+detail+' · '+bytes(p)+'</div></div>';
  cfg.innerHTML=html;
@@ -219,7 +223,7 @@ function choices(){
    if(i<5)src=logoFile(i,state.color);
   }
   const media=isFont?'<span class="'+fontClass(i)+'" style="'+fontStyle([37,76,26,82,69,35][i])+'"></span>':
-    '<img src="'+src+'" class="'+id+'" alt="">';
+    '<img src="'+assetUrl(src)+'" class="'+id+'" alt="">';
   return '<button class="tile" data-choice="'+i+'" aria-pressed="'+selected+'"><span class="tile-preview '+id+'" style="background:'+back+'">'+media+'</span><span class="tile-name">'+name+'</span><span class="tick">'+icon('check',15)+'</span></button>';
  }).join('');
  const code=isFont?'<div class="font-code"><pre id="snippet"></pre><button id="copy-code">'+icon('copy',17)+'复制代码</button></div>':'';
@@ -229,7 +233,7 @@ function choices(){
  }
  if(isFont){
   const fs=['cqwy-brand.woff2','cqwy-brand.woff','cqwy-brand.ttf','cqwy-inline.css','cqwy.css','cqwy-preview.html'];
-  html+='<h2 style="margin-top:30px">字体与样式文件</h2><p class="info">单文件 CSS 已内嵌 WOFF2，可直接引用。外置 CSS 与字体文件请放在同一目录。</p><div class="files">'+fs.map(f=>'<a class="file-btn" href="webfont/'+f+'" download="'+f+'">'+f+'<span>'+bytes('webfont/'+f)+'</span>'+icon('dl')+'</a>').join('')+'</div><h2>直接输入品牌文字</h2><p class="info">可输入以下品牌用字，其他文字由系统字体补齐。</p><div class="font-text"><span class="cqwy-text">超强伟业</span><span class="cqwy-text latin" lang="en">CHAO QIANG WEI YE</span></div>';
+  html+='<h2 style="margin-top:30px">字体与样式文件</h2><p class="info">单文件 CSS 已内嵌 WOFF2，可直接引用。外置 CSS 与字体文件请放在同一目录。</p><div class="files">'+fs.map(f=>'<a class="file-btn" href="'+assetUrl('webfont/'+f)+'" download="'+f+'">'+f+'<span>'+bytes('webfont/'+f)+'</span>'+icon('dl')+'</a>').join('')+'</div><h2>直接输入品牌文字</h2><p class="info">可输入以下品牌用字，其他文字由系统字体补齐。</p><div class="font-text"><span class="cqwy-text">超强伟业</span><span class="cqwy-text latin" lang="en">CHAO QIANG WEI YE</span></div>';
  }
  below.innerHTML=html;
  if($('copy-code'))$('copy-code').onclick=()=>copyText($('snippet').textContent);
@@ -252,7 +256,7 @@ function showSkill(){
  }else{
   const image=document.createElement('img');
   const file=digitalIcon?iconFile(iconFiles[s.type][s.format][1]):logoFile(s.type,s.color,s.format?'png':'svg');
-  image.alt=color+' · '+use;image.src=file;
+  image.alt=color+' · '+use;image.src=assetUrl(file);
   if(digitalIcon&&s.type===0&&s.round)image.className='round';
   el.replaceChildren(image);
   request=digitalIcon?'导出'+color+'的'+use+'（'+iconFiles[s.type][s.format][0]+'），保持圆环居中。':'在当前项目中使用'+color+'的'+use+'标志（'+(s.format?'PNG':'SVG')+'），按原比例显示。';
@@ -333,7 +337,7 @@ $('expand').onclick=toggleExpand;
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('zoomed'))toggleExpand()});
 $('dismiss').onclick=()=>$('popup').close();
 $('popup').onclick=e=>{if(e.target===$('popup')){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close()}};
-$('packages').onclick=()=>dialog('下载资源包',packageFiles.map((p,i)=>'<a class="download-item" href="'+p+'" download="'+basename(p)+'"><span class="glyph">'+icon(i?'type':'box',23)+'</span><span><strong>'+(i?'CQWY Brand 网页字体':'标志套装')+'</strong><small>'+(i?'字体、CSS 和示例页':'标志、头像和网站图标')+' · '+bytes(p)+'</small></span>'+icon('dl',21)+'</a>').join(''));
+$('packages').onclick=()=>dialog('下载资源包',packageFiles.map((p,i)=>'<a class="download-item" href="'+assetUrl(p)+'" download="'+basename(p)+'"><span class="glyph">'+icon(i?'type':'box',23)+'</span><span><strong>'+(i?'CQWY Brand 网页字体':'标志套装')+'</strong><small>'+(i?'字体、CSS 和示例页':'标志、头像和网站图标')+' · '+bytes(p)+'</small></span>'+icon('dl',21)+'</a>').join(''));
 $('help').onclick=()=>dialog('使用指南','<div class="guide"><h3>选择合适的组合</h3><p>官网页眉使用标准横版，方形展板可选上下组合。窄长的设备侧面可使用中文竖排。</p><h3>配色与背景</h3><p>标准蓝橙使用蓝色 #144B90 和橙色渐变。预览背景不会写入下载文件。白橙、纯白和透明金标适合深色底图。</p><h3>文件格式</h3><p>SVG 适合缩放和编辑，PNG 适合直接插入文档。单色打标推荐黑色 SVG，按成品尺寸核对内孔和光束间隙。</p><h3>网页字体</h3><p>引用 cqwy-inline.css 即可显示组合标志。通过 font-size 设置高度，使用 cqwy-text 输入品牌文字。</p><h3>用 Skill 接入项目</h3><p>先选好样式，再打开顶部的「Skill 用法」。页面会自动生成对应指令，可直接复制给 Codex。</p></div>');
 window.addEventListener('hashchange',route);window.addEventListener('resize',fit);
 route();

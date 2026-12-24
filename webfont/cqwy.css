@@ -1,9 +1,9 @@
 /* CQWY Brand • 用 font-size 控制组合标志高度。只给品牌文字使用本字体。 */
 @font-face {
   font-family: "CQWY Brand";
-  src: url("./cqwy-brand.woff2") format("woff2"),
-       url("./cqwy-brand.woff") format("woff"),
-       url("./cqwy-brand.ttf") format("truetype");
+  src: url("./cqwy-brand.woff?h=89a3e9994c2?h=921283142c") format("woff2"),
+       url("./cqwy-brand.woff?h=89a3e9994c") format("woff"),
+       url("./cqwy-brand.ttf?h=e725748746") format("truetype");
   font-style: normal;
   font-weight: 400;
   font-display: block;
