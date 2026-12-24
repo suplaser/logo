@@ -1,0 +1,201 @@
+{
+  "blue": {
+    "name": "标准蓝橙",
+    "ring": "#144B90",
+    "rays": "url(#gold-orange)",
+    "chinese": "#144B90",
+    "pinyin": "#144B90",
+    "background": "transparent",
+    "gradients": {
+      "gold-orange": {
+        "type": "radialGradient",
+        "cx": 256.0,
+        "cy": 256.0,
+        "r": 288.0,
+        "stops": [
+          {
+            "offset": 0.0,
+            "color": "#F5C757"
+          },
+          {
+            "offset": 0.22,
+            "color": "#F7BC41"
+          },
+          {
+            "offset": 0.4,
+            "color": "#EF9017"
+          },
+          {
+            "offset": 1.0,
+            "color": "#E35F0D"
+          }
+        ]
+      }
+    }
+  },
+  "flat": {
+    "name": "双色平涂",
+    "ring": "#144B90",
+    "rays": "#ED7916",
+    "chinese": "#144B90",
+    "pinyin": "#144B90",
+    "background": "transparent"
+  },
+  "mono": {
+    "name": "单色蓝",
+    "ring": "#144B90",
+    "rays": "#144B90",
+    "chinese": "#144B90",
+    "pinyin": "#144B90",
+    "background": "transparent"
+  },
+  "black": {
+    "name": "单色黑",
+    "ring": "#000000",
+    "rays": "#000000",
+    "chinese": "#000000",
+    "pinyin": "#000000",
+    "background": "transparent"
+  },
+  "white": {
+    "name": "纯白",
+    "ring": "#FFFFFF",
+    "rays": "#FFFFFF",
+    "chinese": "#FFFFFF",
+    "pinyin": "#FFFFFF",
+    "background": "transparent"
+  },
+  "inverse": {
+    "name": "白橙",
+    "ring": "#FFFFFF",
+    "rays": "url(#gold-orange)",
+    "chinese": "#FFFFFF",
+    "pinyin": "#FFFFFF",
+    "background": "transparent",
+    "inherit": "blue"
+  },
+  "red": {
+    "name": "节日红金",
+    "ring": "#D70C18",
+    "rays": "url(#gold-rays)",
+    "chinese": "#D70C18",
+    "pinyin": "#A2690C",
+    "background": "transparent",
+    "gradients": {
+      "gold-rays": {
+        "type": "radialGradient",
+        "cx": 256.0,
+        "cy": 256.0,
+        "r": 288.0,
+        "stops": [
+          {
+            "offset": 0.0,
+            "color": "#F5CF68"
+          },
+          {
+            "offset": 0.42,
+            "color": "#E0A22A"
+          },
+          {
+            "offset": 0.75,
+            "color": "#E8AE37"
+          },
+          {
+            "offset": 1.0,
+            "color": "#B3790A"
+          }
+        ]
+      }
+    }
+  },
+  "gold": {
+    "name": "金标透明底",
+    "ring": "url(#halo)",
+    "rays": "url(#gold-rays)",
+    "chinese": "url(#letters)",
+    "pinyin": "#FFE7A0",
+    "background": "transparent",
+    "gradients": {
+      "halo": {
+        "type": "linearGradient",
+        "x1": 38.379017,
+        "y1": 25.595468,
+        "x2": 473.603781,
+        "y2": 496.639126,
+        "stops": [
+          {
+            "offset": 0.0,
+            "color": "#FFE8A3"
+          },
+          {
+            "offset": 0.26,
+            "color": "#FFEDB2"
+          },
+          {
+            "offset": 0.51,
+            "color": "#F0BC4E"
+          },
+          {
+            "offset": 0.73,
+            "color": "#FFE99F"
+          },
+          {
+            "offset": 1.0,
+            "color": "#E6AB33"
+          }
+        ]
+      },
+      "gold-rays": {
+        "type": "linearGradient",
+        "x1": 256.0,
+        "y1": 256.0,
+        "x2": 394.247866,
+        "y2": 496.653693,
+        "stops": [
+          {
+            "offset": 0.0,
+            "color": "#EBAE3D"
+          },
+          {
+            "offset": 0.53,
+            "color": "#FFE397"
+          },
+          {
+            "offset": 1.0,
+            "color": "#FFEFB6"
+          }
+        ]
+      },
+      "letters": {
+        "type": "linearGradient",
+        "x1": 608.0,
+        "y1": 83.0,
+        "x2": 608.0,
+        "y2": 320.5,
+        "stops": [
+          {
+            "offset": 0.0,
+            "color": "#FFEDA8"
+          },
+          {
+            "offset": 0.44,
+            "color": "#FFE391"
+          },
+          {
+            "offset": 1.0,
+            "color": "#F5C357"
+          }
+        ]
+      }
+    }
+  },
+  "red-bg": {
+    "name": "红底金标",
+    "ring": "url(#halo)",
+    "rays": "url(#gold-rays)",
+    "chinese": "url(#letters)",
+    "pinyin": "#FFE7A0",
+    "background": "#D70C18",
+    "inherit": "gold"
+  }
+}

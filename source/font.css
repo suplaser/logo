@@ -1,0 +1,152 @@
+/* CQWY Brand • 用 font-size 控制组合标志高度。只给品牌文字使用本字体。 */
+@font-face {
+  font-family: "CQWY Brand";
+  src: url("./cqwy-brand.woff2") format("woff2"),
+       url("./cqwy-brand.woff") format("woff"),
+       url("./cqwy-brand.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+}
+.cqwy-text, :is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark) {
+  font-family: "CQWY Brand", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-synthesis: none;
+  font-kerning: normal;
+  font-variant: normal;
+  letter-spacing: normal;
+  word-spacing: normal;
+  line-height: 1;
+  text-transform: none;
+  white-space: nowrap;
+  -webkit-font-smoothing: antialiased;
+}
+:is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark) {
+  --cqwy-main: #144b90;
+  --cqwy-rays: #ed7916;
+  --cqwy-ink: linear-gradient(var(--cqwy-main),var(--cqwy-main));
+  --cqwy-light: radial-gradient(circle var(--cqwy-r) at var(--cqwy-at),
+      {{blue-gold-orange}});
+  position: relative;
+  display: inline-block;
+  box-sizing: content-box;
+  width: var(--cqwy-w);
+  height: 1em;
+  padding: 0;
+  border: 0;
+  vertical-align: -0.1328125em;
+  flex: none;
+  direction: ltr;
+  text-indent: 0;
+  text-align: left;
+  text-decoration: none;
+  text-shadow: none;
+}
+:is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark)::before, :is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark)::after {
+  display: block;
+  position: absolute;
+  inset: 0;
+  font: inherit;
+  letter-spacing: normal;
+  pointer-events: none;
+}
+:is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark)::before {
+  content: var(--cqwy-base);
+  color: var(--cqwy-main);
+  background-image: var(--cqwy-ink);
+}
+:is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark)::after {
+  content: var(--cqwy-glow, none);
+  color: var(--cqwy-rays);
+  background-image: var(--cqwy-light);
+}
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+  :is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark)::before, :is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark)::after {
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}
+@supports not ((background-clip: text) or (-webkit-background-clip: text)) {
+  :is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark)::before, :is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark)::after { background: none; }
+}
+.cqwy-mark {
+  --cqwy-w: 1.0em;
+  --cqwy-all: "\e001";
+  --cqwy-base: "\e011";
+  --cqwy-glow: "\e021";
+  --cqwy-at: 50% 47.5%;
+  --cqwy-r: 0.45em;
+  --cqwy-split: 100%;
+}
+.cqwy-logo {
+  --cqwy-w: 3.529296875em;
+  --cqwy-all: "\e002";
+  --cqwy-base: "\e012";
+  --cqwy-glow: "\e022";
+  --cqwy-at: 13.333333% 47.058824%;
+  --cqwy-r: 0.52941176em;
+  --cqwy-split: 63.970588%;
+}
+.cqwy-short {
+  --cqwy-w: 4.98828125em;
+  --cqwy-all: "\e003";
+  --cqwy-base: "\e013";
+  --cqwy-glow: "\e023";
+  --cqwy-at: 9.433962% 47.058824%;
+  --cqwy-r: 0.52941176em;
+  --cqwy-split: 100%;
+}
+.cqwy-stack {
+  --cqwy-w: 1.0em;
+  --cqwy-all: "\e004";
+  --cqwy-base: "\e014";
+  --cqwy-glow: "\e024";
+  --cqwy-at: 50.000000% 29.420732%;
+  --cqwy-r: 0.33098323em;
+  --cqwy-split: 90.891768%;
+}
+.cqwy-column {
+  --cqwy-w: 0.23779296875em;
+  --cqwy-all: "\e005";
+  --cqwy-base: "\e015";
+  --cqwy-glow: "\e025";
+  --cqwy-at: 50.000000% 11.881188%;
+  --cqwy-r: 0.13366337em;
+  --cqwy-split: 100%;
+}
+.cqwy-wordmark {
+  --cqwy-w: 3.4130859375em;
+  --cqwy-all: "\e006";
+  --cqwy-base: "\e016";
+  --cqwy-glow: none;
+  --cqwy-split: 68.936812%;
+}
+
+/* 标志自身透明。为白橙和金色主题搭配深色容器。 */
+:is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark).cqwy-red {
+  --cqwy-main: #d70c18;
+  --cqwy-rays: #cd8d12;
+  --cqwy-ink: linear-gradient(to bottom, #d70c18 var(--cqwy-split), #a2690c var(--cqwy-split));
+  --cqwy-light: radial-gradient(circle var(--cqwy-r) at var(--cqwy-at), {{red-gold-rays}});
+}
+:is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark).cqwy-inverse { --cqwy-main: #fff; --cqwy-rays: #ffa52f; }
+:is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark).cqwy-gold {
+  --cqwy-main: #ffde84;
+  --cqwy-rays: #fff0af;
+  --cqwy-ink: linear-gradient(148deg,{{gold-halo}});
+  --cqwy-light: linear-gradient(150deg,{{gold-gold-rays}});
+}
+:is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark).cqwy-flat::before {color: var(--cqwy-main);background: none;}
+:is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark).cqwy-flat::after {color: var(--cqwy-rays);background: none;}
+:is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark).cqwy-mono::before {content: var(--cqwy-all);color:inherit;background:none;}
+:is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark).cqwy-mono::after {content: none;}
+@media (forced-colors: active) {
+  :is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark)::before {content: var(--cqwy-all);color:CanvasText;background:none;}
+  :is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark)::after {content: none;}
+}
+@media print {
+  :is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark)::before {color:var(--cqwy-main);background:none;}
+  :is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark)::after {color:var(--cqwy-rays);background:none;}
+}

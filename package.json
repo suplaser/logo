@@ -1,0 +1,7 @@
+{
+  "name": "suplaser-logo",
+  "private": true,
+  "engines": {"node": ">=22"},
+  "scripts": {"build": "python3 scripts/build.py", "test": "python3 tests/check.py && node tests/site.cjs"},
+  "dependencies": {"sharp": "0.35.6"}
+}

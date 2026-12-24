@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
-  <title>超强伟业 · 节日红金 · 网站图标 · 白底</title>
+  <title>超强伟业 · 网页应用图标 · 节日红金-白底</title>
   <defs>
-    <radialGradient id="gold-rays" gradientUnits="userSpaceOnUse" cx="512" cy="512" r="459">
+    <radialGradient id="cq-icon-4-8-gold-rays" gradientUnits="userSpaceOnUse" cx="512" cy="512" r="459">
       <stop offset="0" stop-color="#F5CF68" />
       <stop offset="0.42" stop-color="#E0A22A" />
       <stop offset="0.75" stop-color="#E8AE37" />
       <stop offset="1" stop-color="#B3790A" />
     </radialGradient>
   </defs>
-  <rect x="0" y="0" width="1024" height="1024" rx="0" fill="#FFFFFF" />
-  <g id="symbol" aria-label="图形标志">
-    <path id="ring" fill="#D70C18" d="M512 920A408 408 0 1 1 865.338327 716L688.669227 614A204 204 0 1 0 512 716Z" />
-    <g id="rays" fill="url(#gold-rays)">
-      <path id="ray-35" d="M512 512L899.116647 758.620572A459 459 0 0 1 876.14918 791.421478Z" />
-      <path id="ray-45" d="M512 512L850.410245 822.095937A459 459 0 0 1 822.095937 850.410245Z" />
-      <path id="ray-55" d="M512 512L791.421478 876.14918A459 459 0 0 1 758.620572 899.116647Z" />
-      <path id="ray-65" d="M512 512L723.942612 919.137972A459 459 0 0 1 687.65165 936.060665Z" />
-      <path id="ray-75" d="M512 512L650.023978 949.756077A459 459 0 0 1 611.345832 960.119915Z" />
-      <path id="ray-85" d="M512 512L571.911485 967.073255A459 459 0 0 1 532.021325 970.563185Z" />
+  <rect width="1024" height="1024" fill="#FFFFFF" />
+  <g id="cq-icon-4-8-symbol" aria-label="图形标志">
+    <path id="cq-icon-4-8-ring" d="M512 920A408 408 0 1 1 865.338328 716L688.669228 614A204 204 0 1 0 512 716Z" fill="#D70C18" />
+    <g id="cq-icon-4-8-rays" fill="url(#cq-icon-4-8-gold-rays)">
+      <path id="cq-icon-4-8-ray-35" d="M512 512L899.116648 758.620572A459 459 0 0 1 876.14918 791.421478Z" />
+      <path id="cq-icon-4-8-ray-45" d="M512 512L850.410245 822.095938A459 459 0 0 1 822.095938 850.410245Z" />
+      <path id="cq-icon-4-8-ray-55" d="M512 512L791.421478 876.14918A459 459 0 0 1 758.620572 899.116648Z" />
+      <path id="cq-icon-4-8-ray-65" d="M512 512L723.942612 919.137972A459 459 0 0 1 687.65165 936.060665Z" />
+      <path id="cq-icon-4-8-ray-75" d="M512 512L650.023978 949.756078A459 459 0 0 1 611.345832 960.119915Z" />
+      <path id="cq-icon-4-8-ray-85" d="M512 512L571.911485 967.073255A459 459 0 0 1 532.021325 970.563185Z" />
     </g>
   </g>
 </svg>

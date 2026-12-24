@@ -1,0 +1,38 @@
+[
+  {
+    "directory": "01-标准蓝橙-白底",
+    "avatar": "超强伟业-头像-标准蓝橙-白底.svg",
+    "background": "#FFFFFF",
+    "palette": "blue"
+  },
+  {
+    "directory": "02-标准蓝橙-透明底",
+    "avatar": "超强伟业-头像-标准蓝橙-透明底.svg",
+    "background": "transparent",
+    "palette": "blue"
+  },
+  {
+    "directory": "03-蓝底白橙",
+    "avatar": "超强伟业-蓝底头像.svg",
+    "background": "#144B90",
+    "palette": "inverse"
+  },
+  {
+    "directory": "04-节日红金-白底",
+    "avatar": "超强伟业-红金头像-白底.svg",
+    "background": "#FFFFFF",
+    "palette": "red"
+  },
+  {
+    "directory": "05-节日红金-透明底",
+    "avatar": "超强伟业-红金头像-透明底.svg",
+    "background": "transparent",
+    "palette": "red"
+  },
+  {
+    "directory": "06-节日红金-红底",
+    "avatar": "超强伟业-红底金标头像.svg",
+    "background": "#D70C18",
+    "palette": "gold"
+  }
+]

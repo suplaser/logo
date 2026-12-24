@@ -1,0 +1,660 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont sfntVersion="\x00\x01\x00\x00" ttLibVersion="4.57">
+
+  <GlyphOrder>
+    <!-- The 'id' attribute is only for humans; it is ignored when parsed. -->
+    <GlyphID id="0" name=".notdef"/>
+    <GlyphID id="1" name="uni8D85"/>
+    <GlyphID id="2" name="uni5F3A"/>
+    <GlyphID id="3" name="uni4F1F"/>
+    <GlyphID id="4" name="uni4E1A"/>
+    <GlyphID id="5" name="space"/>
+    <GlyphID id="6" name="C"/>
+    <GlyphID id="7" name="H"/>
+    <GlyphID id="8" name="A"/>
+    <GlyphID id="9" name="O"/>
+    <GlyphID id="10" name="Q"/>
+    <GlyphID id="11" name="I"/>
+    <GlyphID id="12" name="N"/>
+    <GlyphID id="13" name="G"/>
+    <GlyphID id="14" name="W"/>
+    <GlyphID id="15" name="E"/>
+    <GlyphID id="16" name="Y"/>
+    <GlyphID id="17" name="mark.main"/>
+    <GlyphID id="18" name="mark.beam"/>
+    <GlyphID id="19" name="mark.ink"/>
+    <GlyphID id="20" name="mark"/>
+    <GlyphID id="21" name="mark.color"/>
+    <GlyphID id="22" name="logo.main"/>
+    <GlyphID id="23" name="logo.beam"/>
+    <GlyphID id="24" name="logo.py"/>
+    <GlyphID id="25" name="logo.ink"/>
+    <GlyphID id="26" name="logo"/>
+    <GlyphID id="27" name="logo.color"/>
+    <GlyphID id="28" name="short.main"/>
+    <GlyphID id="29" name="short.beam"/>
+    <GlyphID id="30" name="short.ink"/>
+    <GlyphID id="31" name="short"/>
+    <GlyphID id="32" name="short.color"/>
+    <GlyphID id="33" name="stack.main"/>
+    <GlyphID id="34" name="stack.beam"/>
+    <GlyphID id="35" name="stack.py"/>
+    <GlyphID id="36" name="stack.ink"/>
+    <GlyphID id="37" name="stack"/>
+    <GlyphID id="38" name="stack.color"/>
+    <GlyphID id="39" name="column.main"/>
+    <GlyphID id="40" name="column.beam"/>
+    <GlyphID id="41" name="column.ink"/>
+    <GlyphID id="42" name="column"/>
+    <GlyphID id="43" name="column.color"/>
+    <GlyphID id="44" name="wordmark.main"/>
+    <GlyphID id="45" name="wordmark.py"/>
+    <GlyphID id="46" name="wordmark.ink"/>
+    <GlyphID id="47" name="wordmark"/>
+    <GlyphID id="48" name="wordmark.color"/>
+  </GlyphOrder>
+
+  <head>
+    <!-- Most of this table will be recalculated by the compiler -->
+    <tableVersion value="1.0"/>
+    <fontRevision value="1.0"/>
+    <checkSumAdjustment value="0x6bce5116"/>
+    <magicNumber value="0x5f0f3cf5"/>
+    <flags value="00000000 00000011"/>
+    <unitsPerEm value="2048"/>
+    <created value="Mon Dec 14 02:35:59 2026"/>
+    <modified value="Mon Dec 14 02:35:59 2026"/>
+    <xMin value="-3"/>
+    <yMin value="-316"/>
+    <xMax value="10216"/>
+    <yMax value="1781"/>
+    <macStyle value="00000000 00000000"/>
+    <lowestRecPPEM value="6"/>
+    <fontDirectionHint value="2"/>
+    <indexToLocFormat value="0"/>
+    <glyphDataFormat value="0"/>
+  </head>
+
+  <hhea>
+    <tableVersion value="0x00010000"/>
+    <ascent value="1776"/>
+    <descent value="-272"/>
+    <lineGap value="0"/>
+    <advanceWidthMax value="10216"/>
+    <minLeftSideBearing value="-3"/>
+    <minRightSideBearing value="-3"/>
+    <xMaxExtent value="10216"/>
+    <caretSlopeRise value="1"/>
+    <caretSlopeRun value="0"/>
+    <caretOffset value="0"/>
+    <reserved0 value="0"/>
+    <reserved1 value="0"/>
+    <reserved2 value="0"/>
+    <reserved3 value="0"/>
+    <metricDataFormat value="0"/>
+    <numberOfHMetrics value="45"/>
+  </hhea>
+
+  <maxp>
+    <!-- Most of this table will be recalculated by the compiler -->
+    <tableVersion value="0x10000"/>
+    <numGlyphs value="49"/>
+    <maxPoints value="272"/>
+    <maxContours value="18"/>
+    <maxCompositePoints value="526"/>
+    <maxCompositeContours value="37"/>
+    <maxZones value="2"/>
+    <maxTwilightPoints value="0"/>
+    <maxStorage value="0"/>
+    <maxFunctionDefs value="0"/>
+    <maxInstructionDefs value="0"/>
+    <maxStackElements value="0"/>
+    <maxSizeOfInstructions value="0"/>
+    <maxComponentElements value="3"/>
+    <maxComponentDepth value="1"/>
+  </maxp>
+
+  <OS_2>
+    <!-- The fields 'usFirstCharIndex' and 'usLastCharIndex'
+         will be recalculated by the compiler -->
+    <version value="4"/>
+    <xAvgCharWidth value="3735"/>
+    <usWeightClass value="400"/>
+    <usWidthClass value="5"/>
+    <fsType value="00000000 00000000"/>
+    <ySubscriptXSize value="0"/>
+    <ySubscriptYSize value="0"/>
+    <ySubscriptXOffset value="0"/>
+    <ySubscriptYOffset value="0"/>
+    <ySuperscriptXSize value="0"/>
+    <ySuperscriptYSize value="0"/>
+    <ySuperscriptXOffset value="0"/>
+    <ySuperscriptYOffset value="0"/>
+    <yStrikeoutSize value="0"/>
+    <yStrikeoutPosition value="0"/>
+    <sFamilyClass value="0"/>
+    <panose>
+      <bFamilyType value="0"/>
+      <bSerifStyle value="0"/>
+      <bWeight value="0"/>
+      <bProportion value="0"/>
+      <bContrast value="0"/>
+      <bStrokeVariation value="0"/>
+      <bArmStyle value="0"/>
+      <bLetterForm value="0"/>
+      <bMidline value="0"/>
+      <bXHeight value="0"/>
+    </panose>
+    <ulUnicodeRange1 value="00000000 00000000 00000000 00000001"/>
+    <ulUnicodeRange2 value="00011000 00000000 00000000 00000000"/>
+    <ulUnicodeRange3 value="00000000 00000000 00000000 00000000"/>
+    <ulUnicodeRange4 value="00000000 00000000 00000000 00000000"/>
+    <achVendID value="????"/>
+    <fsSelection value="00000000 11000000"/>
+    <usFirstCharIndex value="32"/>
+    <usLastCharIndex value="57606"/>
+    <sTypoAscender value="1776"/>
+    <sTypoDescender value="-272"/>
+    <sTypoLineGap value="0"/>
+    <usWinAscent value="1776"/>
+    <usWinDescent value="316"/>
+    <ulCodePageRange1 value="00000000 00000000 00000000 00000000"/>
+    <ulCodePageRange2 value="00000000 00000000 00000000 00000000"/>
+    <sxHeight value="1504"/>
+    <sCapHeight value="1504"/>
+    <usDefaultChar value="0"/>
+    <usBreakChar value="32"/>
+    <usMaxContext value="2"/>
+  </OS_2>
+
+  <hmtx>
+    <mtx name=".notdef" width="1328" lsb="128"/>
+    <mtx name="A" width="1768" lsb="0"/>
+    <mtx name="C" width="1775" lsb="0"/>
+    <mtx name="E" width="769" lsb="0"/>
+    <mtx name="G" width="1228" lsb="0"/>
+    <mtx name="H" width="1738" lsb="0"/>
+    <mtx name="I" width="851" lsb="0"/>
+    <mtx name="N" width="1844" lsb="0"/>
+    <mtx name="O" width="1479" lsb="0"/>
+    <mtx name="Q" width="2151" lsb="0"/>
+    <mtx name="W" width="2434" lsb="0"/>
+    <mtx name="Y" width="1630" lsb="0"/>
+    <mtx name="column" width="487" lsb="-2"/>
+    <mtx name="column.beam" width="487" lsb="243"/>
+    <mtx name="column.color" width="487" lsb="-2"/>
+    <mtx name="column.ink" width="487" lsb="-2"/>
+    <mtx name="column.main" width="487" lsb="-2"/>
+    <mtx name="logo" width="7228" lsb="-3"/>
+    <mtx name="logo.beam" width="7228" lsb="964"/>
+    <mtx name="logo.color" width="7228" lsb="-3"/>
+    <mtx name="logo.ink" width="7228" lsb="-3"/>
+    <mtx name="logo.main" width="7228" lsb="-3"/>
+    <mtx name="logo.py" width="7228" lsb="2289"/>
+    <mtx name="mark" width="2048" lsb="205"/>
+    <mtx name="mark.beam" width="2048" lsb="1024"/>
+    <mtx name="mark.color" width="2048" lsb="205"/>
+    <mtx name="mark.ink" width="2048" lsb="205"/>
+    <mtx name="mark.main" width="2048" lsb="205"/>
+    <mtx name="short" width="10216" lsb="-3"/>
+    <mtx name="short.beam" width="10216" lsb="964"/>
+    <mtx name="short.color" width="10216" lsb="-3"/>
+    <mtx name="short.ink" width="10216" lsb="-3"/>
+    <mtx name="short.main" width="10216" lsb="-3"/>
+    <mtx name="space" width="1331" lsb="0"/>
+    <mtx name="stack" width="2048" lsb="0"/>
+    <mtx name="stack.beam" width="2048" lsb="1024"/>
+    <mtx name="stack.color" width="2048" lsb="0"/>
+    <mtx name="stack.ink" width="2048" lsb="0"/>
+    <mtx name="stack.main" width="2048" lsb="0"/>
+    <mtx name="stack.py" width="2048" lsb="0"/>
+    <mtx name="uni4E1A" width="1872" lsb="0"/>
+    <mtx name="uni4F1F" width="2146" lsb="0"/>
+    <mtx name="uni5F3A" width="2146" lsb="0"/>
+    <mtx name="uni8D85" width="2146" lsb="0"/>
+    <mtx name="wordmark" width="6990" lsb="0"/>
+    <mtx name="wordmark.color" width="6990" lsb="0"/>
+    <mtx name="wordmark.ink" width="6990" lsb="0"/>
+    <mtx name="wordmark.main" width="6990" lsb="0"/>
+    <mtx name="wordmark.py" width="6990" lsb="0"/>
+  </hmtx>
+
+  <cmap>
+    <tableVersion version="0"/>
+    <cmap_format_4 platformID="0" platEncID="3" language="0">
+      <map code="0x20" name="space"/><!-- SPACE -->
+      <map code="0x41" name="A"/><!-- LATIN CAPITAL LETTER A -->
+      <map code="0x43" name="C"/><!-- LATIN CAPITAL LETTER C -->
+      <map code="0x45" name="E"/><!-- LATIN CAPITAL LETTER E -->
+      <map code="0x47" name="G"/><!-- LATIN CAPITAL LETTER G -->
+      <map code="0x48" name="H"/><!-- LATIN CAPITAL LETTER H -->
+      <map code="0x49" name="I"/><!-- LATIN CAPITAL LETTER I -->
+      <map code="0x4e" name="N"/><!-- LATIN CAPITAL LETTER N -->
+      <map code="0x4f" name="O"/><!-- LATIN CAPITAL LETTER O -->
+      <map code="0x51" name="Q"/><!-- LATIN CAPITAL LETTER Q -->
+      <map code="0x57" name="W"/><!-- LATIN CAPITAL LETTER W -->
+      <map code="0x59" name="Y"/><!-- LATIN CAPITAL LETTER Y -->
+      <map code="0x4e1a" name="uni4E1A"/><!-- CJK UNIFIED IDEOGRAPH-4E1A -->
+      <map code="0x4f1f" name="uni4F1F"/><!-- CJK UNIFIED IDEOGRAPH-4F1F -->
+      <map code="0x5f3a" name="uni5F3A"/><!-- CJK UNIFIED IDEOGRAPH-5F3A -->
+      <map code="0x8d85" name="uni8D85"/><!-- CJK UNIFIED IDEOGRAPH-8D85 -->
+      <map code="0xe001" name="mark"/><!-- ???? -->
+      <map code="0xe002" name="logo"/><!-- ???? -->
+      <map code="0xe003" name="short"/><!-- ???? -->
+      <map code="0xe004" name="stack"/><!-- ???? -->
+      <map code="0xe005" name="column"/><!-- ???? -->
+      <map code="0xe006" name="wordmark"/><!-- ???? -->
+      <map code="0xe011" name="mark.ink"/><!-- ???? -->
+      <map code="0xe012" name="logo.ink"/><!-- ???? -->
+      <map code="0xe013" name="short.ink"/><!-- ???? -->
+      <map code="0xe014" name="stack.ink"/><!-- ???? -->
+      <map code="0xe015" name="column.ink"/><!-- ???? -->
+      <map code="0xe016" name="wordmark.ink"/><!-- ???? -->
+      <map code="0xe021" name="mark.beam"/><!-- ???? -->
+      <map code="0xe022" name="logo.beam"/><!-- ???? -->
+      <map code="0xe023" name="short.beam"/><!-- ???? -->
+      <map code="0xe024" name="stack.beam"/><!-- ???? -->
+      <map code="0xe025" name="column.beam"/><!-- ???? -->
+      <map code="0xe031" name="mark.main"/><!-- ???? -->
+      <map code="0xe032" name="logo.main"/><!-- ???? -->
+      <map code="0xe033" name="short.main"/><!-- ???? -->
+      <map code="0xe034" name="stack.main"/><!-- ???? -->
+      <map code="0xe035" name="column.main"/><!-- ???? -->
+      <map code="0xe036" name="wordmark.main"/><!-- ???? -->
+      <map code="0xe042" name="logo.py"/><!-- ???? -->
+      <map code="0xe044" name="stack.py"/><!-- ???? -->
+      <map code="0xe046" name="wordmark.py"/><!-- ???? -->
+      <map code="0xe101" name="mark.color"/><!-- ???? -->
+      <map code="0xe102" name="logo.color"/><!-- ???? -->
+      <map code="0xe103" name="short.color"/><!-- ???? -->
+      <map code="0xe104" name="stack.color"/><!-- ???? -->
+      <map code="0xe105" name="column.color"/><!-- ???? -->
+      <map code="0xe106" name="wordmark.color"/><!-- ???? -->
+    </cmap_format_4>
+    <cmap_format_4 platformID="3" platEncID="1" language="0">
+      <map code="0x20" name="space"/><!-- SPACE -->
+      <map code="0x41" name="A"/><!-- LATIN CAPITAL LETTER A -->
+      <map code="0x43" name="C"/><!-- LATIN CAPITAL LETTER C -->
+      <map code="0x45" name="E"/><!-- LATIN CAPITAL LETTER E -->
+      <map code="0x47" name="G"/><!-- LATIN CAPITAL LETTER G -->
+      <map code="0x48" name="H"/><!-- LATIN CAPITAL LETTER H -->
+      <map code="0x49" name="I"/><!-- LATIN CAPITAL LETTER I -->
+      <map code="0x4e" name="N"/><!-- LATIN CAPITAL LETTER N -->
+      <map code="0x4f" name="O"/><!-- LATIN CAPITAL LETTER O -->
+      <map code="0x51" name="Q"/><!-- LATIN CAPITAL LETTER Q -->
+      <map code="0x57" name="W"/><!-- LATIN CAPITAL LETTER W -->
+      <map code="0x59" name="Y"/><!-- LATIN CAPITAL LETTER Y -->
+      <map code="0x4e1a" name="uni4E1A"/><!-- CJK UNIFIED IDEOGRAPH-4E1A -->
+      <map code="0x4f1f" name="uni4F1F"/><!-- CJK UNIFIED IDEOGRAPH-4F1F -->
+      <map code="0x5f3a" name="uni5F3A"/><!-- CJK UNIFIED IDEOGRAPH-5F3A -->
+      <map code="0x8d85" name="uni8D85"/><!-- CJK UNIFIED IDEOGRAPH-8D85 -->
+      <map code="0xe001" name="mark"/><!-- ???? -->
+      <map code="0xe002" name="logo"/><!-- ???? -->
+      <map code="0xe003" name="short"/><!-- ???? -->
+      <map code="0xe004" name="stack"/><!-- ???? -->
+      <map code="0xe005" name="column"/><!-- ???? -->
+      <map code="0xe006" name="wordmark"/><!-- ???? -->
+      <map code="0xe011" name="mark.ink"/><!-- ???? -->
+      <map code="0xe012" name="logo.ink"/><!-- ???? -->
+      <map code="0xe013" name="short.ink"/><!-- ???? -->
+      <map code="0xe014" name="stack.ink"/><!-- ???? -->
+      <map code="0xe015" name="column.ink"/><!-- ???? -->
+      <map code="0xe016" name="wordmark.ink"/><!-- ???? -->
+      <map code="0xe021" name="mark.beam"/><!-- ???? -->
+      <map code="0xe022" name="logo.beam"/><!-- ???? -->
+      <map code="0xe023" name="short.beam"/><!-- ???? -->
+      <map code="0xe024" name="stack.beam"/><!-- ???? -->
+      <map code="0xe025" name="column.beam"/><!-- ???? -->
+      <map code="0xe031" name="mark.main"/><!-- ???? -->
+      <map code="0xe032" name="logo.main"/><!-- ???? -->
+      <map code="0xe033" name="short.main"/><!-- ???? -->
+      <map code="0xe034" name="stack.main"/><!-- ???? -->
+      <map code="0xe035" name="column.main"/><!-- ???? -->
+      <map code="0xe036" name="wordmark.main"/><!-- ???? -->
+      <map code="0xe042" name="logo.py"/><!-- ???? -->
+      <map code="0xe044" name="stack.py"/><!-- ???? -->
+      <map code="0xe046" name="wordmark.py"/><!-- ???? -->
+      <map code="0xe101" name="mark.color"/><!-- ???? -->
+      <map code="0xe102" name="logo.color"/><!-- ???? -->
+      <map code="0xe103" name="short.color"/><!-- ???? -->
+      <map code="0xe104" name="stack.color"/><!-- ???? -->
+      <map code="0xe105" name="column.color"/><!-- ???? -->
+      <map code="0xe106" name="wordmark.color"/><!-- ???? -->
+    </cmap_format_4>
+  </cmap>
+
+  <glyf>
+
+    <!-- The xMin, yMin, xMax and yMax values
+         will be recalculated by the compiler. -->
+
+    <TTGlyph name=".notdef" xMin="128" yMin="0" xMax="1200" yMax="1504">
+      <contour>
+        <pt x="128" y="1504" on="1"/>
+        <pt x="1200" y="1504" on="1"/>
+        <pt x="1200" y="0" on="1"/>
+        <pt x="128" y="0" on="1"/>
+      </contour>
+      <contour>
+        <pt x="240" y="1392" on="1"/>
+        <pt x="240" y="112" on="1"/>
+        <pt x="1088" y="112" on="1"/>
+        <pt x="1088" y="1392" on="1"/>
+      </contour>
+      <instructions/>
+    </TTGlyph>
+
+    <TTGlyph name="A"/><!-- contains no outline data -->
+
+    <TTGlyph name="C"/><!-- contains no outline data -->
+
+    <TTGlyph name="E"/><!-- contains no outline data -->
+
+    <TTGlyph name="G"/><!-- contains no outline data -->
+
+    <TTGlyph name="H"/><!-- contains no outline data -->
+
+    <TTGlyph name="I"/><!-- contains no outline data -->
+
+    <TTGlyph name="N"/><!-- contains no outline data -->
+
+    <TTGlyph name="O"/><!-- contains no outline data -->
+
+    <TTGlyph name="Q"/><!-- contains no outline data -->
+
+    <TTGlyph name="W"/><!-- contains no outline data -->
+
+    <TTGlyph name="Y"/><!-- contains no outline data -->
+
+    <TTGlyph name="column" xMin="-2" yMin="-272" xMax="490" yMax="1779">
+      <component glyphName="column.main" x="0" y="0" flags="0x4"/>
+      <component glyphName="column.beam" x="0" y="0" flags="0x4"/>
+    </TTGlyph>
+
+    <TTGlyph name="column.beam"/><!-- contains no outline data -->
+
+    <TTGlyph name="column.color" xMin="-2" yMin="-272" xMax="490" yMax="1779">
+      <component glyphName="column.main" x="0" y="0" flags="0x4"/>
+      <component glyphName="column.beam" x="0" y="0" flags="0x4"/>
+    </TTGlyph>
+
+    <TTGlyph name="column.ink" xMin="-2" yMin="-272" xMax="490" yMax="1779">
+      <component glyphName="column.main" x="0" y="0" flags="0x4"/>
+    </TTGlyph>
+
+    <TTGlyph name="column.main"/><!-- contains no outline data -->
+
+    <TTGlyph name="logo" xMin="-3" yMin="-271" xMax="7228" yMax="1781">
+      <component glyphName="logo.main" x="0" y="0" flags="0x4"/>
+      <component glyphName="logo.beam" x="0" y="0" flags="0x4"/>
+      <component glyphName="logo.py" x="0" y="0" flags="0x4"/>
+    </TTGlyph>
+
+    <TTGlyph name="logo.beam"/><!-- contains no outline data -->
+
+    <TTGlyph name="logo.color" xMin="-3" yMin="-271" xMax="7228" yMax="1781">
+      <component glyphName="logo.main" x="0" y="0" flags="0x4"/>
+      <component glyphName="logo.beam" x="0" y="0" flags="0x4"/>
+      <component glyphName="logo.py" x="0" y="0" flags="0x4"/>
+    </TTGlyph>
+
+    <TTGlyph name="logo.ink" xMin="-3" yMin="-152" xMax="7228" yMax="1781">
+      <component glyphName="logo.main" x="0" y="0" flags="0x4"/>
+      <component glyphName="logo.py" x="0" y="0" flags="0x4"/>
+    </TTGlyph>
+
+    <TTGlyph name="logo.main"/><!-- contains no outline data -->
+
+    <TTGlyph name="logo.py"/><!-- contains no outline data -->
+
+    <TTGlyph name="mark" xMin="205" yMin="-165" xMax="1844" yMax="1572">
+      <component glyphName="mark.main" x="0" y="0" flags="0x4"/>
+      <component glyphName="mark.beam" x="0" y="0" flags="0x4"/>
+    </TTGlyph>
+
+    <TTGlyph name="mark.beam"/><!-- contains no outline data -->
+
+    <TTGlyph name="mark.color" xMin="205" yMin="-165" xMax="1844" yMax="1572">
+      <component glyphName="mark.main" x="0" y="0" flags="0x4"/>
+      <component glyphName="mark.beam" x="0" y="0" flags="0x4"/>
+    </TTGlyph>
+
+    <TTGlyph name="mark.ink" xMin="205" yMin="-64" xMax="1844" yMax="1572">
+      <component glyphName="mark.main" x="0" y="0" flags="0x4"/>
+    </TTGlyph>
+
+    <TTGlyph name="mark.main"/><!-- contains no outline data -->
+
+    <TTGlyph name="short" xMin="-3" yMin="-271" xMax="10216" yMax="1781">
+      <component glyphName="short.main" x="0" y="0" flags="0x4"/>
+      <component glyphName="short.beam" x="0" y="0" flags="0x4"/>
+    </TTGlyph>
+
+    <TTGlyph name="short.beam"/><!-- contains no outline data -->
+
+    <TTGlyph name="short.color" xMin="-3" yMin="-271" xMax="10216" yMax="1781">
+      <component glyphName="short.main" x="0" y="0" flags="0x4"/>
+      <component glyphName="short.beam" x="0" y="0" flags="0x4"/>
+    </TTGlyph>
+
+    <TTGlyph name="short.ink" xMin="-3" yMin="-152" xMax="10216" yMax="1781">
+      <component glyphName="short.main" x="0" y="0" flags="0x4"/>
+    </TTGlyph>
+
+    <TTGlyph name="short.main"/><!-- contains no outline data -->
+
+    <TTGlyph name="space"/><!-- contains no outline data -->
+
+    <TTGlyph name="stack" xMin="0" yMin="-272" xMax="2048" yMax="1776">
+      <component glyphName="stack.main" x="0" y="0" flags="0x4"/>
+      <component glyphName="stack.beam" x="0" y="0" flags="0x4"/>
+      <component glyphName="stack.py" x="0" y="0" flags="0x4"/>
+    </TTGlyph>
+
+    <TTGlyph name="stack.beam"/><!-- contains no outline data -->
+
+    <TTGlyph name="stack.color" xMin="0" yMin="-272" xMax="2048" yMax="1776">
+      <component glyphName="stack.main" x="0" y="0" flags="0x4"/>
+      <component glyphName="stack.beam" x="0" y="0" flags="0x4"/>
+      <component glyphName="stack.py" x="0" y="0" flags="0x4"/>
+    </TTGlyph>
+
+    <TTGlyph name="stack.ink" xMin="0" yMin="-272" xMax="2048" yMax="1776">
+      <component glyphName="stack.main" x="0" y="0" flags="0x4"/>
+      <component glyphName="stack.py" x="0" y="0" flags="0x4"/>
+    </TTGlyph>
+
+    <TTGlyph name="stack.main"/><!-- contains no outline data -->
+
+    <TTGlyph name="stack.py"/><!-- contains no outline data -->
+
+    <TTGlyph name="uni4E1A"/><!-- contains no outline data -->
+
+    <TTGlyph name="uni4F1F"/><!-- contains no outline data -->
+
+    <TTGlyph name="uni5F3A"/><!-- contains no outline data -->
+
+    <TTGlyph name="uni8D85"/><!-- contains no outline data -->
+
+    <TTGlyph name="wordmark" xMin="0" yMin="-272" xMax="6990" yMax="1776">
+      <component glyphName="wordmark.main" x="0" y="0" flags="0x4"/>
+      <component glyphName="wordmark.py" x="0" y="0" flags="0x4"/>
+    </TTGlyph>
+
+    <TTGlyph name="wordmark.color" xMin="0" yMin="-272" xMax="6990" yMax="1776">
+      <component glyphName="wordmark.main" x="0" y="0" flags="0x4"/>
+      <component glyphName="wordmark.py" x="0" y="0" flags="0x4"/>
+    </TTGlyph>
+
+    <TTGlyph name="wordmark.ink" xMin="0" yMin="-272" xMax="6990" yMax="1776">
+      <component glyphName="wordmark.main" x="0" y="0" flags="0x4"/>
+      <component glyphName="wordmark.py" x="0" y="0" flags="0x4"/>
+    </TTGlyph>
+
+    <TTGlyph name="wordmark.main"/><!-- contains no outline data -->
+
+    <TTGlyph name="wordmark.py"/><!-- contains no outline data -->
+
+  </glyf>
+
+  <name>
+    <namerecord nameID="1" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      CQWY Brand
+    </namerecord>
+    <namerecord nameID="2" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      Regular
+    </namerecord>
+    <namerecord nameID="3" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      CQWY Brand Regular 1.000
+    </namerecord>
+    <namerecord nameID="4" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      CQWY Brand Regular
+    </namerecord>
+    <namerecord nameID="5" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      Version 1.000
+    </namerecord>
+    <namerecord nameID="6" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      CQWYBrand-Regular
+    </namerecord>
+    <namerecord nameID="10" platformID="1" platEncID="0" langID="0x0" unicode="True">
+      Custom brand glyphs based on the supplied CQWY logotype and vector outlines.
+    </namerecord>
+    <namerecord nameID="1" platformID="3" platEncID="1" langID="0x409">
+      CQWY Brand
+    </namerecord>
+    <namerecord nameID="2" platformID="3" platEncID="1" langID="0x409">
+      Regular
+    </namerecord>
+    <namerecord nameID="3" platformID="3" platEncID="1" langID="0x409">
+      CQWY Brand Regular 1.000
+    </namerecord>
+    <namerecord nameID="4" platformID="3" platEncID="1" langID="0x409">
+      CQWY Brand Regular
+    </namerecord>
+    <namerecord nameID="5" platformID="3" platEncID="1" langID="0x409">
+      Version 1.000
+    </namerecord>
+    <namerecord nameID="6" platformID="3" platEncID="1" langID="0x409">
+      CQWYBrand-Regular
+    </namerecord>
+    <namerecord nameID="10" platformID="3" platEncID="1" langID="0x409">
+      Custom brand glyphs based on the supplied CQWY logotype and vector outlines.
+    </namerecord>
+  </name>
+
+  <post>
+    <formatType value="2.0"/>
+    <italicAngle value="0.0"/>
+    <underlinePosition value="0"/>
+    <underlineThickness value="0"/>
+    <isFixedPitch value="0"/>
+    <minMemType42 value="0"/>
+    <maxMemType42 value="0"/>
+    <minMemType1 value="0"/>
+    <maxMemType1 value="0"/>
+    <psNames>
+      <!-- This file uses unique glyph names based on the information
+           found in the 'post' table. Since these names might not be unique,
+           we have to invent artificial names in case of clashes. In order to
+           be able to retain the original information, we need a name to
+           ps name mapping for those cases where they differ. That's what
+           you see below.
+            -->
+    </psNames>
+    <extraNames>
+      <!-- following are the name that are not taken from the standard Mac glyph order -->
+      <psName name="uni8D85"/>
+      <psName name="uni5F3A"/>
+      <psName name="uni4F1F"/>
+      <psName name="uni4E1A"/>
+      <psName name="mark.main"/>
+      <psName name="mark.beam"/>
+      <psName name="mark.ink"/>
+      <psName name="mark"/>
+      <psName name="mark.color"/>
+      <psName name="logo.main"/>
+      <psName name="logo.beam"/>
+      <psName name="logo.py"/>
+      <psName name="logo.ink"/>
+      <psName name="logo"/>
+      <psName name="logo.color"/>
+      <psName name="short.main"/>
+      <psName name="short.beam"/>
+      <psName name="short.ink"/>
+      <psName name="short"/>
+      <psName name="short.color"/>
+      <psName name="stack.main"/>
+      <psName name="stack.beam"/>
+      <psName name="stack.py"/>
+      <psName name="stack.ink"/>
+      <psName name="stack"/>
+      <psName name="stack.color"/>
+      <psName name="column.main"/>
+      <psName name="column.beam"/>
+      <psName name="column.ink"/>
+      <psName name="column"/>
+      <psName name="column.color"/>
+      <psName name="wordmark.main"/>
+      <psName name="wordmark.py"/>
+      <psName name="wordmark.ink"/>
+      <psName name="wordmark"/>
+      <psName name="wordmark.color"/>
+    </extraNames>
+  </post>
+
+  <COLR>
+    <version value="0"/>
+    <ColorGlyph name="mark.color">
+      <layer colorID="0" name="mark.main"/>
+      <layer colorID="1" name="mark.beam"/>
+    </ColorGlyph>
+    <ColorGlyph name="logo.color">
+      <layer colorID="0" name="logo.main"/>
+      <layer colorID="1" name="logo.beam"/>
+      <layer colorID="2" name="logo.py"/>
+    </ColorGlyph>
+    <ColorGlyph name="short.color">
+      <layer colorID="0" name="short.main"/>
+      <layer colorID="1" name="short.beam"/>
+    </ColorGlyph>
+    <ColorGlyph name="stack.color">
+      <layer colorID="0" name="stack.main"/>
+      <layer colorID="1" name="stack.beam"/>
+      <layer colorID="2" name="stack.py"/>
+    </ColorGlyph>
+    <ColorGlyph name="column.color">
+      <layer colorID="0" name="column.main"/>
+      <layer colorID="1" name="column.beam"/>
+    </ColorGlyph>
+    <ColorGlyph name="wordmark.color">
+      <layer colorID="0" name="wordmark.main"/>
+      <layer colorID="2" name="wordmark.py"/>
+    </ColorGlyph>
+  </COLR>
+
+  <CPAL>
+    <version value="0"/>
+    <numPaletteEntries value="3"/>
+    <palette index="0">
+      <color index="0" value="#144B90FF"/>
+      <color index="1" value="#ED7916FF"/>
+      <color index="2" value="#144B90FF"/>
+    </palette>
+    <palette index="1">
+      <color index="0" value="#D70C18FF"/>
+      <color index="1" value="#CF9015FF"/>
+      <color index="2" value="#A2690CFF"/>
+    </palette>
+    <palette index="2">
+      <color index="0" value="#FFDE84FF"/>
+      <color index="1" value="#FFF0AFFF"/>
+      <color index="2" value="#FFE7A0FF"/>
+    </palette>
+    <palette index="3">
+      <color index="0" value="#FFFFFFFF"/>
+      <color index="1" value="#FFA52FFF"/>
+      <color index="2" value="#FFFFFFFF"/>
+    </palette>
+  </CPAL>
+
+</ttFont>

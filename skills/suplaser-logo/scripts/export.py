@@ -21,7 +21,7 @@ def read_asset(name, source=None):
     elif (ROOT.parent.parent / path).is_file():
         data = (ROOT.parent.parent / path).read_bytes()
     else:
-        with urlopen(SITE + quote(path), timeout=25) as response:
+        with urlopen(SITE + quote(path) + "?h=" + expected[:10], timeout=25) as response:
             data = response.read()
     if hashlib.sha256(data).hexdigest() != expected:
         raise ValueError(f"{name} checksum mismatch. Check the source or update the skill.")

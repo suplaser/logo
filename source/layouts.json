@@ -1,0 +1,227 @@
+[
+  {
+    "name": "标准横版",
+    "source": "assets/01-标准横版/SVG/超强伟业-标准横版-标准蓝橙.svg",
+    "canvas": [
+      1920,
+      544
+    ],
+    "center": [
+      256.0,
+      256.0
+    ],
+    "outerRadius": 256.0,
+    "redBackground": {
+      "canvas": [
+        2176,
+        776
+      ],
+      "offset": [
+        128.0,
+        116.0
+      ]
+    },
+    "pinyinOrigin": [
+      608.0,
+      372.0
+    ],
+    "pngWidth": [
+      2400,
+      2720
+    ],
+    "chineseOrigin": [
+      608.0,
+      83.0
+    ]
+  },
+  {
+    "name": "上下组合",
+    "source": "assets/02-上下组合/SVG/超强伟业-上下组合-标准蓝橙.svg",
+    "canvas": [
+      1312,
+      1312
+    ],
+    "center": [
+      656.0,
+      386.0
+    ],
+    "outerRadius": 386.0,
+    "redBackground": {
+      "canvas": [
+        1640,
+        1640
+      ],
+      "offset": [
+        164.0,
+        164.0
+      ]
+    },
+    "pinyinOrigin": [
+      0.0,
+      1216.5
+    ],
+    "pngWidth": [
+      1800,
+      2050
+    ],
+    "chineseOrigin": [
+      0.0,
+      927.5
+    ]
+  },
+  {
+    "name": "中文横版",
+    "source": "assets/03-中文横版/SVG/超强伟业-中文横版-标准蓝橙.svg",
+    "canvas": [
+      1696,
+      340
+    ],
+    "center": [
+      160.0,
+      160.0
+    ],
+    "outerRadius": 160.0,
+    "redBackground": {
+      "canvas": [
+        1920,
+        512
+      ],
+      "offset": [
+        112.0,
+        86.0
+      ]
+    },
+    "pngWidth": [
+      2120,
+      2400
+    ],
+    "chineseOrigin": [
+      384.0,
+      44.5
+    ]
+  },
+  {
+    "name": "中文竖排",
+    "source": "assets/04-中文竖排/SVG/超强伟业-中文竖排-标准蓝橙.svg",
+    "canvas": [
+      384,
+      1616
+    ],
+    "center": [
+      192.0,
+      192.0
+    ],
+    "outerRadius": 192.0,
+    "redBackground": {
+      "canvas": [
+        560,
+        1836
+      ],
+      "offset": [
+        88.0,
+        110.0
+      ]
+    },
+    "chineseOrigins": [
+      [
+        44.22063721742927,
+        493.5
+      ],
+      [
+        44.22063721742927,
+        788.5
+      ],
+      [
+        44.22712132794581,
+        1083.5
+      ],
+      [
+        44.22712132794581,
+        1378.5
+      ]
+    ],
+    "pngWidth": [
+      576,
+      840
+    ]
+  },
+  {
+    "name": "独立图标",
+    "source": "assets/05-独立图标/SVG/超强伟业-独立图标-标准蓝橙.svg",
+    "canvas": [
+      640,
+      640
+    ],
+    "center": [
+      320.0,
+      304.0
+    ],
+    "outerRadius": 256.0,
+    "redBackground": {
+      "canvas": [
+        640,
+        640
+      ],
+      "offset": [
+        0.0,
+        0.0
+      ]
+    },
+    "pngWidth": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "name": "社交头像",
+    "source": "assets/06-头像与网站/02-标准蓝橙-透明底/超强伟业-头像-标准蓝橙-透明底.svg",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "center": [
+      512.0,
+      512.0
+    ],
+    "outerRadius": 360.0
+  },
+  {
+    "name": "浏览器图标",
+    "source": "assets/06-头像与网站/02-标准蓝橙-透明底/favicon.svg",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "center": [
+      512.0,
+      512.0
+    ],
+    "outerRadius": 416.0
+  },
+  {
+    "name": "小尺寸图标",
+    "source": "assets/06-头像与网站/02-标准蓝橙-透明底/favicon-small.svg",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "center": [
+      512.0,
+      512.0
+    ],
+    "outerRadius": 396.0
+  },
+  {
+    "name": "网页应用图标",
+    "source": "assets/06-头像与网站/02-标准蓝橙-透明底/web-app.svg",
+    "canvas": [
+      1024,
+      1024
+    ],
+    "center": [
+      512.0,
+      512.0
+    ],
+    "outerRadius": 408.0
+  }
+]

@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
   <title>超强伟业 · 独立图标 · 标准蓝橙</title>
   <defs>
-    <radialGradient id="gold-orange" gradientUnits="userSpaceOnUse" cx="320" cy="304" r="288">
+    <radialGradient id="cq-5-blue-gold-orange" gradientUnits="userSpaceOnUse" cx="320" cy="304" r="288">
       <stop offset="0" stop-color="#F5C757" />
       <stop offset="0.22" stop-color="#F7BC41" />
       <stop offset="0.4" stop-color="#EF9017" />
       <stop offset="1" stop-color="#E35F0D" />
     </radialGradient>
   </defs>
-  <g id="symbol" aria-label="图形标志">
-    <path id="ring" fill="#144B90" d="M320 560A256 256 0 1 1 541.70248 432L430.85128 368A128 128 0 1 0 320 432Z" />
-    <g id="rays" fill="url(#gold-orange)">
-      <path id="ray-35" d="M320 304L562.89672 458.74232A288 288 0 0 1 548.48576 479.32328Z" />
-      <path id="ray-45" d="M320 304L532.33584 498.57A288 288 0 0 1 514.57 516.33584Z" />
-      <path id="ray-55" d="M320 304L495.32328 532.48576A288 288 0 0 1 474.74232 546.89672Z" />
-      <path id="ray-65" d="M320 304L452.9836 559.45912A288 288 0 0 1 430.2128 570.07728Z" />
-      <path id="ray-75" d="M320 304L406.60328 578.67048A288 288 0 0 1 382.33464 585.17328Z" />
-      <path id="ray-85" d="M320 304L357.59152 589.53616A288 288 0 0 1 332.5624 591.72592Z" />
+  <g id="cq-5-blue-symbol" aria-label="图形标志">
+    <path id="cq-5-blue-ring" d="M320 560A256 256 0 1 1 541.70248 432L430.85128 368A128 128 0 1 0 320 432Z" fill="#144B90" />
+    <g id="cq-5-blue-rays" fill="url(#cq-5-blue-gold-orange)">
+      <path id="cq-5-blue-ray-35" d="M320 304L562.89672 458.74232A288 288 0 0 1 548.48576 479.32328Z" />
+      <path id="cq-5-blue-ray-45" d="M320 304L532.33584 498.57A288 288 0 0 1 514.57 516.33584Z" />
+      <path id="cq-5-blue-ray-55" d="M320 304L495.32328 532.48576A288 288 0 0 1 474.74232 546.89672Z" />
+      <path id="cq-5-blue-ray-65" d="M320 304L452.9836 559.45912A288 288 0 0 1 430.2128 570.07728Z" />
+      <path id="cq-5-blue-ray-75" d="M320 304L406.60328 578.67048A288 288 0 0 1 382.33464 585.17328Z" />
+      <path id="cq-5-blue-ray-85" d="M320 304L357.59152 589.53616A288 288 0 0 1 332.5624 591.72592Z" />
     </g>
   </g>
 </svg>

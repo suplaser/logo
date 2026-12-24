@@ -4,7 +4,7 @@
 let drawingReady;
 function showDrawing() {
   if (!drawingReady) {
-    drawingReady = fetch('./drawing/parameters.json?h=144582fdd7')
+    drawingReady = fetch($('parameter-download').getAttribute('href'))
       .then(response => {
         if (!response.ok) throw Error(response.status);
         return response.json();

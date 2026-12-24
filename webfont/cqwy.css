@@ -1,9 +1,9 @@
 /* CQWY Brand • 用 font-size 控制组合标志高度。只给品牌文字使用本字体。 */
 @font-face {
   font-family: "CQWY Brand";
-  src: url("./cqwy-brand.woff?h=89a3e9994c2?h=921283142c") format("woff2"),
-       url("./cqwy-brand.woff?h=89a3e9994c") format("woff"),
-       url("./cqwy-brand.ttf?h=e725748746") format("truetype");
+  src: url("./cqwy-brand.woff2?h=889e9891fc") format("woff2"),
+       url("./cqwy-brand.woff?h=2ac3725359") format("woff"),
+       url("./cqwy-brand.ttf?h=ba0426ea9c") format("truetype");
   font-style: normal;
   font-weight: 400;
   font-display: block;
@@ -27,7 +27,7 @@
   --cqwy-rays: #ed7916;
   --cqwy-ink: linear-gradient(var(--cqwy-main),var(--cqwy-main));
   --cqwy-light: radial-gradient(circle var(--cqwy-r) at var(--cqwy-at),
-      #f5c757 0%, #f7bc41 22%, #ef9017 40%, #e35f0d 100%);
+      #F5C757 0%, #F7BC41 22%, #EF9017 40%, #E35F0D 100%);
   position: relative;
   display: inline-block;
   box-sizing: content-box;
@@ -76,8 +76,8 @@
   --cqwy-all: "\e001";
   --cqwy-base: "\e011";
   --cqwy-glow: "\e021";
-  --cqwy-at: 50.000000% 50.000000%;
-  --cqwy-r: 0.44824219em;
+  --cqwy-at: 50% 47.5%;
+  --cqwy-r: 0.45em;
   --cqwy-split: 100%;
 }
 .cqwy-logo {
@@ -129,14 +129,14 @@
   --cqwy-main: #d70c18;
   --cqwy-rays: #cd8d12;
   --cqwy-ink: linear-gradient(to bottom, #d70c18 var(--cqwy-split), #a2690c var(--cqwy-split));
-  --cqwy-light: radial-gradient(circle var(--cqwy-r) at var(--cqwy-at), #f5cf68, #e0a22a 42%, #e8ae37 75%, #b3790a);
+  --cqwy-light: radial-gradient(circle var(--cqwy-r) at var(--cqwy-at), #F5CF68 0%, #E0A22A 42%, #E8AE37 75%, #B3790A 100%);
 }
 :is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark).cqwy-inverse { --cqwy-main: #fff; --cqwy-rays: #ffa52f; }
 :is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark).cqwy-gold {
   --cqwy-main: #ffde84;
   --cqwy-rays: #fff0af;
-  --cqwy-ink: linear-gradient(148deg,#ffe8a3,#ffedb2 26%,#f0bc4e 51%,#ffe99f 73%,#e6ab33);
-  --cqwy-light: linear-gradient(150deg,#ebae3d,#ffe397 53%,#ffefb6);
+  --cqwy-ink: linear-gradient(148deg,#FFE8A3 0%, #FFEDB2 26%, #F0BC4E 51%, #FFE99F 73%, #E6AB33 100%);
+  --cqwy-light: linear-gradient(150deg,#EBAE3D 0%, #FFE397 53%, #FFEFB6 100%);
 }
 :is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark).cqwy-flat::before {color: var(--cqwy-main);background: none;}
 :is(.cqwy-mark, .cqwy-logo, .cqwy-short, .cqwy-stack, .cqwy-column, .cqwy-wordmark).cqwy-flat::after {color: var(--cqwy-rays);background: none;}

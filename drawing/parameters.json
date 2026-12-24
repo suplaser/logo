@@ -31,7 +31,7 @@
     "symbolToTextGap": 96.0,
     "lineGap": 51.5,
     "ring": {
-      "thickness": 128.0,
+      "thickness": 128,
       "gapStartDeg": 30,
       "gapEndDeg": 90,
       "retainedDeg": 300,
@@ -350,6 +350,20 @@
         256.0
       ],
       "outerRadius": 256.0,
+      "redBackground": {
+        "canvas": [
+          2176,
+          776
+        ],
+        "offset": [
+          128.0,
+          116.0
+        ],
+        "center": [
+          384.0,
+          372.0
+        ]
+      },
       "innerRadius": 128.0,
       "rayRadius": 288.0,
       "chinese": {
@@ -393,20 +407,6 @@
         "y": 372.0,
         "width": 1312.0,
         "height": 95.41
-      },
-      "redBackground": {
-        "canvas": [
-          2176,
-          776
-        ],
-        "offset": [
-          128.0,
-          116.0
-        ],
-        "center": [
-          384.0,
-          372.0
-        ]
       }
     },
     {
@@ -421,6 +421,20 @@
         386.0
       ],
       "outerRadius": 386.0,
+      "redBackground": {
+        "canvas": [
+          1640,
+          1640
+        ],
+        "offset": [
+          164.0,
+          164.0
+        ],
+        "center": [
+          820.0,
+          550.0
+        ]
+      },
       "innerRadius": 193.0,
       "rayRadius": 434.25,
       "chinese": {
@@ -460,24 +474,10 @@
         }
       ],
       "pinyin": {
-        "x": 0.0,
+        "x": -0.0,
         "y": 1216.5,
         "width": 1312.0,
         "height": 95.41
-      },
-      "redBackground": {
-        "canvas": [
-          1640,
-          1640
-        ],
-        "offset": [
-          164.0,
-          164.0
-        ],
-        "center": [
-          820.0,
-          550.0
-        ]
       }
     },
     {
@@ -492,6 +492,20 @@
         160.0
       ],
       "outerRadius": 160.0,
+      "redBackground": {
+        "canvas": [
+          1920,
+          512
+        ],
+        "offset": [
+          112.0,
+          86.0
+        ],
+        "center": [
+          272.0,
+          246.0
+        ]
+      },
       "innerRadius": 80.0,
       "rayRadius": 180.0,
       "chinese": {
@@ -529,21 +543,7 @@
           "width": 295.546,
           "height": 237.5
         }
-      ],
-      "redBackground": {
-        "canvas": [
-          1920,
-          512
-        ],
-        "offset": [
-          112.0,
-          86.0
-        ],
-        "center": [
-          272.0,
-          246.0
-        ]
-      }
+      ]
     },
     {
       "name": "中文竖排",
@@ -557,6 +557,20 @@
         192.0
       ],
       "outerRadius": 192.0,
+      "redBackground": {
+        "canvas": [
+          560,
+          1836
+        ],
+        "offset": [
+          88.0,
+          110.0
+        ],
+        "center": [
+          280.0,
+          302.0
+        ]
+      },
       "innerRadius": 96.0,
       "rayRadius": 216.0,
       "chinese": {
@@ -594,21 +608,7 @@
           "width": 295.546,
           "height": 237.5
         }
-      ],
-      "redBackground": {
-        "canvas": [
-          560,
-          1836
-        ],
-        "offset": [
-          88.0,
-          110.0
-        ],
-        "center": [
-          280.0,
-          302.0
-        ]
-      }
+      ]
     },
     {
       "name": "独立图标",
@@ -622,8 +622,6 @@
         304.0
       ],
       "outerRadius": 256.0,
-      "innerRadius": 128.0,
-      "rayRadius": 288.0,
       "redBackground": {
         "canvas": [
           640,
@@ -637,7 +635,9 @@
           320.0,
           304.0
         ]
-      }
+      },
+      "innerRadius": 128.0,
+      "rayRadius": 288.0
     },
     {
       "name": "社交头像",
@@ -652,11 +652,7 @@
       ],
       "outerRadius": 360.0,
       "innerRadius": 180.0,
-      "rayRadius": 405.0,
-      "pngSizes": [
-        180,
-        1024
-      ]
+      "rayRadius": 405.0
     },
     {
       "name": "浏览器图标",
@@ -671,13 +667,7 @@
       ],
       "outerRadius": 416.0,
       "innerRadius": 208.0,
-      "rayRadius": 468.0,
-      "pngSizes": [
-        48,
-        64,
-        128,
-        256
-      ]
+      "rayRadius": 468.0
     },
     {
       "name": "小尺寸图标",
@@ -692,14 +682,7 @@
       ],
       "outerRadius": 396.0,
       "innerRadius": 198.0,
-      "rayRadius": 445.5,
-      "pngSizes": [
-        16,
-        32
-      ],
-      "tipWidthDeg": 6.5,
-      "valleyRadiusRatio": 0.35,
-      "path": "M512 512L890.831916 746.428303A445.5 445.5 0 0 1 861.858693 787.806354L631.44548 612.226658L844.368561 808.650282A445.5 445.5 0 0 1 808.650282 844.368561L612.226658 631.44548L787.806354 861.858693A445.5 445.5 0 0 1 746.428303 890.831916L589.9625 647.035011L722.863912 904.436824A445.5 445.5 0 0 1 677.083338 925.784656L565.329491 658.521572L651.514476 935.090961A445.5 445.5 0 0 1 602.7224 948.164758L539.076092 665.556149L575.925963 952.889693A445.5 445.5 0 0 1 525.604908 957.292215Z"
+      "rayRadius": 445.5
     },
     {
       "name": "网页应用图标",
@@ -714,17 +697,12 @@
       ],
       "outerRadius": 408.0,
       "innerRadius": 204.0,
-      "rayRadius": 459.0,
-      "pngSizes": [
-        192,
-        512
-      ]
+      "rayRadius": 459.0
     }
   ],
   "standardLayoutPalettes": [
     {
       "name": "标准蓝橙",
-      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-标准蓝橙.svg",
       "ring": "#144B90",
       "rays": "url(#gold-orange)",
       "chinese": "#144B90",
@@ -755,51 +733,51 @@
             }
           ]
         }
-      }
+      },
+      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-标准蓝橙.svg"
     },
     {
       "name": "双色平涂",
-      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-双色平涂.svg",
       "ring": "#144B90",
       "rays": "#ED7916",
       "chinese": "#144B90",
       "pinyin": "#144B90",
       "background": "transparent",
-      "gradients": {}
+      "gradients": {},
+      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-双色平涂.svg"
     },
     {
       "name": "单色蓝",
-      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-单色蓝.svg",
       "ring": "#144B90",
       "rays": "#144B90",
       "chinese": "#144B90",
       "pinyin": "#144B90",
       "background": "transparent",
-      "gradients": {}
+      "gradients": {},
+      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-单色蓝.svg"
     },
     {
       "name": "单色黑",
-      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-单色黑.svg",
       "ring": "#000000",
       "rays": "#000000",
       "chinese": "#000000",
       "pinyin": "#000000",
       "background": "transparent",
-      "gradients": {}
+      "gradients": {},
+      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-单色黑.svg"
     },
     {
       "name": "纯白",
-      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-纯白.svg",
       "ring": "#FFFFFF",
       "rays": "#FFFFFF",
       "chinese": "#FFFFFF",
       "pinyin": "#FFFFFF",
       "background": "transparent",
-      "gradients": {}
+      "gradients": {},
+      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-纯白.svg"
     },
     {
       "name": "白橙",
-      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-白橙.svg",
       "ring": "#FFFFFF",
       "rays": "url(#gold-orange)",
       "chinese": "#FFFFFF",
@@ -830,11 +808,11 @@
             }
           ]
         }
-      }
+      },
+      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-白橙.svg"
     },
     {
       "name": "节日红金",
-      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-节日红金.svg",
       "ring": "#D70C18",
       "rays": "url(#gold-rays)",
       "chinese": "#D70C18",
@@ -865,11 +843,11 @@
             }
           ]
         }
-      }
+      },
+      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-节日红金.svg"
     },
     {
       "name": "金标透明底",
-      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-金标透明底.svg",
       "ring": "url(#halo)",
       "rays": "url(#gold-rays)",
       "chinese": "url(#letters)",
@@ -947,11 +925,11 @@
             }
           ]
         }
-      }
+      },
+      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-金标透明底.svg"
     },
     {
       "name": "红底金标",
-      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-红底金标.svg",
       "ring": "url(#halo)",
       "rays": "url(#gold-rays)",
       "chinese": "url(#letters)",
@@ -1029,7 +1007,8 @@
             }
           ]
         }
-      }
+      },
+      "source": "assets/01-标准横版/SVG/超强伟业-标准横版-红底金标.svg"
     }
   ]
 }
