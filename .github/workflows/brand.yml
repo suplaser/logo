@@ -1,0 +1,79 @@
+name: Brand assets and Pages
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: brand-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+          cache: pip
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Install build dependencies
+        run: |
+          python -m pip install -r requirements.txt
+          npm install --include=optional --no-audit --no-fund
+      - name: Generate and validate assets
+        run: |
+          python scripts/build.py
+          python tests/rebuild.py
+      - name: Stage the public site
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: |
+          mkdir _site
+          cp -R index.html site.css site.js catalog.js drawing assets downloads webfont _site/
+          test -s _site/index.html
+          test -s _site/downloads/cqwy-webfont.zip
+      - uses: actions/upload-pages-artifact@v4
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          path: _site
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Check publishing source and current branch
+        id: target
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mode=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.build_type')
+          head=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq '.sha')
+          if [[ "$mode" == workflow && "$head" == "$GITHUB_SHA" ]]; then
+            echo 'ready=true' >> "$GITHUB_OUTPUT"
+          else
+            echo "No publish. Pages source is $mode, current main is $head." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Publish verified site
+        if: steps.target.outputs.ready == 'true'
+        id: publish
+        uses: actions/deploy-pages@v4
